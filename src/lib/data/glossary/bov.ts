@@ -55,8 +55,8 @@ export const entry: GlossaryEntry = {
       publisher: "The Appraisal Foundation",
     },
     {
-      label: "AHLA Hotel Investment Resources",
-      url: "https://www.ahla.com/resource-center",
+      label: "AHLA Resource Hub",
+      url: "https://www.ahla.com/resource-hub",
       publisher: "AHLA",
     },
     {
@@ -85,6 +85,6 @@ export const entry: GlossaryEntry = {
     "hotel-owners-refinancing-wave-2026",
     "select-service-vs-full-service-capital-markets-2026",
   ],
-  lastUpdated: "2026-09-18",
+  lastUpdated: "2026-11-30",
   authorSlug: "nate-solomon",
 };

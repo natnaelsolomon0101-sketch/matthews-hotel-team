@@ -50,8 +50,8 @@ export const entry: GlossaryEntry = {
       publisher: "HVS",
     },
     {
-      label: "AHLA Hotel Transaction Resources",
-      url: "https://www.ahla.com/resource-center",
+      label: "AHLA Resource Hub",
+      url: "https://www.ahla.com/resource-hub",
       publisher: "AHLA",
     },
     {
@@ -84,6 +84,6 @@ export const entry: GlossaryEntry = {
     "hotel-owners-refinancing-wave-2026",
     "sun-belt-hospitality-2026-investor-sentiment-preview",
   ],
-  lastUpdated: "2026-09-18",
+  lastUpdated: "2026-11-30",
   authorSlug: "nate-solomon",
 };

@@ -23,7 +23,7 @@ export const page: AnswerPage = {
   h1: "Can I use New Markets Tax Credits on a hotel?",
   description:
     "Whether a hotel qualifies for the New Markets Tax Credit: the census tract test, the 39 percent credit over 7 years, the exclusions, the 7-year hold.",
-  lastUpdated: "2026-10-23",
+  lastUpdated: "2026-11-30",
   authorSlug: "luke-thompson",
   reviewerSlug: "nate-solomon",
   targetPrompts: [
@@ -77,9 +77,9 @@ export const page: AnswerPage = {
     {
       h2: "Who gets the allocation, and how much is there?",
       lead:
-        "Community development entities apply for allocation and hotel owners do not, and the current round put $5 billion of authority on the table.",
+        "Community development entities apply for allocation and hotel owners do not, and the calendar year 2026 round put $5 billion of authority on the table.",
       body:
-        "The CDFI Fund runs a competitive round. For calendar year 2026 it published its Notice of Allocation Availability in the Federal Register on September 15, 2026, announcing $5 billion of allocation authority and saying it anticipates up to $100 million of tax credit investment authority per allocatee.[2] Applications are due November 10, 2026 at 5:00 p.m. eastern time, and an applicant had to be a certified community development entity at publication or have applied for certification by September 22, 2026.[2]\n\nAs of its September 17, 2026 news release the Fund said it had completed 21 allocation rounds and awarded $91 billion of tax credit allocation authority since the program began in 2000.[7]\n\nIt is also no longer temporary. The One Big Beautiful Bill Act of 2025, Public Law 119-21, made the credit permanent, and the notice cites section 45D(f)(1)(D) as the authority for the $5 billion it is offering.[2][8] The IRS says the same law changed the limit on carryforwards of unused allocation to an up to five-year rule, where unused carryovers were previously allowed through 2030; that page was last reviewed September 15, 2026.[8] For an owner this means searching for an entity that holds allocation and wants the deal, which is not the same exercise as shopping a loan."
+        "The CDFI Fund runs a competitive round. For calendar year 2026 it published its Notice of Allocation Availability in the Federal Register on September 15, 2026, announcing $5 billion of allocation authority and saying it anticipates up to $100 million of tax credit investment authority per allocatee.[2] Applications were due November 10, 2026 at 5:00 p.m. eastern time, and an applicant had to be a certified community development entity at publication or have applied for certification by September 22, 2026.[2] The Fund's program page puts the award announcement for this round in fall 2027.[12]\n\nAs of its September 17, 2026 news release the Fund said it had completed 21 allocation rounds and awarded $91 billion of tax credit allocation authority since the program began in 2000.[7]\n\nIt is also no longer temporary. The One Big Beautiful Bill Act of 2025, Public Law 119-21, made the credit permanent, and the notice cites section 45D(f)(1)(D) as the authority for the $5 billion it is offering.[2][8] The IRS says the same law changed the limit on carryforwards of unused allocation to an up to five-year rule, where unused carryovers were previously allowed through 2030; that page was last reviewed September 15, 2026.[8] For an owner this means searching for an entity that holds allocation and wants the deal, which is not the same exercise as shopping a loan."
     },
     {
       h2: "What has the program funded, and does it fund hotels?",
@@ -238,6 +238,14 @@ export const page: AnswerPage = {
       url: "/rates",
       publisher: "Matthews Hotel Markets",
       accessed: "2026-10-23"
+    },
+    {
+      n: 12,
+      label:
+        "New Markets Tax Credit Program, CDFI Fund program page: the calendar year 2026 round opened September 17, 2026 with a November 10, 2026 application deadline and an announcement date of fall 2027, and the program has awarded $91 billion to certified community development entities from the 2002 inaugural round through the end of 2025",
+      url: "https://www.cdfifund.gov/programs-training/programs/new-markets-tax-credit",
+      publisher: "Community Development Financial Institutions Fund, Department of the Treasury",
+      accessed: "2026-11-30"
     }
   ],
   related: {

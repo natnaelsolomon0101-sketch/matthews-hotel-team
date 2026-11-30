@@ -6,7 +6,7 @@
  * this file (2026-10-15): 15 U.S.C. 2224, 2225 and 2225a and 5 U.S.C. 5707a on
  * Cornell LII; 41 CFR 301-11.6 from the eCFR full-text API for title 41 part
  * 301-11 (source note: FTR Case 2025-05, 90 FR 56893, December 8, 2025); GSA
- * Per Diem Bulletin FTR 27-01 and GSA's own "fire safe hotels" page; and the
+ * Per Diem Bulletin FTR 27-01 and GSA's own per diem rate-setting page; and the
  * Hotel-Motel National Master List itself, downloaded as the 8,454,269-byte
  * CSV that FEMA's U.S. Fire Administration publishes at
  * apps.usfa.fema.gov/hotel/api/properties/searchExport.
@@ -35,7 +35,7 @@ export const page: AnswerPage = {
   description:
     "What the Hotel and Motel Fire Safety Act requires, what being off FEMA's national master list costs a hotel, and what the published list shows.",
   h1: "Does my hotel need sprinklers to take federal government business?",
-  lastUpdated: "2026-10-19",
+  lastUpdated: "2026-11-30",
   authorSlug: "miles-cortez",
   reviewerSlug: "nate-solomon",
   targetPrompts: [
@@ -69,7 +69,7 @@ export const page: AnswerPage = {
       lead:
         "Three things, and only the first is obvious: agencies must put at least 90 percent of their room nights elsewhere, the property is left out of the survey that sets its market's per diem cap, and no federally funded meeting can be held there.[3][5]",
       body:
-        "5 U.S.C. 5707a(a)(1) requires each agency to ensure that not less than 90 percent of the commercial-lodging room nights for its employees in a state, for a fiscal year, are booked in approved places of public accommodation. Paragraph (a)(2) makes each agency write explicit procedures to hit that percentage, and (a)(3) treats an agency as compliant where its travel runs through travel management processes designed to find approved lodging.[3]\n\nThe second consequence is the one owners miss. Subsection (b) limits the studies conducted to set lodging per diem rates to approved places, and subsection (c) bars GSA from listing a non-approved property in any lodging directory.[3] GSA says the same in its own words: in setting federal lodging per diem rates it is required by law to use only properties certified as fire safe.[6] An unlisted hotel does not merely lose bookings. Its rates never enter the survey that sets the market ceiling.\n\nThe instruction reaches the traveler through the Federal Travel Regulation: 41 CFR 301-11.6(b) says employees should always stay in a fire safe facility, meaning one that meets the Act, and paragraph (c) gives first consideration to government lodging agreement programs such as FedRooms. That text is current, from FTR Case 2025-05, published December 8, 2025.[7]\n\nThird, 15 U.S.C. 2225a bars federal funds from sponsoring or funding a meeting, convention, conference or training seminar conducted in a property that does not meet the guidelines, or that otherwise uses its rooms, facilities or services. The sponsoring agency head may waive that only on a determination that it is necessary in the public interest for that event.[5]"
+        "5 U.S.C. 5707a(a)(1) requires each agency to ensure that not less than 90 percent of the commercial-lodging room nights for its employees in a state, for a fiscal year, are booked in approved places of public accommodation. Paragraph (a)(2) makes each agency write explicit procedures to hit that percentage, and (a)(3) treats an agency as compliant where its travel runs through travel management processes designed to find approved lodging.[3]\n\nThe second consequence is the one owners miss. Subsection (b) limits the studies conducted to set lodging per diem rates to approved places, and subsection (c) bars GSA from listing a non-approved property in any lodging directory.[3] GSA says the same in its own words: federal law requires it to use fire safe lodging properties when establishing lodging per diem rates, and a property needs a FEMA ID number to be included in the rate data.[6] An unlisted hotel does not merely lose bookings. Its rates never enter the survey that sets the market ceiling.\n\nThe instruction reaches the traveler through the Federal Travel Regulation: 41 CFR 301-11.6(b) says employees should always stay in a fire safe facility, meaning one that meets the Act, and paragraph (c) gives first consideration to government lodging agreement programs such as FedRooms. That text is current, from FTR Case 2025-05, published December 8, 2025.[7]\n\nThird, 15 U.S.C. 2225a bars federal funds from sponsoring or funding a meeting, convention, conference or training seminar conducted in a property that does not meet the guidelines, or that otherwise uses its rooms, facilities or services. The sponsoring agency head may waive that only on a determination that it is necessary in the public interest for that event.[5]"
     },
     {
       h2: "How much is the federal lodging business worth?",
@@ -204,10 +204,10 @@ export const page: AnswerPage = {
     {
       n: 6,
       label:
-        "Fire safe hotels: GSA is required by law to use only properties certified as fire safe in setting federal lodging per diem rates (page last updated July 22, 2024)",
-      url: "https://www.gsa.gov/travel/per-diem-rates/fire-safe-hotels",
+        "How CONUS per diem rates work: federal law requires GSA to use fire safe lodging properties when establishing lodging per diem rates, federal employees must stay at approved fire-safe accommodations when commercial lodging is required, and a property must have a FEMA ID number to be included in the rate data (page last updated November 27, 2026)",
+      url: "https://www.gsa.gov/travel/per-diem-rates/how-conus-per-diem-rates-work",
       publisher: "U.S. General Services Administration",
-      accessed: "2026-10-19"
+      accessed: "2026-11-30"
     },
     {
       n: 7,

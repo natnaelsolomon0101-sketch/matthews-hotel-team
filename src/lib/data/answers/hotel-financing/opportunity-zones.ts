@@ -18,7 +18,7 @@ export const page: AnswerPage = {
   title: "Opportunity Zones and Hotels: The 2027 Rules",
   h1: "Do opportunity zones still help hotel investors?",
   description: "Opportunity zones after the 2025 law change: the December 31, 2026 deadline, new zones from January 1, 2027, rural bonuses, and how hotels meet the tests.",
-  lastUpdated: "2026-10-01",
+  lastUpdated: "2026-11-30",
   authorSlug: "nate-solomon",
   reviewerSlug: "luke-thompson",
   targetPrompts: [
@@ -35,7 +35,7 @@ export const page: AnswerPage = {
     "Old rules, for money invested through December 31, 2026: the deferred gain is taxed on the earlier of the sale of the fund interest or December 31, 2026, so a new investment made now defers almost nothing.[1][3]",
     "New rules, for money invested after December 31, 2026: deferral lasts until the earlier of a sale or 5 years after the investment, with a 10 percent basis increase at 5 years, or 30 percent in a qualified rural opportunity fund.[1]",
     "The 10-year benefit survives in both versions: hold the fund interest at least 10 years and the basis steps up to fair market value, so the appreciation is not taxed.[1][3]",
-    "The map is being redrawn. Governors nominate new tracts in a window that began July 1, 2026, and zones designated in that round run from January 1, 2027 through December 31, 2036. The 2018 zones expire December 31, 2028.[2]",
+    "The map has been redrawn. Treasury designated 6,576 census tracts as qualified opportunity zones on November 5, 2026, effective January 1, 2027 and running through December 31, 2036, with the list and map at cdfifund.gov/opportunity-zones.[8][2] The 2018 zones expire December 31, 2028.[2]",
     "A purchased hotel has to be substantially improved: within 30 months the fund must add more than the building's adjusted basis, or more than 50 percent of it in an all-rural zone. The land under an operating hotel generally does not need separate improvement.[1][3]"
   ],
   sections: [
@@ -56,8 +56,8 @@ export const page: AnswerPage = {
     },
     {
       h2: "Which census tracts will be opportunity zones in 2027?",
-      lead: "Nobody could say for certain on September 18, 2026, because governors were still nominating tracts and Treasury had not finished certifying them.",
-      body: "Rev. Proc. 2026-14, published in Internal Revenue Bulletin 2026-20 on May 11, 2026, sets the process. The first decennial determination date is July 1, 2026. Each governor has 90 days from that date to nominate low-income census tracts, and a governor who asks for the 30-day extension has until October 28, 2026 at the latest. Treasury then has 30 days to certify, which with its own extension runs to December 28, 2026 at the latest. Zones designated in this round are in effect from January 1, 2027 through December 31, 2036, and the process repeats every 10 years.[1][2]\n\nFewer tracts will qualify. The 2025 law replaced the old cross-reference with a narrower test: a tract qualifies if its median family income does not exceed 70 percent of the area median, or if its poverty rate is at least 20 percent and its median family income does not exceed 125 percent of the area median. Tracts that merely border a low-income tract no longer qualify, and a state can designate no more than 25 percent of its low-income tracts.[2][5]\n\nThe zones designated in 2018 remain in effect until December 31, 2028, and Puerto Rico's until December 31, 2027.[2] A hotel in a 2018 zone is not automatically in a 2027 zone. Before you pay for a site because of its zone status, confirm the tract's designation for the period your fund will actually own the hotel. The IRS page we read listed the revenue procedure but no 2027 zone list yet.[4]"
+      lead: "Treasury answered that on November 5, 2026: all 6,576 eligible census tracts nominated by the end of the statutory window were designated as qualified opportunity zones effective January 1, 2027, and 2,594 of them are rural.",
+      body: "Rev. Proc. 2026-14, published in Internal Revenue Bulletin 2026-20 on May 11, 2026, set the process. The first decennial determination date was July 1, 2026. Each governor had 90 days from that date to nominate low-income census tracts, and 30 more on request, so nominations closed on October 28, 2026 at the latest, and Treasury then had 30 days to certify.[1][2] Treasury and the IRS announced the outcome on November 5, 2026: 6,576 eligible census tracts were nominated by the end of the statutory window, 2,594 of them in rural areas, and all 6,576 were designated as qualified opportunity zones effective January 1, 2027, carrying the designation for ten years. The full list and map are published at cdfifund.gov/opportunity-zones.[8] Zones designated in this round are in effect from January 1, 2027 through December 31, 2036, and the process repeats every 10 years.[1][2]\n\nFewer tracts will qualify. The 2025 law replaced the old cross-reference with a narrower test: a tract qualifies if its median family income does not exceed 70 percent of the area median, or if its poverty rate is at least 20 percent and its median family income does not exceed 125 percent of the area median. Tracts that merely border a low-income tract no longer qualify, and a state can designate no more than 25 percent of its low-income tracts.[2][5]\n\nThe zones designated in 2018 remain in effect until December 31, 2028, and Puerto Rico's until December 31, 2027.[2] A hotel in a 2018 zone is not automatically in a 2027 zone. Before you pay for a site because of its zone status, confirm the tract's designation for the period your fund will actually own the hotel. The IRS page we read listed the revenue procedure but no 2027 zone list yet.[4]"
     },
     {
       h2: "How does a hotel meet the opportunity zone tests?",
@@ -151,7 +151,7 @@ export const page: AnswerPage = {
     },
     {
       q: "Will my hotel's census tract still be an opportunity zone in 2027?",
-      a: "Not automatically. The 2018 zones run through December 31, 2028. New zones are being nominated under a narrower income test, with designations effective January 1, 2027. Check the Treasury list once it is published before relying on a tract."
+      a: "Not automatically. The 2018 zones run through December 31, 2028. The new zones were designated under a narrower income test on November 5, 2026, effective January 1, 2027: 6,576 tracts, 2,594 of them rural.[8] Check your tract against Treasury's published list at cdfifund.gov/opportunity-zones before relying on it."
     },
     {
       q: "Can a resort with a golf course or casino qualify?",
@@ -207,6 +207,14 @@ export const page: AnswerPage = {
       url: "/rates",
       publisher: "Matthews Hotel Markets",
       accessed: "2026-09-18"
+    },
+    {
+      n: 8,
+      label:
+        "Treasury, IRS Announce Opportunity Zones Designations for Over 6,500 Communities Across America (November 5, 2026): 6,576 eligible census tracts nominated by the end of the statutory window, 2,594 of them in rural areas, all 6,576 designated as qualified opportunity zones effective January 1, 2027 and holding the designation for ten years, with the list and map published at cdfifund.gov/opportunity-zones",
+      url: "https://home.treasury.gov/news/press-releases/sb0682",
+      publisher: "U.S. Department of the Treasury",
+      accessed: "2026-11-30"
     }
   ],
   related: {
