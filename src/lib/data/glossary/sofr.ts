@@ -61,9 +61,10 @@ export const entry: GlossaryEntry = {
     "/hotel-financing/hotel-loan-rates",
     "/hotel-financing/bridge-loans",
     "/hotel-financing/refinance",
-    "/hotel-financing/bank-failure"
+    "/hotel-financing/bank-failure",
+    "/hotel-financing/interest-rate-swaps"
   ],
-  lastUpdated: "2026-10-01",
+  lastUpdated: "2026-11-30",
   authorSlug: "luke-thompson"
 };
 

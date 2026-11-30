@@ -14,7 +14,7 @@ export const page: AnswerPage = {
   title: "Interest Rate Caps on Floating-Rate Hotel Loans (2026)",
   h1: "Do I need an interest rate cap on a floating-rate hotel loan?",
   description: "How a rate cap works on a SOFR-based hotel loan, who requires one, what drives the price, and what one public hotel owner paid from 2023 to 2025.",
-  lastUpdated: "2026-11-26",
+  lastUpdated: "2026-11-30",
   authorSlug: "luke-thompson",
   reviewerSlug: "miles-cortez",
   targetPrompts: [
@@ -64,7 +64,7 @@ export const page: AnswerPage = {
     {
       h2: "Is a cap better than a swap or a fixed-rate loan?",
       lead: "A cap limits your rate and lets you benefit if rates fall, a swap fixes your rate in both directions, and a fixed-rate loan removes the question but adds prepayment cost.",
-      body: "A cap costs cash up front and nothing afterward. If SOFR falls, your interest falls with it. A swap has no upfront premium, but it locks the rate, and ending it early when rates have fallen means paying a termination amount. That matters on a transitional hotel loan, where the plan is to repay early. It is why short-term hotel bridge loans are usually hedged with caps.\n\nFixed-rate permanent loans solve rate risk differently and carry their own exit cost. `/glossary/yield-maintenance` and `/glossary/defeasance` explain the two common prepayment structures, and `/hotel-financing/hotel-loan-rates` compares the indexes each loan type is priced from. The 10-year Treasury was 5.29 percent on September 30, 2026.[4]\n\nIf the hotel is stabilized and you plan to hold, the better question may be whether you need floating-rate debt at all. `/hotel-financing/refinance` covers moving from bridge to permanent debt."
+      body: "A cap costs cash up front and nothing afterward. If SOFR falls, your interest falls with it. A swap has no upfront premium, but it locks the rate, and ending it early when rates have fallen means paying a termination amount. That matters on a transitional hotel loan, where the plan is to repay early. It is why short-term hotel bridge loans are usually hedged with caps. `/hotel-financing/interest-rate-swaps` works through what ending one costs, in both directions.\n\nFixed-rate permanent loans solve rate risk differently and carry their own exit cost. `/glossary/yield-maintenance` and `/glossary/defeasance` explain the two common prepayment structures, and `/hotel-financing/hotel-loan-rates` compares the indexes each loan type is priced from. The 10-year Treasury was 5.29 percent on September 30, 2026.[4]\n\nIf the hotel is stabilized and you plan to hold, the better question may be whether you need floating-rate debt at all. `/hotel-financing/refinance` covers moving from bridge to permanent debt."
     }
   ],
   table: {
@@ -173,6 +173,7 @@ export const page: AnswerPage = {
     hub: "/hotel-financing",
     siblings: [
       "/hotel-financing/bridge-loans",
+      "/hotel-financing/interest-rate-swaps",
       "/hotel-financing/hotel-loan-rates",
       "/hotel-financing/refinance",
       "/hotel-financing/loan-maturities-2026-2027",

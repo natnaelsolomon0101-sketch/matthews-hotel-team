@@ -53,7 +53,7 @@ export const page: AnswerPage = {
   description:
     "What it costs to pay off a hotel loan early: SBA's 5, 3 and 1 percent fee, the 504 formula, CMBS lockout, defeasance and yield maintenance.",
   h1: "What will it cost to pay off my hotel loan early?",
-  lastUpdated: "2026-10-12",
+  lastUpdated: "2026-11-30",
   authorSlug: "luke-thompson",
   reviewerSlug: "miles-cortez",
   targetPrompts: [
@@ -102,7 +102,7 @@ export const page: AnswerPage = {
       lead:
         "Because the trust that owns the loan needs the payment stream to continue, so you buy Treasuries that make the payments and the lien moves onto them.",
       body:
-        "26 CFR 1.860G-2(a)(8)(ii) sets four conditions. The borrower pledges substitute collateral consisting solely of government securities within the meaning of section 2(a)(16) of the Investment Company Act of 1940. The mortgage documents allow the substitution. The lien is released to facilitate a disposition of the property or another customary commercial transaction. And the release is not within two years of the startup day.[5]\n\nThe loan documents add the machinery. In BANK 2026-BNK52 the borrower gives at least 30 days' written notice of the release date, pays accrued and unpaid interest to that date and all other sums due, and funds a defeasance deposit sufficient to buy non-callable United States government securities that pay on or before each remaining scheduled due date, in the amounts due, including the balloon. It also delivers a security agreement granting the trust a first priority lien on the deposit, and an opinion of counsel.[6]\n\nSo defeasance is a purchase, not a penalty, and its cost is a market price rather than a schedule. When the coupon sits above Treasury yields for the remaining term, a portfolio that makes the loan's payments costs more than the balance, and the gap is what you pay; when Treasury yields rise above the coupon, it costs less. The Federal Reserve's H.15 release of October 9, 2026 put the 5-year Treasury constant maturity at 4.99 percent and the 7-year at 5.11 percent for October 8.[7] Against a loan written at 6.45 percent, that gap is the whole bill. What nobody publishes is the rest: the consultant's fee, the accommodator's fee, the servicer and rating agency fees and the legal cost."
+        "26 CFR 1.860G-2(a)(8)(ii) sets four conditions. The borrower pledges substitute collateral consisting solely of government securities within the meaning of section 2(a)(16) of the Investment Company Act of 1940. The mortgage documents allow the substitution. The lien is released to facilitate a disposition of the property or another customary commercial transaction. And the release is not within two years of the startup day.[5]\n\nThe loan documents add the machinery. In BANK 2026-BNK52 the borrower gives at least 30 days' written notice of the release date, pays accrued and unpaid interest to that date and all other sums due, and funds a defeasance deposit sufficient to buy non-callable United States government securities that pay on or before each remaining scheduled due date, in the amounts due, including the balloon. It also delivers a security agreement granting the trust a first priority lien on the deposit, and an opinion of counsel.[6]\n\nSo defeasance is a purchase, not a penalty, and its cost is a market price rather than a schedule. When the coupon sits above Treasury yields for the remaining term, a portfolio that makes the loan's payments costs more than the balance, and the gap is what you pay; when Treasury yields rise above the coupon, it costs less. The Federal Reserve's H.15 release of October 9, 2026 put the 5-year Treasury constant maturity at 4.99 percent and the 7-year at 5.11 percent for October 8.[7] Against a loan written at 6.45 percent, that gap is the whole bill. What nobody publishes is the rest: the consultant's fee, the accommodator's fee, the servicer and rating agency fees and the legal cost. A floating-rate loan hedged with a swap has a cousin of this cost that can also run the other way: `/hotel-financing/interest-rate-swaps`."
     },
     {
       h2: "How is a yield maintenance charge calculated, and when is it cheap?",
@@ -297,6 +297,7 @@ export const page: AnswerPage = {
     hub: "/hotel-financing",
     siblings: [
       "/hotel-financing/cmbs-loans",
+      "/hotel-financing/interest-rate-swaps",
       "/hotel-financing/refinance-or-sell",
       "/hotel-financing/sba-7a-vs-504",
       "/hotel-financing/loan-assumption",

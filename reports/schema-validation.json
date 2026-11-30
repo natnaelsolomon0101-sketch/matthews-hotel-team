@@ -1,9 +1,9 @@
 {
-  "runAt": "2026-11-30T13:13:57.078Z",
+  "runAt": "2026-11-30T14:31:05.720Z",
   "base": "/home/user/matthews-hotel-team/.next/server/app",
-  "urlsChecked": 349,
-  "blocksFound": 349,
-  "blocksValid": 349,
+  "urlsChecked": 350,
+  "blocksFound": 350,
+  "blocksValid": 350,
   "issues": [],
   "blocks": [
     {
@@ -799,6 +799,13 @@
     },
     {
       "url": "/hotel-financing/forgiven-debt-tax",
+      "index": 0,
+      "type": "RealEstateAgent,Organization,WebSite,LocalBusiness,RealEstateAgent,Person,Person,Person,Service,Service,Service,WebPage,CollectionPage,Article,FAQPage,BreadcrumbList",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "url": "/hotel-financing/interest-rate-swaps",
       "index": 0,
       "type": "RealEstateAgent,Organization,WebSite,LocalBusiness,RealEstateAgent,Person,Person,Person,Service,Service,Service,WebPage,CollectionPage,Article,FAQPage,BreadcrumbList",
       "valid": true,
