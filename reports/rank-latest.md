@@ -1,4 +1,4 @@
-# Rank check — 2026-11-23T20:46:02.518Z
+# Rank check — 2026-11-30T21:52:00.769Z
 
 Engine: `ddg` · Domain: `matthewshotelmarkets.com` · Queries: 90 · In top 20: 0
 
