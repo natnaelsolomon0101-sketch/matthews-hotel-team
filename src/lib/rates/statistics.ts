@@ -85,6 +85,8 @@ const V3 = "2026-09-21";
 const V4 = "2026-10-01";
 /** Re-verified 2026-10-26: the Trepp distress readings against their newest public coverage. */
 const V5 = "2026-10-26";
+/** Re-verified 2026-11-30: the FOMC calendar after the October 27 and 28 meeting, and Prime in the H.15 release of November 27, 2026. */
+const V6 = "2026-11-30";
 
 const TREASURY = {
   sourceName: "Daily Treasury Par Yield Curve Rates",
@@ -188,7 +190,7 @@ export const STATS: Stat[] = [
     url: "https://www.prnewswire.com/news-releases/bny-increases-prime-lending-rate-to-7-00-302881066.html",
     asOf: "2026-09-16",
     verified: V4,
-    note: "PNC announced the same 7.00% rate, also effective September 17. The Federal Reserve's H.15 release and the FRED DPRIME series have since printed 7.00% for September 17, 2026, confirming the announcements. Re-checked October 1, 2026: Prime is still 7.00%, with H.15 printing it for September 23 through 29 and DPRIME for September 28, and the FOMC has not met since September 16. Corrected September 18, 2026: this entry first read 6.75%.",
+    note: "PNC announced the same 7.00% rate, also effective September 17. The Federal Reserve's H.15 release and the FRED DPRIME series have since printed 7.00% for September 17, 2026, confirming the announcements. Re-checked October 1, 2026: Prime is still 7.00%, with H.15 printing it for September 23 through 29 and DPRIME for September 28, and the FOMC has not met since September 16. Re-checked November 30, 2026: Prime is still 7.00%, with the H.15 release of November 27, 2026 printing it for November 20 through 25, and the October 27 and 28 FOMC meeting held the target range. Corrected September 18, 2026: this entry first read 6.75%.",
   },
   {
     id: "fomc",
@@ -213,12 +215,13 @@ export const STATS: Stat[] = [
   {
     id: "fomc-next",
     group: "rates-and-spreads",
-    text: "The FOMC has not met since September 16, 2026. Its next scheduled meeting is October 27 and 28, 2026, so Prime and the SBA 7(a) maximum allowable rate cannot change on a policy move before then.",
+    text: "The last FOMC meeting of 2026 is scheduled for December 8 and 9, so Prime and the SBA 7(a) maximum allowable rate cannot change on a policy move before then.",
     sourceName: "FOMC meeting calendar, 2026",
     publisher: "Board of Governors of the Federal Reserve System",
     url: "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
-    asOf: "2026-10-01",
-    verified: V4,
+    asOf: "2026-11-18",
+    verified: V6,
+    note: "Re-read November 30, 2026, when the calendar carried a November 18, 2026 page date. This entry previously pointed at the October 27 and 28 meeting as the next one. That meeting held the target range at 3-3/4 to 4 percent, so neither Prime nor the SBA 7(a) maximum allowable rate moved on it, and the upper limit of the target range is still 4.00%.",
   },
 
   /* --------------------------------------------------------------- SBA */

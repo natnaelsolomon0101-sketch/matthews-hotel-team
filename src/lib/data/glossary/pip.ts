@@ -50,8 +50,8 @@ export const entry: GlossaryEntry = {
       publisher: "HVS",
     },
     {
-      label: "AHLA Lodging Industry Investment Council",
-      url: "https://www.ahla.com/resource-center",
+      label: "AHLA Resource Hub",
+      url: "https://www.ahla.com/resource-hub",
       publisher: "AHLA",
     },
     {
@@ -90,6 +90,6 @@ export const entry: GlossaryEntry = {
     "select-service-vs-full-service-capital-markets-2026",
     "hotel-owners-refinancing-wave-2026",
   ],
-  lastUpdated: "2026-09-18",
+  lastUpdated: "2026-11-30",
   authorSlug: "luke-thompson",
 };
