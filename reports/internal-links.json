@@ -1,6 +1,6 @@
 {
-  "runAt": "2026-11-30T13:14:05.534Z",
-  "base": "http://localhost:36767",
+  "runAt": "2026-11-30T14:35:36.629Z",
+  "base": "http://localhost:46211",
   "edges": [
     {
       "from": "/",
@@ -4177,6 +4177,10 @@
     {
       "from": "/sitemap",
       "to": "/hotel-financing/forgiven-debt-tax"
+    },
+    {
+      "from": "/sitemap",
+      "to": "/hotel-financing/interest-rate-swaps"
     },
     {
       "from": "/sitemap",
@@ -41524,6 +41528,10 @@
     },
     {
       "from": "/glossary/sofr",
+      "to": "/hotel-financing/interest-rate-swaps"
+    },
+    {
+      "from": "/glossary/sofr",
       "to": "/buy-a-hotel"
     },
     {
@@ -44569,6 +44577,10 @@
     {
       "from": "/hotel-financing",
       "to": "/hotel-financing/forgiven-debt-tax"
+    },
+    {
+      "from": "/hotel-financing",
+      "to": "/hotel-financing/interest-rate-swaps"
     },
     {
       "from": "/hotel-financing",
@@ -49072,6 +49084,10 @@
     },
     {
       "from": "/hotel-financing/loan-assumption",
+      "to": "/hotel-financing/interest-rate-swaps"
+    },
+    {
+      "from": "/hotel-financing/loan-assumption",
       "to": "/hotel-financing/usda-b-and-i-loans"
     },
     {
@@ -50285,6 +50301,10 @@
     {
       "from": "/hotel-financing/prepayment-penalties",
       "to": "/team/luke-thompson"
+    },
+    {
+      "from": "/hotel-financing/prepayment-penalties",
+      "to": "/hotel-financing/interest-rate-swaps"
     },
     {
       "from": "/hotel-financing/prepayment-penalties",
@@ -53588,6 +53608,10 @@
     },
     {
       "from": "/hotel-financing/interest-rate-caps",
+      "to": "/hotel-financing/interest-rate-swaps"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-caps",
       "to": "/glossary/yield-maintenance"
     },
     {
@@ -54572,6 +54596,214 @@
     },
     {
       "from": "/hotel-financing/forgiven-debt-tax",
+      "to": "/sitemap"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/images/matthews-logo.jpg"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/_next/static/chunks/971af7bd7354d30d.css"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/_next/static/chunks/e424f29603c31593.js"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/hotel-financing/interest-rate-swaps.md"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/favicon.ico"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/listings"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/hotel-financing"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/sell-a-hotel"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/hotel-valuation"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/rates"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/about"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/team"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/contact"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/team/luke-thompson"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/hotel-financing/interest-rate-caps"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/glossary/sofr"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/hotel-financing/prepayment-penalties"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/hotel-financing/refinance-or-sell"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/hotel-financing/loan-assumption"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/hotel-financing/covenants-and-cash-management"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/hotel-financing/chapter-11-bankruptcy"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/hotel-financing/loan-workouts"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/hotel-financing/bank-failure"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/team/miles-cortez"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/glossary"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/glossary/yield-maintenance"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/glossary/defeasance"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/buy-a-hotel"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/hotel-franchise-costs"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/hotel-industry"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/tools"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/rates/methodology"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/data/hotel-financing-statistics"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/data/sba-hotel-lending"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/research/mhi"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/research"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/hotels-for-sale"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/markets"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/closed"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/process"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/services"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/services/investment-sales"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/services/capital-markets"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/services/acquisition-advisory"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/offices/austin"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/offices/denver"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/insights"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/press"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/developers"
+    },
+    {
+      "from": "/hotel-financing/interest-rate-swaps",
       "to": "/sitemap"
     },
     {
@@ -78047,6 +78279,7 @@
         "/hotel-financing/mechanics-liens",
         "/hotel-financing/bank-failure",
         "/hotel-financing/forgiven-debt-tax",
+        "/hotel-financing/interest-rate-swaps",
         "/sell-a-hotel/1031-without-buying-another-hotel",
         "/sell-a-hotel/asset-sale-vs-entity-sale",
         "/sell-a-hotel/broker-fees",
@@ -88367,6 +88600,7 @@
         "/hotel-financing/bridge-loans",
         "/hotel-financing/refinance",
         "/hotel-financing/bank-failure",
+        "/hotel-financing/interest-rate-swaps",
         "/buy-a-hotel",
         "/hotel-franchise-costs",
         "/hotel-industry",
@@ -89219,6 +89453,7 @@
         "/hotel-financing/sba-size-standards",
         "/hotel-financing/bank-failure",
         "/hotel-financing/forgiven-debt-tax",
+        "/hotel-financing/interest-rate-swaps",
         "/team/miles-cortez",
         "/buy-a-hotel",
         "/glossary",
@@ -90476,6 +90711,7 @@
         "/glossary/non-recourse-carve-outs",
         "/hotel-financing/non-recourse-loans",
         "/hotel-financing/sba-7a-vs-504",
+        "/hotel-financing/interest-rate-swaps",
         "/hotel-financing/usda-b-and-i-loans",
         "/sell-a-hotel/documents-needed",
         "/hotel-financing/pip-and-renovation-loans",
@@ -90816,6 +91052,7 @@
         "/team",
         "/contact",
         "/team/luke-thompson",
+        "/hotel-financing/interest-rate-swaps",
         "/team/miles-cortez",
         "/hotel-financing/cmbs-loans",
         "/hotel-financing/refinance-or-sell",
@@ -91731,6 +91968,7 @@
         "/tools/dscr-calculator",
         "/hotel-financing/loan-maturities-2026-2027",
         "/hotel-financing/bank-failure",
+        "/hotel-financing/interest-rate-swaps",
         "/glossary/yield-maintenance",
         "/glossary/defeasance",
         "/hotel-financing/hotel-loan-rates",
@@ -91979,6 +92217,64 @@
         "/hotel-financing/deduct-or-capitalize-a-renovation",
         "/glossary",
         "/glossary/non-recourse-carve-outs",
+        "/buy-a-hotel",
+        "/hotel-franchise-costs",
+        "/hotel-industry",
+        "/tools",
+        "/rates/methodology",
+        "/data/hotel-financing-statistics",
+        "/data/sba-hotel-lending",
+        "/research/mhi",
+        "/research",
+        "/hotels-for-sale",
+        "/markets",
+        "/closed",
+        "/process",
+        "/services",
+        "/services/investment-sales",
+        "/services/capital-markets",
+        "/services/acquisition-advisory",
+        "/offices/austin",
+        "/offices/denver",
+        "/insights",
+        "/press",
+        "/developers",
+        "/sitemap"
+      ],
+      "missing": []
+    },
+    {
+      "url": "/hotel-financing/interest-rate-swaps",
+      "outboundInternal": [
+        "/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+        "/images/matthews-logo.jpg",
+        "/_next/static/chunks/971af7bd7354d30d.css",
+        "/_next/static/chunks/e424f29603c31593.js",
+        "/",
+        "/hotel-financing/interest-rate-swaps.md",
+        "/favicon.ico",
+        "/listings",
+        "/hotel-financing",
+        "/sell-a-hotel",
+        "/hotel-valuation",
+        "/rates",
+        "/about",
+        "/team",
+        "/contact",
+        "/team/luke-thompson",
+        "/hotel-financing/interest-rate-caps",
+        "/glossary/sofr",
+        "/hotel-financing/prepayment-penalties",
+        "/hotel-financing/refinance-or-sell",
+        "/hotel-financing/loan-assumption",
+        "/hotel-financing/covenants-and-cash-management",
+        "/hotel-financing/chapter-11-bankruptcy",
+        "/hotel-financing/loan-workouts",
+        "/hotel-financing/bank-failure",
+        "/team/miles-cortez",
+        "/glossary",
+        "/glossary/yield-maintenance",
+        "/glossary/defeasance",
         "/buy-a-hotel",
         "/hotel-franchise-costs",
         "/hotel-industry",

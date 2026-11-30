@@ -124,6 +124,79 @@ CSV still points at rather than genuine content gaps.
 
 ## Run notes
 
+**2026-11-30, Content Writer (PR #127).** Shipped `/hotel-financing/interest-rate-swaps`, H1 "My hotel loan has an
+interest rate swap. What happens when I sell or refinance?" Sections A to E are complete, F is SKIPPED, G is blocked and
+H and J were fully ticked, so the pick came from a coverage scan of `src/lib/data/` run after listing open PRs:
+"ISDA", "SNDA" and "assignment of rents" appeared in **zero** files, and "swap" appeared in 8 files but in every one of
+them only as a one-line comparison against a rate cap. Two pages tell an owner a swap "can be expensive to end early"
+and neither says what the number is made of. Every floating-rate bank loan of the last four years carries a hedge, so
+on this site's core subject, the 2026 and 2027 maturity wave, the breakage number is a line on the closing statement
+the site said nothing about. None of the 16 open PRs from the pause period claims the topic.
+
+**The find of this run.** The termination amount can be money to the owner. You pay fixed and receive floating, so a
+rise in rates since signing makes the swap an asset, and the dealer writes the check at closing; most hotel coverage
+treats breakage as a penalty, which is what a fixed-rate loan's yield maintenance is and a swap is not. Second find:
+the daily mark is not the quote and the rule itself says so. 17 CFR 23.431(d)(3) makes a registered dealer provide a
+daily mark on an uncleared, non-variation-margined swap, and 23.431(d)(4)(ii) makes it tell you the mark is an estimate
+that may not be a price at which either side would replace or terminate the swap and may differ from the dealer's own
+books. Third, and the one no general article carries: the terms borrowers are told are bank policy are a federal rule.
+The swap dealer definition at 17 CFR 1.3, paragraph (5), excludes loan-origination swaps from dealer status only if the
+swap is entered no earlier than 90 days before and no later than 180 days after the loan, its duration does not extend
+beyond termination of the loan, the bank funds at least 10 percent of the maximum principal, and the aggregate notional
+is at no time more than the principal outstanding. That is why the swap cannot outlast the loan, cannot exceed the
+balance, and has to be signed near closing. Fourth: the de minimis threshold is $8 billion of dealing notional over 12
+months and loan-origination swaps do not count toward it, so the bank on your confirmation may not be a registered
+dealer at all and the subpart H duties may not bind it. Fifth: handing the swap to the buyer is a taxable event for the
+seller, because 26 CFR 1.446-3(h)(1) counts an assignment as a termination payment and (h)(2) recognizes it in the year
+of the assignment. Sixth: the tax character turns on a same-day signature, 26 CFR 1.1221-2(f)(1), with (g)(1)(i)
+binding as to gain and (g)(2)(i) binding the other way, so a missed identification can leave ordinary gain and a loss
+whose character is decided without the hedging rules. Seventh: a Chapter 11 filing does not buy time on the swap,
+11 U.S.C. 560 and 362(b)(17), and on a bank failure 12 U.S.C. 1821(e)(8)(G)(ii) suspends payment obligations only until
+the earlier of notice of transfer or 5:00 p.m. eastern on the business day after the receiver is appointed.
+
+**Four sourcing notes for the next run.** The **eCFR versioner API needs `--compressed` and a date no later than the
+title's own latest issue date**, which is not today: `GET api/versioner/v1/titles.json` prints `latest_issue_date` per
+title, and on 2026-11-30 that was 2026-11-16 for title 17 and 2026-11-25 for title 12, so a request dated 2026-11-28
+answers 404 with the reason in the body. The `/current/title-17/section-23.431` HTML pages **302 to
+`unblock.federalregister.gov`** from this environment, so the versioner XML is the only readable route and is also the
+exact text cited. `www.law.cornell.edu` served 7 U.S.C. 1a (332 KB, so grep the stripped text rather than hunting
+anchors), 11 U.S.C. 101, 362 and 560, 12 U.S.C. 1821 (859 KB) and 26 CFR 1.446-3, 1.446-4 and 1.1221-2, all at 200 to
+curl with a browser user agent. The **New York Fed's rate API takes an explicit date**:
+`markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=&endDate=` is stable where `last/1.json` moves
+daily and would strand the citation. Treasury's `daily-treasury-rates.csv/2026/all` serves the whole year of the par
+yield curve to curl in 18 KB. One trap worth recording: **17 CFR 23.431(b) is now [Reserved]**, so the pre-trade
+mid-market mark that older commentary cites is gone; the daily mark in (d)(3) is the live entitlement.
+
+**What the page does not print.** No SOFR swap curve, because no free public source publishes one: the replacement rate
+in the worked example is labeled an assumption of the hypothetical and the sourced work is done by the index and the
+Treasury curve. No dealer credit or funding charge, no collateral call threshold and no independent amount, none of
+which is published; 12 CFR 349.4(c) is quoted instead, because it hands the decision to the bank in terms. No
+resolution of the character question for an unidentified hotel loan swap, because no public source resolves it in one
+line, and the page says so rather than guessing. The service-claims rule in section N is honoured: the brand sentence
+offers replacement debt from $5 million and hotel sales from $2 million, both confirmed, and says the team does not
+quote, price or unwind swaps and does not give tax advice. `scripts/claims-audit.mjs` returns six rows for the new
+page, all OK.
+
+**One length note.** The page lands at exactly 2,500 words against the brief's 2,500 ceiling, after five trimming
+passes from 3,246. One takeaway was cut because section 2 and FAQ 2 already carried it, no citation, figure or internal
+link was cut, and all 17 sources stayed cited. Every figure in the worked example and the body is recomputed by
+`scripts/check-swap-math.mjs`, committed alongside the page: 86 assertions covering the 6.45 percent synthetic fixed
+rate against 6.58 percent floating, the 13 basis point current carry worth $18,200 a year and $4,550 a quarter, the 45
+basis point gap at $63,000 a year and $15,750 a quarter, the 1.1725 percent quarterly discount rate and the 7.5939
+annuity factor, the $119,603.61 termination amount, the $6,396.39 discounting benefit against $126,000 undiscounted,
+the 0.854 percent and 85.4 basis points of the loan and $996.70 a key, the reverse direction at a 4.75 percent fixed
+rate, the $61,225.82 one-year and $228,325.05 four-year amounts at 163.1 basis points, and the statutory thresholds.
+Reciprocal links added from `/hotel-financing/interest-rate-caps`, `/hotel-financing/prepayment-penalties` and
+`/hotel-financing/loan-assumption`, plus `relatedAnswers` on `/glossary/sofr`. `lastUpdated` moved only on those four
+edited files. No existing number changed.
+
+**Production is paused, day 33, and AGENTS.md 3.6 could not be completed.** `matthewshotelmarkets.com` answered HTTP
+503 at the start of this run, as it has since 2026-10-29, and the maintainer run of 2026-11-27 recorded the reason in
+the response header: `x-vercel-error: DEPLOYMENT_PAUSED`. That is a Vercel dashboard state for this project, not a code
+fault and not a bot challenge, so no agent can clear it from the repo and merging this PR will not serve the page
+publicly. The post-merge production check was not run beyond the single allowed request, issue #89 stays open, and 16
+agent PRs from the pause period are still open. This needs Nate in the Vercel dashboard.
+
 **2026-11-27, Content Writer (PR #125).** Shipped `/hotel-financing/forgiven-debt-tax`, H1 "My lender forgave part of my
 hotel loan. Do I owe tax on it?" Sections A to E are complete, F is SKIPPED, G is blocked and H and J were fully ticked, so
 the pick came from a coverage scan of `src/lib/data/` run after `list_pull_requests state=open`: "section 108", "Form 982",
