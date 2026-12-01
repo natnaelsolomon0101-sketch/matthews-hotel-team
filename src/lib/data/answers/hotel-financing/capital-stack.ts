@@ -14,7 +14,7 @@ export const page: AnswerPage = {
   title: "Hotel Capital Stack: Layers, Order and Example (2026)",
   h1: "What is a hotel capital stack, and how do I build one?",
   description: "The layers that pay for a hotel, in order: senior debt, C-PACE, mezzanine, preferred equity, key money and common equity, with a worked $20M example.",
-  lastUpdated: "2026-10-01",
+  lastUpdated: "2026-12-01",
   authorSlug: "luke-thompson",
   reviewerSlug: "miles-cortez",
   targetPrompts: [
@@ -123,7 +123,7 @@ export const page: AnswerPage = {
   originalDataPoint: {
     source: "rates",
     ref: "/rates",
-    sentence: "Matthews Hotel Markets' October 2026 rate sheet puts the 10-year Treasury at 5.29%, SOFR at 3.90% and the 25-year SBA 504 debenture at 6.54% as of September 30, 2026. It prints no mezzanine, preferred equity or C-PACE pricing, because none is published.[6]"
+    sentence: "Matthews Hotel Markets' December 2026 rate sheet puts the 10-year Treasury at 4.93%, SOFR at 4.03% and the 25-year SBA 504 debenture at 6.57% as of November 30, 2026. It prints no mezzanine, preferred equity or C-PACE pricing, because none is published.[6]"
   },
   workedExample: {
     label: "Hypothetical: a $20.0M hotel acquisition and PIP, built two ways",
@@ -165,7 +165,7 @@ export const page: AnswerPage = {
       label: "SOP 50 10 8, Lender and Development Company Loan Programs (effective June 1, 2025), Section C, Ch. 1: debenture limits (Para. D.1, p. 351); borrower's contribution and the Limited or Special Purpose Property list (Para. E.1.c, pp. 354-355); 504 refinance loan-to-value limit (Para. C.10, p. 342)",
       url: "https://legacy.sba.gov/document/sop-50-10-lender-development-company-loan-programs",
       publisher: "U.S. Small Business Administration",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 2,
@@ -197,10 +197,10 @@ export const page: AnswerPage = {
     },
     {
       n: 6,
-      label: "Matthews Hotel Markets October 2026 rate sheet",
+      label: "Matthews Hotel Markets December 2026 rate sheet",
       url: "/rates",
       publisher: "Matthews Hotel Markets",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 7,

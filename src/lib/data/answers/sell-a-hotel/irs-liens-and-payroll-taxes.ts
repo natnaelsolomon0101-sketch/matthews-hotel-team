@@ -44,7 +44,7 @@ export const page: AnswerPage = {
   description:
     "A filed federal tax lien reaches the hotel and your buyer. How a section 6325 discharge works, the 45-day rule, and why the penalty follows you personally.",
   h1: "Can I sell my hotel if I owe the IRS back payroll taxes?",
-  lastUpdated: "2026-11-19",
+  lastUpdated: "2026-12-01",
   authorSlug: "nate-solomon",
   reviewerSlug: "luke-thompson",
   targetPrompts: [
@@ -175,12 +175,12 @@ export const page: AnswerPage = {
     source: "rates",
     ref: "/rates",
     sentence:
-      "Matthews Hotel Markets' October 2026 rate sheet shows Prime at 7.00 percent as of September 30, 2026.[22] The IRS underpayment rate for the fourth quarter of 2026 is the same 7 percent, with one difference that matters: the IRS compounds it daily, so a year of it is 7.250 percent.[10] Unpaid payroll tax is the only creditor that records against title without asking.",
+      "Matthews Hotel Markets' December 2026 rate sheet shows Prime at 7.00 percent as of November 30, 2026.[22] The IRS underpayment rate for the fourth quarter of 2026 is the same 7 percent, with one difference that matters: the IRS compounds it daily, so a year of it is 7.250 percent.[10] Unpaid payroll tax is the only creditor that records against title without asking.",
   },
   workedExample: {
     label:
       "Hypothetical: a 96-key select-service hotel, four unpaid quarters, and two sale prices",
-    body: "Hypothetical, not a transaction, and every payroll input is an assumption rather than a benchmark. A single-member LLC owns the hotel. Gross wages are $420,000 a quarter, federal income tax withheld is $50,400 of that, or 12.0 percent, and deposits stopped for four consecutive quarters.\n\nWhat was owed. Social security is 6.2 percent and Medicare 1.45 percent, each on the employee and the employer, so 7.65 percent a side.[18] The employee side is $420,000 times 0.0765, or $32,130, and the employer side is the same. Trust fund tax per quarter is the $50,400 withheld plus that $32,130, or $82,530, and total Form 941 liability is $114,660. Over four quarters: $1,680,000 of wages, $330,120 of trust fund tax, $128,520 of employer tax, $458,640 in all. The trust fund share is 72.0 percent.\n\nWhat it grew to. The failures ran past 15 days, so section 6656 takes 10 percent, which is $45,864; had they reached the final tier it would be 15 percent, or $68,796, another $22,932.[17] One year of interest on the $458,640 plus the $45,864, at the fourth-quarter 2026 rate of 7 percent compounded daily, is $36,577.[10] The balance a notice of lien would show is $541,081.\n\nThe first sale. The hotel sells for $9,400,000. The first mortgage, recorded years before the notice of lien, takes $7,900,000, and brokerage and closing costs at 5.0 percent take $470,000. That leaves $1,030,000, the value of the government's interest after liens with priority, so 6325(b)(2)(A) is satisfied by paying the full $541,081 and the owner keeps $488,919: the lien took 52.5 percent of the equity.[3] The double test would have needed $1,082,162 of other property left behind the lien.[3]\n\nThe same hotel $900,000 lower. Price $8,500,000, the same mortgage, costs of $425,000, so $175,000 is left. The IRS can be paid that, or discharge for nothing under 6325(b)(2)(B) if Advisory values its interest at zero.[3] Either way the owner nets $0 and still owes $366,081, and the $330,120 of trust fund tax inside it stays exposed to a 100 percent section 6672 penalty that bankruptcy would not discharge.[7][8][9]\n\nTwo timing costs. Forty-five days of carry on the $7,900,000 mortgage at the 7.00 percent Prime on the October 2026 rate sheet is $68,178, which is what it costs to learn the 45-day rule late rather than early.[22][15] And a lender asked to advance one quarter of payroll, $420,000, during a workout accepts a section 3505(b) ceiling of $105,000.[20]\n\nEvery figure above was recomputed by scripts/check-payroll-lien-math.mjs.",
+    body: "Hypothetical, not a transaction, and every payroll input is an assumption rather than a benchmark. A single-member LLC owns the hotel. Gross wages are $420,000 a quarter, federal income tax withheld is $50,400 of that, or 12.0 percent, and deposits stopped for four consecutive quarters.\n\nWhat was owed. Social security is 6.2 percent and Medicare 1.45 percent, each on the employee and the employer, so 7.65 percent a side.[18] The employee side is $420,000 times 0.0765, or $32,130, and the employer side is the same. Trust fund tax per quarter is the $50,400 withheld plus that $32,130, or $82,530, and total Form 941 liability is $114,660. Over four quarters: $1,680,000 of wages, $330,120 of trust fund tax, $128,520 of employer tax, $458,640 in all. The trust fund share is 72.0 percent.\n\nWhat it grew to. The failures ran past 15 days, so section 6656 takes 10 percent, which is $45,864; had they reached the final tier it would be 15 percent, or $68,796, another $22,932.[17] One year of interest on the $458,640 plus the $45,864, at the fourth-quarter 2026 rate of 7 percent compounded daily, is $36,577.[10] The balance a notice of lien would show is $541,081.\n\nThe first sale. The hotel sells for $9,400,000. The first mortgage, recorded years before the notice of lien, takes $7,900,000, and brokerage and closing costs at 5.0 percent take $470,000. That leaves $1,030,000, the value of the government's interest after liens with priority, so 6325(b)(2)(A) is satisfied by paying the full $541,081 and the owner keeps $488,919: the lien took 52.5 percent of the equity.[3] The double test would have needed $1,082,162 of other property left behind the lien.[3]\n\nThe same hotel $900,000 lower. Price $8,500,000, the same mortgage, costs of $425,000, so $175,000 is left. The IRS can be paid that, or discharge for nothing under 6325(b)(2)(B) if Advisory values its interest at zero.[3] Either way the owner nets $0 and still owes $366,081, and the $330,120 of trust fund tax inside it stays exposed to a 100 percent section 6672 penalty that bankruptcy would not discharge.[7][8][9]\n\nTwo timing costs. Forty-five days of carry on the $7,900,000 mortgage at the 7.00 percent Prime on the December 2026 rate sheet is $68,178, which is what it costs to learn the 45-day rule late rather than early.[22][15] And a lender asked to advance one quarter of payroll, $420,000, during a workout accepts a section 3505(b) ceiling of $105,000.[20]\n\nEvery figure above was recomputed by scripts/check-payroll-lien-math.mjs.",
   },
   faq: [
     {
@@ -387,10 +387,10 @@ export const page: AnswerPage = {
     },
     {
       n: 22,
-      label: "Hotel debt rate sheet, October 2026 edition",
+      label: "Hotel debt rate sheet, December 2026 edition",
       url: "/rates",
       publisher: "Matthews Hotel Markets (first-party)",
-      accessed: "2026-11-19",
+      accessed: "2026-12-01",
     },
   ],
   related: {

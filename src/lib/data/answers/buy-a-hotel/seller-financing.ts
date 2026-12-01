@@ -17,7 +17,7 @@ export const page: AnswerPage = {
   title: "Seller Financing for a Hotel Purchase: How It Works",
   h1: "Can I get seller financing to buy a hotel?",
   description: "When a hotel seller will carry a note, how SBA counts it toward your down payment, what the bank requires, and how the IRS taxes the seller. With sources.",
-  lastUpdated: "2026-10-26",
+  lastUpdated: "2026-12-01",
   authorSlug: "nate-solomon",
   reviewerSlug: "luke-thompson",
   targetPrompts: [
@@ -56,7 +56,7 @@ export const page: AnswerPage = {
     {
       h2: "What interest rate does a seller note need to carry?",
       lead: "At least the IRS applicable federal rate for its term, or the IRS will treat part of the principal as interest.",
-      body: "IRS Publication 537 says an installment sale contract generally has adequate stated interest if its rate is at least the test rate, which is built from the applicable federal rate (AFR). The AFR depends on the note's term: the short-term rate for 3 years or less, the mid-term rate for over 3 and up to 9 years, and the long-term rate for over 9 years.[4] If the contract does not provide adequate stated interest, section 1274 or section 483 recharacterizes part of the stated principal as interest.[4]\n\nFor October 2026 the annual AFRs are 4.25 percent short-term, 4.61 percent mid-term and 5.22 percent long-term.[2] Those are tax floors, not market rates. A second-position note behind a hotel mortgage is riskier than a Treasury, and the seller is entitled to price it that way. For context, Matthews Hotel Markets' rate sheet shows the 10-year Treasury at 5.29 percent on September 30, 2026 and the SBA 7(a) maximum variable rate at 10.00 percent.[9]"
+      body: "IRS Publication 537 says an installment sale contract generally has adequate stated interest if its rate is at least the test rate, which is built from the applicable federal rate (AFR). The AFR depends on the note's term: the short-term rate for 3 years or less, the mid-term rate for over 3 and up to 9 years, and the long-term rate for over 9 years.[4] If the contract does not provide adequate stated interest, section 1274 or section 483 recharacterizes part of the stated principal as interest.[4]\n\nFor October 2026 the annual AFRs are 4.25 percent short-term, 4.61 percent mid-term and 5.22 percent long-term.[2] Those are tax floors, not market rates. A second-position note behind a hotel mortgage is riskier than a Treasury, and the seller is entitled to price it that way. For context, Matthews Hotel Markets' rate sheet shows the 10-year Treasury at 4.93 percent on November 30, 2026 and the SBA 7(a) maximum variable rate at 10.00 percent.[9]"
     },
     {
       h2: "I am the seller. How is a carried note taxed?",
@@ -107,7 +107,7 @@ export const page: AnswerPage = {
   originalDataPoint: {
     source: "rates",
     ref: "/rates",
-    sentence: "Matthews Hotel Markets' October 2026 rate sheet puts the SBA 7(a) maximum variable rate at 10.00 percent and the 25-year SBA 504 debenture at 6.54 percent.[9] A seller note is priced between the IRS floor and what that senior debt costs, by negotiation."
+    sentence: "Matthews Hotel Markets' December 2026 rate sheet puts the SBA 7(a) maximum variable rate at 10.00 percent and the 25-year SBA 504 debenture at 6.57 percent.[9] A seller note is priced between the IRS floor and what that senior debt costs, by negotiation."
   },
   workedExample: {
     label: "Hypothetical: a seller note inside an SBA 7(a) hotel purchase, from both sides",
@@ -153,7 +153,7 @@ export const page: AnswerPage = {
       label: "SOP 50 10 8, Lender and Development Company Loan Programs (effective June 1, 2025), Section B, Ch. 1: equity requirements for changes of ownership and Standby Agreements (pp. 131-133)",
       url: "https://legacy.sba.gov/document/sop-50-10-lender-development-company-loan-programs",
       publisher: "U.S. Small Business Administration",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 2,
@@ -167,7 +167,7 @@ export const page: AnswerPage = {
       label: "SOP 50 10 8, Section B, Ch. 1: debt service definition, 1.15 debt service coverage requirement, and seller financing and standby agreements in the credit memorandum (pp. 129-130)",
       url: "https://legacy.sba.gov/document/sop-50-10-lender-development-company-loan-programs",
       publisher: "U.S. Small Business Administration",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 4,
@@ -181,21 +181,21 @@ export const page: AnswerPage = {
       label: "SOP 50 10 8, Section B, Ch. 5: verifying equity injection, borrowed funds and seller financing in excess of the minimum injection (p. 320)",
       url: "https://legacy.sba.gov/document/sop-50-10-lender-development-company-loan-programs",
       publisher: "U.S. Small Business Administration",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 6,
       label: "SOP 50 10 8, Section B, Ch. 1: 7(a) loan maturities, real estate loans must not exceed 25 years (p. 120)",
       url: "https://legacy.sba.gov/document/sop-50-10-lender-development-company-loan-programs",
       publisher: "U.S. Small Business Administration",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 7,
       label: "SOP 50 10 8, Section B, Ch. 1: refinancing debt used to finance a change of ownership, seller note in place and current for 24 months (p. 112)",
       url: "https://legacy.sba.gov/document/sop-50-10-lender-development-company-loan-programs",
       publisher: "U.S. Small Business Administration",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 8,
@@ -206,10 +206,10 @@ export const page: AnswerPage = {
     },
     {
       n: 9,
-      label: "Matthews Hotel Markets October 2026 rate sheet",
+      label: "Matthews Hotel Markets December 2026 rate sheet",
       url: "/rates",
       publisher: "Matthews Hotel Markets (first-party)",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     }
   ],
   related: {

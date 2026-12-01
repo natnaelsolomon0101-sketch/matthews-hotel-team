@@ -1,6 +1,6 @@
 {
-  "runAt": "2026-11-30T14:35:36.629Z",
-  "base": "http://localhost:46211",
+  "runAt": "2026-12-01T13:35:05.690Z",
+  "base": "http://localhost:36583",
   "edges": [
     {
       "from": "/",
@@ -2980,6 +2980,10 @@
     },
     {
       "from": "/rates",
+      "to": "/rates/2026-12"
+    },
+    {
+      "from": "/rates",
       "to": "/rates/2026-10"
     },
     {
@@ -4589,6 +4593,10 @@
     {
       "from": "/sitemap",
       "to": "/rates/methodology"
+    },
+    {
+      "from": "/sitemap",
+      "to": "/rates/2026-12"
     },
     {
       "from": "/sitemap",
@@ -43987,6 +43995,182 @@
       "to": "/sitemap"
     },
     {
+      "from": "/rates/2026-12",
+      "to": "/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/images/matthews-logo.jpg"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/_next/static/chunks/971af7bd7354d30d.css"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/_next/static/chunks/e424f29603c31593.js"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/favicon.ico"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/listings"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/hotel-financing"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/sell-a-hotel"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/hotel-valuation"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/rates"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/about"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/team"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/contact"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/rates/methodology"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/research/mhi"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/rates.json"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/rates.csv"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/rates/2026-10"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/rates/2026-09"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/team/luke-thompson"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/team/nate-solomon"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/services/capital-markets"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/data/hotel-financing-statistics"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/glossary"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/research"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/buy-a-hotel"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/hotel-franchise-costs"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/hotel-industry"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/tools"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/data/sba-hotel-lending"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/hotels-for-sale"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/markets"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/closed"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/process"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/services"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/services/investment-sales"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/services/acquisition-advisory"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/offices/austin"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/offices/denver"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/insights"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/press"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/developers"
+    },
+    {
+      "from": "/rates/2026-12",
+      "to": "/sitemap"
+    },
+    {
       "from": "/rates/2026-10",
       "to": "/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
     },
@@ -44057,6 +44241,10 @@
     {
       "from": "/rates/2026-10",
       "to": "/rates.csv"
+    },
+    {
+      "from": "/rates/2026-10",
+      "to": "/rates/2026-12"
     },
     {
       "from": "/rates/2026-10",
@@ -44229,6 +44417,10 @@
     {
       "from": "/rates/2026-09",
       "to": "/rates.csv"
+    },
+    {
+      "from": "/rates/2026-09",
+      "to": "/rates/2026-12"
     },
     {
       "from": "/rates/2026-09",
@@ -77949,6 +78141,7 @@
         "/research/mhi",
         "/rates.json",
         "/rates.csv",
+        "/rates/2026-12",
         "/rates/2026-10",
         "/rates/2026-09",
         "/team/luke-thompson",
@@ -78382,6 +78575,7 @@
         "/tools/debt-yield-calculator",
         "/tools/cap-rate-calculator",
         "/rates/methodology",
+        "/rates/2026-12",
         "/rates/2026-10",
         "/rates/2026-09",
         "/data/hotel-financing-statistics",
@@ -89291,6 +89485,56 @@
       "missing": []
     },
     {
+      "url": "/rates/2026-12",
+      "outboundInternal": [
+        "/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+        "/images/matthews-logo.jpg",
+        "/_next/static/chunks/971af7bd7354d30d.css",
+        "/_next/static/chunks/e424f29603c31593.js",
+        "/",
+        "/favicon.ico",
+        "/listings",
+        "/hotel-financing",
+        "/sell-a-hotel",
+        "/hotel-valuation",
+        "/rates",
+        "/about",
+        "/team",
+        "/contact",
+        "/rates/methodology",
+        "/research/mhi",
+        "/rates.json",
+        "/rates.csv",
+        "/rates/2026-10",
+        "/rates/2026-09",
+        "/team/luke-thompson",
+        "/team/nate-solomon",
+        "/services/capital-markets",
+        "/data/hotel-financing-statistics",
+        "/glossary",
+        "/research",
+        "/buy-a-hotel",
+        "/hotel-franchise-costs",
+        "/hotel-industry",
+        "/tools",
+        "/data/sba-hotel-lending",
+        "/hotels-for-sale",
+        "/markets",
+        "/closed",
+        "/process",
+        "/services",
+        "/services/investment-sales",
+        "/services/acquisition-advisory",
+        "/offices/austin",
+        "/offices/denver",
+        "/insights",
+        "/press",
+        "/developers",
+        "/sitemap"
+      ],
+      "missing": []
+    },
+    {
       "url": "/rates/2026-10",
       "outboundInternal": [
         "/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
@@ -89311,6 +89555,7 @@
         "/research/mhi",
         "/rates.json",
         "/rates.csv",
+        "/rates/2026-12",
         "/rates/2026-09",
         "/team/luke-thompson",
         "/team/nate-solomon",
@@ -89360,6 +89605,7 @@
         "/research/mhi",
         "/rates.json",
         "/rates.csv",
+        "/rates/2026-12",
         "/rates/2026-10",
         "/team/luke-thompson",
         "/team/nate-solomon",

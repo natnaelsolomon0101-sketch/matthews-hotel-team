@@ -22,7 +22,7 @@ export const page: AnswerPage = {
   description:
     "Why most hotel PIP spending capitalizes under 26 CFR 1.263(a)-3, which safe harbors reach a hotel, and what section 179 still expenses in 2026.",
   h1: "Can I deduct my hotel renovation or do I have to capitalize it?",
-  lastUpdated: "2026-11-20",
+  lastUpdated: "2026-12-01",
   authorSlug: "luke-thompson",
   reviewerSlug: "miles-cortez",
   targetPrompts: [
@@ -166,7 +166,7 @@ export const page: AnswerPage = {
     source: "rates",
     ref: "/rates",
     sentence:
-      "Matthews Hotel Markets' October 2026 rate sheet puts SOFR, the index a future-funding PIP facility floats over, at 3.90% for September 30, 2026, and marks the spread as not yet published, as it does every lender-set term.[11] The renovation is financed in cash and deducted on a schedule, and the two do not line up: on the hypothetical below, 75.0 percent of the spend buys no first-year deduction at all.",
+      "Matthews Hotel Markets' December 2026 rate sheet puts SOFR, the index a future-funding PIP facility floats over, at 4.03% for November 30, 2026, and marks the spread as not yet published, as it does every lender-set term.[11] The renovation is financed in cash and deducted on a schedule, and the two do not line up: on the hypothetical below, 75.0 percent of the spend buys no first-year deduction at all.",
   },
   workedExample: {
     label: "Hypothetical: $3,540,000 PIP on a 118-key select-service hotel",
@@ -282,10 +282,10 @@ export const page: AnswerPage = {
     },
     {
       n: 11,
-      label: "Matthews Hotel Markets October 2026 rate sheet",
+      label: "Matthews Hotel Markets December 2026 rate sheet",
       url: "/rates",
       publisher: "Matthews Hotel Markets",
-      accessed: "2026-11-20",
+      accessed: "2026-12-01",
     },
     {
       n: 12,

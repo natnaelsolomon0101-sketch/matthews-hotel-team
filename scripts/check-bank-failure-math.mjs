@@ -6,7 +6,7 @@
  *   node scripts/check-bank-failure-math.mjs
  *
  * Assumptions are labeled on the page as hypothetical. Published inputs:
- * SOFR 3.90% as of September 30, 2026 (Matthews Hotel Markets rate sheet,
+ * SOFR 4.03% as of November 30, 2026 (Matthews Hotel Markets rate sheet,
  * October 2026 edition); 4,205 FDIC-insured institutions in the third quarter
  * 2026 Quarterly Banking Profile; six failures on the FDIC Failed Bank List
  * in 2026 through September 25, 2026; the $250,000 standard maximum deposit
@@ -27,7 +27,7 @@ const is = (label, got, want) => {
 };
 
 // ---- Published inputs -----------------------------------------------------
-const SOFR = 0.0390;              // rate sheet, October 2026 edition, as of 2026-09-30
+const SOFR = 0.0403;              // rate sheet, December 2026 edition, as of 2026-11-30
 const SMDIA = 250000;             // 12 U.S.C. 1821(a)(1)(E)
 const INSTITUTIONS_Q3_2026 = 4205; // FDIC QBP, third quarter 2026
 const FAILURES_2026 = 6;          // FDIC Failed Bank List, 2026 through September 25
@@ -75,8 +75,8 @@ eq("undrawn per key", UNDRAWN / KEYS, 11290.3226, 0.00005);
 // published, so none is used.
 const REPLACE_MONTHS = 9;
 const indexCost = UNDRAWN * SOFR * (REPLACE_MONTHS / 12);
-eq("9 months of index on the undrawn money", indexCost, 40950);
-eq("that cost per key", indexCost / KEYS, 330.2419, 0.00005);
+eq("9 months of index on the undrawn money", indexCost, 42315);
+eq("that cost per key", indexCost / KEYS, 341.25, 0.00005);
 
 // Deposits at the same failed bank, held by the operating company.
 const uninsured = DEPOSITS - SMDIA;

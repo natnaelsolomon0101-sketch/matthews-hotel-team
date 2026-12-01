@@ -30,7 +30,7 @@
  *   - Florida judgment interest rate, 7.87 percent per annum for the quarter
  *     beginning October 1, 2026 (Florida CFO memo AAM No. 7, 2026-2027, of
  *     September 4, 2026, under Fla. Stat. 55.03(1)).
- *   - Matthews Hotel Markets October 2026 rate sheet: SOFR 3.90 percent as of
+ *   - Matthews Hotel Markets December 2026 rate sheet: SOFR 4.03 percent as of
  *     September 30, 2026.
  *
  * Everything else is a labelled assumption of the hypothetical and is stated
@@ -80,7 +80,7 @@ const FL_TRANSFER_INTEREST_YEARS = 3;
 const FL_TRANSFER_UPLIFT_SHARE = 0.25;
 const FL_TRANSFER_UPLIFT_FLOOR = 5_000;
 const FL_JUDGMENT_RATE = 0.0787; // per annum, quarter beginning 2026-10-01
-const SOFR = 0.039; // as of 2026-09-30, Matthews Hotel Markets October 2026 rate sheet
+const SOFR = 0.0403; // as of 2026-11-30, Matthews Hotel Markets December 2026 rate sheet
 
 /* -------------------------------------- assumptions of the worked example */
 
@@ -182,8 +182,8 @@ eq(
 );
 
 // Carrying cost of a delayed refinance, index half only.
-eq("30 days of SOFR on a $9,000,000 refinance", REFI_LOAN * SOFR * (DELAY_DAYS / 360), 29_250, 0.005);
-eq("the same delay per key", (REFI_LOAN * SOFR * (DELAY_DAYS / 360)) / KEYS, 247.88, 0.005);
+eq("30 days of SOFR on a $9,000,000 refinance", REFI_LOAN * SOFR * (DELAY_DAYS / 360), 30_225, 0.005);
+eq("the same delay per key", (REFI_LOAN * SOFR * (DELAY_DAYS / 360)) / KEYS, 256.14, 0.005);
 
 // Statutory windows as printed in the table.
 eq("Minnesota recording window (days)", MN_RECORD_DAYS, 120, 0);

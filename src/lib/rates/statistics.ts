@@ -14,6 +14,14 @@
  * from the research house directly, `note` says so, because a reader deserves
  * to know how many hands the number passed through.
  *
+ * For the December 2026 rate sheet edition, every entry in the rates-and-spreads
+ * and SBA groups was re-read at its publisher on 2026-12-01: the Treasury par
+ * yield curve, the NY Fed SOFR series, FRED DPRIME, the H.15 release dated
+ * November 30, 2026, the FOMC calendar and the October 28, 2026 statement, both
+ * SBA program pages, 13 CFR 120.160 and 120.910, SOP 50 10 8.1 in the document
+ * itself, and the November 504 debenture pricing at SomerCor and CDC Small
+ * Business Finance.
+ *
  * Three widely repeated figures are deliberately ABSENT and are listed in
  * REMOVED_FIGURES below, which renders on the page. They were carried on this
  * site before and could not be verified.
@@ -85,8 +93,15 @@ const V3 = "2026-09-21";
 const V4 = "2026-10-01";
 /** Re-verified 2026-10-26: the Trepp distress readings against their newest public coverage. */
 const V5 = "2026-10-26";
-/** Re-verified 2026-11-30: the FOMC calendar after the October 27 and 28 meeting, and Prime in the H.15 release of November 27, 2026. */
-const V6 = "2026-11-30";
+/**
+ * Re-verified 2026-12-01 for the December 2026 rate sheet edition: the Treasury
+ * par yield curve CSV for 2026, the NY Fed SOFR series, FRED DPRIME, the H.15
+ * release dated November 30, 2026, the FOMC calendar and the October 28, 2026
+ * statement, both SBA program pages, 13 CFR 120.160 and 120.910, SOP 50 10 8.1
+ * read in the document itself, and the November 504 debenture pricing at
+ * SomerCor and CDC Small Business Finance.
+ */
+const V7 = "2026-12-01";
 
 const TREASURY = {
   sourceName: "Daily Treasury Par Yield Curve Rates",
@@ -99,87 +114,88 @@ export const STATS: Stat[] = [
   {
     id: "ust10",
     group: "rates-and-spreads",
-    text: "The 10-year Treasury yield was 5.29% on September 30, 2026.",
+    text: "The 10-year Treasury yield was 4.93% on November 30, 2026.",
     ...TREASURY,
-    asOf: "2026-09-30",
-    verified: V4,
+    asOf: "2026-11-30",
+    verified: V7,
   },
   {
     id: "ust7",
     group: "rates-and-spreads",
-    text: "The 7-year Treasury yield was 5.19% on September 30, 2026.",
+    text: "The 7-year Treasury yield was 4.83% on November 30, 2026.",
     ...TREASURY,
-    asOf: "2026-09-30",
-    verified: V4,
+    asOf: "2026-11-30",
+    verified: V7,
   },
   {
     id: "ust5",
     group: "rates-and-spreads",
-    text: "The 5-year Treasury yield was 5.09% on September 30, 2026.",
+    text: "The 5-year Treasury yield was 4.76% on November 30, 2026.",
     ...TREASURY,
-    asOf: "2026-09-30",
-    verified: V4,
+    asOf: "2026-11-30",
+    verified: V7,
   },
   {
     id: "ust2",
     group: "rates-and-spreads",
-    text: "The 2-year Treasury yield was 4.88% on September 30, 2026.",
+    text: "The 2-year Treasury yield was 4.74% on November 30, 2026.",
     ...TREASURY,
-    asOf: "2026-09-30",
-    verified: V4,
+    asOf: "2026-11-30",
+    verified: V7,
   },
   {
     id: "ust30",
     group: "rates-and-spreads",
-    text: "The 30-year Treasury yield was 5.64% on September 30, 2026, and the 20-year was higher at 5.68%.",
+    text: "The 30-year Treasury yield was 5.31% on November 30, 2026, and the 20-year was higher at 5.35%.",
     ...TREASURY,
-    asOf: "2026-09-30",
-    verified: V4,
+    asOf: "2026-11-30",
+    verified: V7,
   },
   {
     id: "curve-5s10s",
     group: "rates-and-spreads",
-    text: "The gap between the 5-year and 10-year Treasury was 20 basis points on September 30, 2026, so a borrower choosing a 10-year fixed term over a 5-year paid about 20 basis points for the extra five years of certainty.",
+    text: "The gap between the 5-year and 10-year Treasury was 17 basis points on November 30, 2026, so a borrower choosing a 10-year fixed term over a 5-year paid about 17 basis points for the extra five years of certainty.",
     ...TREASURY,
-    asOf: "2026-09-30",
-    verified: V4,
-    note: "Arithmetic on the two published yields, 5.29% less 5.09%.",
+    asOf: "2026-11-30",
+    verified: V7,
+    note: "Arithmetic on the two published yields, 4.93% less 4.76%. The same gap was 20 basis points on September 30, 2026, so the curve flattened 3 basis points over the two months.",
   },
   {
     id: "ust10-month",
     group: "rates-and-spreads",
-    text: "The 10-year Treasury rose 54 basis points between August 31 and September 30, 2026, from 4.75% to 5.29%.",
+    text: "The 10-year Treasury fell 36 basis points between September 30 and November 30, 2026, from 5.29% to 4.93%, unwinding the 54 basis point rise of September.",
     ...TREASURY,
-    asOf: "2026-09-30",
-    verified: V4,
+    asOf: "2026-11-30",
+    verified: V7,
+    note: "It did not move in a line. The same series reads 4.94% on October 30 and 5.15% on November 13 before ending November at 4.93%.",
   },
   {
     id: "ust5-month",
     group: "rates-and-spreads",
-    text: "The 5-year Treasury rose 60 basis points over the same stretch, from 4.49% to 5.09%, flattening the 5s10s curve by 6 basis points.",
+    text: "The 5-year Treasury fell 33 basis points over the same stretch, from 5.09% to 4.76%, flattening the 5s10s curve by 3 basis points.",
     ...TREASURY,
-    asOf: "2026-09-30",
-    verified: V4,
+    asOf: "2026-11-30",
+    verified: V7,
   },
   {
     id: "sofr",
     group: "rates-and-spreads",
-    text: "SOFR, the index under almost every floating-rate hotel bridge loan, was 3.90% for September 30, 2026.",
+    text: "SOFR, the index under almost every floating-rate hotel bridge loan, was 4.03% for November 30, 2026.",
     sourceName: "Secured Overnight Financing Rate",
     publisher: "Federal Reserve Bank of New York",
     url: "https://www.newyorkfed.org/markets/reference-rates/sofr",
-    asOf: "2026-09-30",
-    verified: V4,
+    asOf: "2026-11-30",
+    verified: V7,
   },
   {
     id: "sofr-month",
     group: "rates-and-spreads",
-    text: "SOFR rose 22 basis points between August 31 and September 30, 2026, from 3.68% to 3.90%. Fixed-rate term debt got more expensive over the same month.",
+    text: "SOFR rose 13 basis points between September 30 and November 30, 2026, from 3.90% to 4.03%. Fixed-rate term debt got cheaper over the same two months, so floating and fixed moved in opposite directions.",
     sourceName: "Secured Overnight Financing Rate",
     publisher: "Federal Reserve Bank of New York",
     url: "https://www.newyorkfed.org/markets/reference-rates/sofr",
-    asOf: "2026-09-30",
-    verified: V4,
+    asOf: "2026-11-30",
+    verified: V7,
   },
   {
     id: "prime",
@@ -190,7 +206,7 @@ export const STATS: Stat[] = [
     url: "https://www.prnewswire.com/news-releases/bny-increases-prime-lending-rate-to-7-00-302881066.html",
     asOf: "2026-09-16",
     verified: V4,
-    note: "PNC announced the same 7.00% rate, also effective September 17. The Federal Reserve's H.15 release and the FRED DPRIME series have since printed 7.00% for September 17, 2026, confirming the announcements. Re-checked October 1, 2026: Prime is still 7.00%, with H.15 printing it for September 23 through 29 and DPRIME for September 28, and the FOMC has not met since September 16. Re-checked November 30, 2026: Prime is still 7.00%, with the H.15 release of November 27, 2026 printing it for November 20 through 25, and the October 27 and 28 FOMC meeting held the target range. Corrected September 18, 2026: this entry first read 6.75%.",
+    note: "PNC announced the same 7.00% rate, also effective September 17. The Federal Reserve's H.15 release and the FRED DPRIME series have since printed 7.00% for September 17, 2026, confirming the announcements. Re-checked October 1, 2026: Prime is still 7.00%, with H.15 printing it for September 23 through 29 and DPRIME for September 28, and the FOMC has not met since September 16. Re-checked November 30, 2026: Prime is still 7.00%, with the H.15 release of November 27, 2026 printing it for November 20 through 25, and the October 27 and 28 FOMC meeting held the target range. Re-checked December 1, 2026: still 7.00%, with the H.15 release dated November 30, 2026 printing it for November 23 through 27 and DPRIME printing it through November 23. Corrected September 18, 2026: this entry first read 6.75%.",
   },
   {
     id: "fomc",
@@ -213,6 +229,17 @@ export const STATS: Stat[] = [
     verified: V3,
   },
   {
+    id: "fomc-2026-10-hold",
+    group: "rates-and-spreads",
+    text: "The FOMC voted 10 to 2 to maintain the target range at 3-3/4 to 4 percent on October 28, 2026, with Lisa D. Cook and Beth M. Hammack preferring a quarter-point increase.",
+    sourceName: "FOMC statement, October 28, 2026",
+    publisher: "Board of Governors of the Federal Reserve System",
+    url: "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+    asOf: "2026-10-28",
+    verified: V7,
+    note: "Because the target range did not move, neither Prime nor the SBA 7(a) maximum allowable rate moved on this decision.",
+  },
+  {
     id: "fomc-next",
     group: "rates-and-spreads",
     text: "The last FOMC meeting of 2026 is scheduled for December 8 and 9, so Prime and the SBA 7(a) maximum allowable rate cannot change on a policy move before then.",
@@ -220,8 +247,8 @@ export const STATS: Stat[] = [
     publisher: "Board of Governors of the Federal Reserve System",
     url: "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
     asOf: "2026-11-18",
-    verified: V6,
-    note: "Re-read November 30, 2026, when the calendar carried a November 18, 2026 page date. This entry previously pointed at the October 27 and 28 meeting as the next one. That meeting held the target range at 3-3/4 to 4 percent, so neither Prime nor the SBA 7(a) maximum allowable rate moved on it, and the upper limit of the target range is still 4.00%.",
+    verified: V7,
+    note: "Re-read December 1, 2026; the calendar still carries a November 18, 2026 page date. This entry previously pointed at the October 27 and 28 meeting as the next one. That meeting held the target range at 3-3/4 to 4 percent, so neither Prime nor the SBA 7(a) maximum allowable rate moved on it, and the upper limit of the target range is still 4.00%.",
   },
 
   /* --------------------------------------------------------------- SBA */
@@ -232,8 +259,8 @@ export const STATS: Stat[] = [
     sourceName: "7(a) loan program: terms, conditions, and eligibility",
     publisher: "U.S. Small Business Administration",
     url: "https://www.sba.gov/sba-lenders/#7a-terms",
-    asOf: "2026-10-01",
-    verified: V4,
+    asOf: "2026-12-01",
+    verified: V7,
   },
   {
     id: "sba-7a-spread-tiers",
@@ -242,8 +269,8 @@ export const STATS: Stat[] = [
     sourceName: "7(a) loan program: terms, conditions, and eligibility",
     publisher: "U.S. Small Business Administration",
     url: "https://www.sba.gov/sba-lenders/#7a-terms",
-    asOf: "2026-10-01",
-    verified: V4,
+    asOf: "2026-12-01",
+    verified: V7,
   },
   {
     id: "sba-7a-max-today",
@@ -252,9 +279,9 @@ export const STATS: Stat[] = [
     sourceName: "7(a) loan program: terms, conditions, and eligibility",
     publisher: "U.S. Small Business Administration",
     url: "https://www.sba.gov/sba-lenders/#7a-terms",
-    asOf: "2026-10-01",
-    verified: V4,
-    note: "Prime plus the 3.00% cap SBA publishes. The 7.00% Prime is from the BNY and PNC announcements listed above, and is now also printed for September 17, 2026 in the Federal Reserve's H.15 release and the FRED DPRIME series. Corrected September 18, 2026: this entry first read 9.75%, on the 6.75% Prime then last printed by FRED on September 15.",
+    asOf: "2026-12-01",
+    verified: V7,
+    note: "Prime plus the 3.00% cap SBA publishes. The 7.00% Prime is from the BNY and PNC announcements listed above, and is now also printed for September 17, 2026 in the Federal Reserve's H.15 release and the FRED DPRIME series. Re-read December 1, 2026: Prime is still 7.00%, so the ceiling is still 10.00%. Corrected September 18, 2026: this entry first read 9.75%, on the 6.75% Prime then last printed by FRED on September 15.",
   },
   {
     id: "sba-7a-max-loan",
@@ -263,8 +290,8 @@ export const STATS: Stat[] = [
     sourceName: "7(a) loan program: terms, conditions, and eligibility",
     publisher: "U.S. Small Business Administration",
     url: "https://www.sba.gov/sba-lenders/#7a-terms",
-    asOf: "2026-10-01",
-    verified: V4,
+    asOf: "2026-12-01",
+    verified: V7,
   },
   {
     id: "sba-7a-maturity",
@@ -273,8 +300,8 @@ export const STATS: Stat[] = [
     sourceName: "7(a) loan program: terms, conditions, and eligibility",
     publisher: "U.S. Small Business Administration",
     url: "https://www.sba.gov/sba-lenders/#7a-terms",
-    asOf: "2026-10-01",
-    verified: V4,
+    asOf: "2026-12-01",
+    verified: V7,
   },
   {
     id: "sba-7a-guaranty",
@@ -283,40 +310,41 @@ export const STATS: Stat[] = [
     sourceName: "7(a) loan program: terms, conditions, and eligibility",
     publisher: "U.S. Small Business Administration",
     url: "https://www.sba.gov/sba-lenders/#7a-terms",
-    asOf: "2026-10-01",
-    verified: V4,
+    asOf: "2026-12-01",
+    verified: V7,
   },
   {
     id: "sba-504-debenture-25",
     group: "sba",
-    text: "The 25-year SBA 504 debenture priced at an all-in effective rate of 6.54% on September 10, 2026, including CDC, SBA and central servicing agent fees.",
-    sourceName: "September 2026 SBA 504 debenture pricing",
+    text: "The 25-year SBA 504 debenture priced at an all-in effective rate of 6.57% on November 5, 2026, including CDC, SBA and central servicing agent fees.",
+    sourceName: "November 2026 SBA 504 debenture pricing",
     publisher: "SomerCor (Certified Development Company), republishing NADCO pricing",
-    url: "https://somercor.com/september-2026-sba-504-interest-rates/",
-    asOf: "2026-09-10",
-    verified: V4,
-    note: "Corroborated independently by CDC Small Business Finance at 6.541% for the same September 10 funding.",
+    url: "https://somercor.com/november-2026-sba-504-interest-rates/",
+    asOf: "2026-11-05",
+    verified: V7,
+    note: "Corroborated independently by CDC Small Business Finance at 6.574% for the same November 5 funding. This is the latest published sale: December pricing had not happened when this page was last reviewed.",
   },
   {
     id: "sba-504-debenture-others",
     group: "sba",
-    text: "The 20-year debenture priced at 6.53% and the 10-year at 6.60% in the same September 10, 2026 sale.",
-    sourceName: "September 2026 SBA 504 debenture pricing",
+    text: "The 20-year debenture priced at 6.58% in the same November 5, 2026 sale.",
+    sourceName: "November 2026 SBA 504 debenture pricing",
     publisher: "SomerCor (Certified Development Company), republishing NADCO pricing",
-    url: "https://somercor.com/september-2026-sba-504-interest-rates/",
-    asOf: "2026-09-10",
-    verified: V4,
+    url: "https://somercor.com/november-2026-sba-504-interest-rates/",
+    asOf: "2026-11-05",
+    verified: V7,
+    note: "The 10-year debenture is deliberately left out. SomerCor publishes 6.58% and CDC Small Business Finance 6.590% for the same sale, and rather than pick between two sources that disagree by a basis point this entry does not state it.",
   },
   {
     id: "sba-504-vs-ust",
     group: "sba",
-    text: "At 6.54%, the 25-year 504 debenture priced 125 basis points above the 10-year Treasury of 5.29% on September 30, 2026, narrowing from 160 basis points in September because the Treasury rose and the debenture had not repriced since September 10.",
-    sourceName: "September 2026 SBA 504 debenture pricing",
+    text: "At 6.57%, the 25-year 504 debenture priced 164 basis points above the 10-year Treasury of 4.93% on November 30, 2026, widening from 125 basis points in the October rate sheet edition because the Treasury fell 36 basis points while the debenture rose 3.",
+    sourceName: "November 2026 SBA 504 debenture pricing",
     publisher: "SomerCor (Certified Development Company), republishing NADCO pricing",
-    url: "https://somercor.com/september-2026-sba-504-interest-rates/",
-    asOf: "2026-09-10",
-    verified: V4,
-    note: "Arithmetic on two published figures, the 6.54% debenture priced September 10 and the 5.29% 10-year Treasury of September 30, 2026. This is the September 30 comparison and it is fixed at that date: the 504 debenture repriced in the October 8, 2026 sale, which the next rate sheet edition carries. Corrected October 1, 2026: this entry previously said the debenture priced inside the 10-year Treasury, which inverted the comparison. It is above it, and always was.",
+    url: "https://somercor.com/november-2026-sba-504-interest-rates/",
+    asOf: "2026-11-05",
+    verified: V7,
+    note: "Arithmetic on two published figures, the 6.57% debenture priced November 5 and the 4.93% 10-year Treasury of November 30, 2026. The comparison is fixed at those two dates, because the debenture reprices in a monthly sale and the Treasury reprices daily. Corrected October 1, 2026: this entry previously said the debenture priced inside the 10-year Treasury, which inverted the comparison. It is above it, and always was.",
   },
   {
     id: "sba-504-hotel-equity",
@@ -326,7 +354,7 @@ export const STATS: Stat[] = [
     publisher: "U.S. Small Business Administration",
     url: "https://legacy.sba.gov/document/sop-50-10-lender-development-company-loan-programs",
     asOf: "2026-10-01",
-    verified: V4,
+    verified: V7,
   },
   {
     id: "sba-504-newbiz-equity",
@@ -335,8 +363,8 @@ export const STATS: Stat[] = [
     sourceName: "13 CFR 120.910, How much must the Borrower contribute?",
     publisher: "Code of Federal Regulations",
     url: "https://www.law.cornell.edu/cfr/text/13/120.910",
-    asOf: "2026-09-17",
-    verified: V,
+    asOf: "2026-12-01",
+    verified: V7,
   },
   {
     id: "sba-504-standard-equity",
@@ -345,8 +373,8 @@ export const STATS: Stat[] = [
     sourceName: "13 CFR 120.910, How much must the Borrower contribute?",
     publisher: "Code of Federal Regulations",
     url: "https://www.law.cornell.edu/cfr/text/13/120.910",
-    asOf: "2026-09-17",
-    verified: V,
+    asOf: "2026-12-01",
+    verified: V7,
   },
   {
     id: "sba-504-max",
@@ -356,17 +384,17 @@ export const STATS: Stat[] = [
     publisher: "U.S. Small Business Administration",
     url: "https://legacy.sba.gov/document/sop-50-10-lender-development-company-loan-programs",
     asOf: "2026-10-01",
-    verified: V4,
+    verified: V7,
   },
   {
     id: "sba-504-manufacturing",
     group: "sba",
-    text: "The 25-year manufacturing debenture priced 24 basis points lower at 6.30% on September 10, 2026, a spread hotels do not get because the annual service fee waiver does not apply to them.",
+    text: "The 25-year manufacturing debenture priced 23 basis points lower at 6.34% on November 5, 2026, a spread hotels do not get because the annual service fee waiver does not apply to them.",
     sourceName: "SBA 504 rates and rate history",
     publisher: "CDC Small Business Finance",
     url: "https://cdcloans.com/sba-504-rates/",
-    asOf: "2026-09-10",
-    verified: V,
+    asOf: "2026-11-05",
+    verified: V7,
   },
 
   /* ---------------------------------------------------- lending volume */

@@ -23,7 +23,7 @@
  *     up to 49 percent.
  *   - Matthews Hotel Index, Q1 2026: Houston select-service cap rates 7.75 to
  *     8.75 percent.
- *   - Matthews Hotel Markets October 2026 rate sheet: 10-year Treasury 5.29
+ *   - Matthews Hotel Markets December 2026 rate sheet: 10-year Treasury 4.93
  *     percent as of September 30, 2026.
  *
  * Everything else is a labelled assumption of the hypothetical and is stated
@@ -59,7 +59,7 @@ const AFR_110_LONG_SEMIANNUAL = 0.0582; // Rev. Rul. 2026-24, Table 1
 const AFR_110_LONG_ANNUAL = 0.059; // Rev. Rul. 2026-24, Table 1
 const MHI_HOUSTON_SELECT_LOW = 7.75;
 const MHI_HOUSTON_SELECT_HIGH = 8.75;
-const UST10 = 5.29; // percent, as of 2026-09-30
+const UST10 = 4.93; // percent, as of 2026-11-30
 const SBA_OCCUPANCY_MIN = 51;
 const SBA_LEASE_MAX = 49;
 
@@ -129,7 +129,7 @@ eq("the gap to full value, per key", (value - priceSupported) / KEYS, 20_000, 0.
 eq(
   "the assumed lease rate over the 10-year Treasury (basis points)",
   (LEASE_RATE * 100 - UST10) * 100,
-  271,
+  307,
   0.0001
 );
 

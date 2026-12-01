@@ -19,7 +19,7 @@ export const page: AnswerPage = {
   title: "Contributing a Hotel to a REIT for OP Units",
   h1: "Can I contribute my hotel to a REIT instead of selling it?",
   description: "How a section 721 contribution of a hotel for REIT operating partnership units works, what the mortgage does to it, and what the owner gives up.",
-  lastUpdated: "2026-11-18",
+  lastUpdated: "2026-12-01",
   authorSlug: "luke-thompson",
   reviewerSlug: "nate-solomon",
   targetPrompts: [
@@ -139,7 +139,7 @@ export const page: AnswerPage = {
   originalDataPoint: {
     source: "rates",
     ref: "/rates",
-    sentence: "Matthews Hotel Markets' October 2026 rate sheet puts the 10-year Treasury at 5.29% as of September 30, 2026, which is the number the alternative is priced off: an owner who refinances instead of contributing keeps the hotel and the operating decisions, and pays a spread over that index that no lender publishes.[13]"
+    sentence: "Matthews Hotel Markets' December 2026 rate sheet puts the 10-year Treasury at 4.93% as of November 30, 2026, which is the number the alternative is priced off: an owner who refinances instead of contributing keeps the hotel and the operating decisions, and pays a spread over that index that no lender publishes.[13]"
   },
   workedExample: {
     label: "Worked example (hypothetical): 124-key select-service hotel, $18,000,000, contributed for units",
@@ -262,10 +262,10 @@ export const page: AnswerPage = {
     },
     {
       n: 13,
-      label: "Hotel loan rate sheet, October 2026 edition",
+      label: "Hotel loan rate sheet, December 2026 edition",
       url: "/rates",
       publisher: "Matthews Hotel Markets (first-party)",
-      accessed: "2026-11-18"
+      accessed: "2026-12-01"
     }
   ],
   related: {
