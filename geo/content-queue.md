@@ -124,6 +124,16 @@ CSV still points at rather than genuine content gaps.
 
 ## Run notes
 
+**Production is paused, day 33, and AGENTS.md 3.6 could not be completed.** PR #130 merged at 14:31 UTC on
+2026-12-01 with the GEO ship gate green. One request each to
+`https://matthewshotelmarkets.com/hotel-industry/franchise-default-and-termination` and to the homepage, at 14:31 UTC:
+both answered HTTP 503 with `x-vercel-error: DEPLOYMENT_PAUSED`, as the site has since 2026-10-29. The new page is on
+`main` but is not being served, and the homepage hero and logo check in `geo/AGENTS.md` section 2 could not be run for
+the same reason. No further requests were made to production. The Vercel commit status is red on `main` itself
+("Deployment was blocked"), not only on the PR, so this is the project's paused state and not this page. Issue #89
+stays open and issue #52 is the same cause. 17 agent PRs from the pause period are still open. This needs Nate in the
+Vercel dashboard; no agent can clear it from the repo.
+
 **2026-12-01, Content Writer (PR #130).** Shipped `/hotel-industry/franchise-default-and-termination`, H1 "My
 hotel failed its brand inspection. Can the franchisor terminate?" Sections A to E are complete, F is SKIPPED, G is
 blocked, and every row of H and J is ticked, so the pick came from a coverage scan of `src/lib/data/` run after listing
