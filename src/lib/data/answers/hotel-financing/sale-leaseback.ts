@@ -19,7 +19,7 @@ export const page: AnswerPage = {
   title: "Hotel Sale-Leaseback: Can You Do One?",
   description: "What a hotel sale-leaseback does to your rent coverage, your taxes under section 467, your franchise and your SBA loan, and what rent a hotel can carry.",
   h1: "Can I do a sale-leaseback on my hotel to raise cash?",
-  lastUpdated: "2026-11-24",
+  lastUpdated: "2026-12-01",
   authorSlug: "nate-solomon",
   reviewerSlug: "miles-cortez",
   targetPrompts: [
@@ -149,11 +149,11 @@ export const page: AnswerPage = {
   originalDataPoint: {
     source: "rates",
     ref: "/rates",
-    sentence: "Matthews Hotel Markets' October 2026 rate sheet puts the 10-year Treasury at 5.29 percent as of September 30, 2026, which is the published benchmark any lease rate has to be judged against; what a net-lease buyer actually requires over it is not published by anyone, so no lease rate is printed on this page.[7]"
+    sentence: "Matthews Hotel Markets' December 2026 rate sheet puts the 10-year Treasury at 4.93 percent as of November 30, 2026, which is the published benchmark any lease rate has to be judged against; what a net-lease buyer actually requires over it is not published by anyone, so no lease rate is printed on this page.[7]"
   },
   workedExample: {
     label: "Worked example (hypothetical): the rent a 120-key hotel can carry, and what section 467 does to it",
-    body: "Hypothetical. A 120-key limited-service hotel in Houston, assumed net operating income $960,000. The Matthews Hotel Index for Q1 2026 puts Houston select-service cap rates at 7.75 to 8.75 percent, so value it at 8.00 percent: $960,000 / 0.08 = $12,000,000, or $100,000 a key.[8]\n\nStep one, rent at full value. A buyer paying $12,000,000 and setting rent at the same 8.00 percent wants $960,000 a year. Coverage is $960,000 / $960,000 = 1.00, so all the income is rent and the operator keeps nothing. Add the 2 percent escalator and the fifth year's rent is $960,000 x 1.02 to the fourth power = $1,039,134.87, so on flat income coverage falls to 0.92.\n\nStep two, rent the hotel can cover. Hold back a 1.25 cushion: $960,000 / 1.25 = $768,000. At the same 8.00 percent that supports $768,000 / 0.08 = $9,600,000, which is 80.0 percent of the $12,000,000 value and $80,000 a key against $100,000. The lease rate is an assumption, not a quote: it sits 271 basis points above the 10-year Treasury on our October 2026 rate sheet, and nobody publishes what a net-lease buyer charges a hotel.[7]\n\nStep three, section 467. Take the $768,000 on a 20-year lease rising 2 percent a year. Total rent over the term is $18,660,380.01, far above the $250,000 floor, and the twentieth year's rent is $1,118,830.98.[1] The lease is a leaseback under the two-year test and its term is past the 14.25-year line, so everything turns on whether a principal purpose of the increases is tax avoidance.[1] If it is, the accrual is the constant rental amount. At 5.82 percent compounded semiannually, an annual effective 5.904681 percent, the present value of the 20 rents is $10,390,238.75 against a 20-year annuity factor of 11.559206, so the constant rental amount is $898,871.30.[1][2]\n\nThe cash does not move; the accrual does. In year one the deduction and the landlord's income are $898,871.30 rather than the $768,000 paid, $130,871.30 or 17.0 percent more, and in year twenty $898,871.30 rather than $1,118,830.98, which is $219,959.68 less. The stated rent first passes the constant amount in year nine, at $899,834.40. Every figure is recomputed by scripts/check-sale-leaseback-math.mjs. This illustrates the mechanics; it is not tax advice and not a quote."
+    body: "Hypothetical. A 120-key limited-service hotel in Houston, assumed net operating income $960,000. The Matthews Hotel Index for Q1 2026 puts Houston select-service cap rates at 7.75 to 8.75 percent, so value it at 8.00 percent: $960,000 / 0.08 = $12,000,000, or $100,000 a key.[8]\n\nStep one, rent at full value. A buyer paying $12,000,000 and setting rent at the same 8.00 percent wants $960,000 a year. Coverage is $960,000 / $960,000 = 1.00, so all the income is rent and the operator keeps nothing. Add the 2 percent escalator and the fifth year's rent is $960,000 x 1.02 to the fourth power = $1,039,134.87, so on flat income coverage falls to 0.92.\n\nStep two, rent the hotel can cover. Hold back a 1.25 cushion: $960,000 / 1.25 = $768,000. At the same 8.00 percent that supports $768,000 / 0.08 = $9,600,000, which is 80.0 percent of the $12,000,000 value and $80,000 a key against $100,000. The lease rate is an assumption, not a quote: it sits 307 basis points above the 10-year Treasury on our December 2026 rate sheet, and nobody publishes what a net-lease buyer charges a hotel.[7]\n\nStep three, section 467. Take the $768,000 on a 20-year lease rising 2 percent a year. Total rent over the term is $18,660,380.01, far above the $250,000 floor, and the twentieth year's rent is $1,118,830.98.[1] The lease is a leaseback under the two-year test and its term is past the 14.25-year line, so everything turns on whether a principal purpose of the increases is tax avoidance.[1] If it is, the accrual is the constant rental amount. At 5.82 percent compounded semiannually, an annual effective 5.904681 percent, the present value of the 20 rents is $10,390,238.75 against a 20-year annuity factor of 11.559206, so the constant rental amount is $898,871.30.[1][2]\n\nThe cash does not move; the accrual does. In year one the deduction and the landlord's income are $898,871.30 rather than the $768,000 paid, $130,871.30 or 17.0 percent more, and in year twenty $898,871.30 rather than $1,118,830.98, which is $219,959.68 less. The stated rent first passes the constant amount in year nine, at $899,834.40. Every figure is recomputed by scripts/check-sale-leaseback-math.mjs. This illustrates the mechanics; it is not tax advice and not a quote."
   },
   faq: [
     {
@@ -226,10 +226,10 @@ export const page: AnswerPage = {
     },
     {
       n: 7,
-      label: "Matthews Hotel Markets hotel loan rate sheet, October 2026 edition",
+      label: "Matthews Hotel Markets hotel loan rate sheet, December 2026 edition",
       url: "/rates",
       publisher: "Matthews Hotel Markets (first-party)",
-      accessed: "2026-11-24"
+      accessed: "2026-12-01"
     },
     {
       n: 8,

@@ -41,7 +41,7 @@ export const page: AnswerPage = {
   description:
     "SBA must consent before its lien comes off. The four servicing requests, what a release costs, and why consent does not release your guaranty.",
   h1: "Can I sell my hotel if I still owe a COVID EIDL loan?",
-  lastUpdated: "2026-11-23",
+  lastUpdated: "2026-12-01",
   authorSlug: "nate-solomon",
   reviewerSlug: "luke-thompson",
   targetPrompts: [
@@ -146,12 +146,12 @@ export const page: AnswerPage = {
     source: "rates",
     ref: "/rates",
     sentence:
-      "Matthews Hotel Markets' October 2026 rate sheet puts the SBA 7(a) variable ceiling at 10.00 percent on a loan over $350,000 and the 25-year 504 debenture at 6.54 percent, against a COVID EIDL fixed at 3.75 percent for 30 years.[15][1] On the $2,092,913.85 payoff in the example below, that 6.25-point gap is $130,807.12 a year, which is what it costs to clear SBA's lien with new debt instead of with sale proceeds.",
+      "Matthews Hotel Markets' December 2026 rate sheet puts the SBA 7(a) variable ceiling at 10.00 percent on a loan over $350,000 and the 25-year 504 debenture at 6.57 percent, against a COVID EIDL fixed at 3.75 percent for 30 years.[15][1] On the $2,092,913.85 payoff in the example below, that 6.25-point gap is $130,807.12 a year, which is what it costs to clear SBA's lien with new debt instead of with sale proceeds.",
   },
   workedExample: {
     label:
       "Hypothetical: a 112-key select-service hotel, a $2,000,000 COVID EIDL, and a payoff at closing",
-    body: "Hypothetical, not a transaction, and every input is an assumption rather than a benchmark. A single-asset LLC holds one COVID EIDL of $2,000,000, the program maximum, disbursed December 1, 2021, after SBA began approving loans above $500,000 on October 8, 2021.[1] The rate is 3.75 percent fixed, the term 30 years, and payments began 30 months later, on June 1, 2024, with none made during the deferment.[1][2]\n\nThe deferment. Interest at 3.75 percent on $2,000,000 for 2.5 years is $187,500, taken here as simple interest on the full principal, this example's assumption rather than a figure SBA publishes per loan. SBA's own statement is that an unpaid deferment balance becomes a balloon at maturity.[2]\n\nWhere the balance sits. A 30-year level payment on $2,000,000 at 3.75 percent is $9,262.31 a month, arithmetic from the published rate and term rather than a figure SBA states per loan. Thirty of them, June 1, 2024 through November 1, 2026, come to $277,869.30: $183,283.15 interest and $94,586.15 principal, so 34.0 percent reached the balance. Principal stands at $1,905,413.85, and the $187,500 of deferment interest makes the payoff $2,092,913.85. Five years after borrowing $2,000,000 and paying in $277,869.30, the owner owes $92,913.85 more than they borrowed. That is not a penalty. It is a 30-year amortization with a 30-month deferment in front of it.[1][2] Nothing in the hotel's operating performance changed it.\n\nThe closing. At $100,000 a key, 112 keys is $11,200,000. The first mortgage takes $6,400,000 and brokerage plus closing costs at 4.5 percent take $504,000, leaving $4,296,000 before SBA. Paying the EIDL in full leaves $2,203,086.15, so SBA takes 48.7 percent of the equity on a hotel where it was never the senior lender.\n\nThe other paths. A release of collateral may still require full monetary consideration, which SBA does not price publicly.[3] A change in ownership or an assumption leaves this owner and every guarantor liable, because the loan exceeded $200,000.[1][4][5] A subordination keeps the 3.75 percent: carrying $2,092,913.85 at that rate costs $78,484.27 of interest a year, against $136,876.57 at the October 2026 504 debenture of 6.54 percent, $58,392.30 more.[15]\n\nEvery figure above was recomputed by scripts/check-eidl-math.mjs.",
+    body: "Hypothetical, not a transaction, and every input is an assumption rather than a benchmark. A single-asset LLC holds one COVID EIDL of $2,000,000, the program maximum, disbursed December 1, 2021, after SBA began approving loans above $500,000 on October 8, 2021.[1] The rate is 3.75 percent fixed, the term 30 years, and payments began 30 months later, on June 1, 2024, with none made during the deferment.[1][2]\n\nThe deferment. Interest at 3.75 percent on $2,000,000 for 2.5 years is $187,500, taken here as simple interest on the full principal, this example's assumption rather than a figure SBA publishes per loan. SBA's own statement is that an unpaid deferment balance becomes a balloon at maturity.[2]\n\nWhere the balance sits. A 30-year level payment on $2,000,000 at 3.75 percent is $9,262.31 a month, arithmetic from the published rate and term rather than a figure SBA states per loan. Thirty of them, June 1, 2024 through November 1, 2026, come to $277,869.30: $183,283.15 interest and $94,586.15 principal, so 34.0 percent reached the balance. Principal stands at $1,905,413.85, and the $187,500 of deferment interest makes the payoff $2,092,913.85. Five years after borrowing $2,000,000 and paying in $277,869.30, the owner owes $92,913.85 more than they borrowed. That is not a penalty. It is a 30-year amortization with a 30-month deferment in front of it.[1][2] Nothing in the hotel's operating performance changed it.\n\nThe closing. At $100,000 a key, 112 keys is $11,200,000. The first mortgage takes $6,400,000 and brokerage plus closing costs at 4.5 percent take $504,000, leaving $4,296,000 before SBA. Paying the EIDL in full leaves $2,203,086.15, so SBA takes 48.7 percent of the equity on a hotel where it was never the senior lender.\n\nThe other paths. A release of collateral may still require full monetary consideration, which SBA does not price publicly.[3] A change in ownership or an assumption leaves this owner and every guarantor liable, because the loan exceeded $200,000.[1][4][5] A subordination keeps the 3.75 percent: carrying $2,092,913.85 at that rate costs $78,484.27 of interest a year, against $137,504.44 at the December 2026 504 debenture of 6.57 percent, $59,020.17 more.[15]\n\nEvery figure above was recomputed by scripts/check-eidl-math.mjs.",
   },
   faq: [
     {
@@ -254,7 +254,7 @@ export const page: AnswerPage = {
         "SBA SOP 50 10 8.1, Lender and Development Company Loan Programs, effective October 1, 2026, eligibility paragraph 19, Delinquent Federal Debt: ineligibility for 7(a) and 504 where the applicant or any guarantor owes one, the four circumstances in which a debt is not delinquent, the mandatory CAIVRS check and its documentation, processing once the debt is fully satisfied, and the rarity of waivers under 31 CFR 285.13",
       url: "https://legacy.sba.gov/document/sop-50-10-lender-development-company-loan-programs",
       publisher: "U.S. Small Business Administration",
-      accessed: "2026-11-23",
+      accessed: "2026-12-01",
     },
     {
       n: 10,
@@ -298,10 +298,10 @@ export const page: AnswerPage = {
     },
     {
       n: 15,
-      label: "Hotel debt rate sheet, October 2026 edition",
+      label: "Hotel debt rate sheet, December 2026 edition",
       url: "/rates",
       publisher: "Matthews Hotel Markets (first-party)",
-      accessed: "2026-11-23",
+      accessed: "2026-12-01",
     },
   ],
   related: {

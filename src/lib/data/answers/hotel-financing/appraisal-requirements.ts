@@ -66,7 +66,7 @@ export const page: AnswerPage = {
   description:
     "When a hotel loan needs an appraisal, why you cannot order it yourself, what the report must contain, and the extra rules SBA adds on a 504 deal.",
   h1: "Do I need an appraisal to get a hotel loan?",
-  lastUpdated: "2026-10-13",
+  lastUpdated: "2026-12-01",
   authorSlug: "luke-thompson",
   reviewerSlug: "miles-cortez",
   targetPrompts: [
@@ -183,7 +183,7 @@ export const page: AnswerPage = {
     source: "rates",
     ref: "/rates",
     sentence:
-      "The appraised value is the denominator of your loan-to-value ratio, and the ceiling above it is a number nobody publishes: the Matthews Hotel Markets October 2026 rate sheet marks maximum LTV as not yet published for every lender type except the SBA 504 structure.[11] The appraisal rules are the half of the test you can read in advance."
+      "The appraised value is the denominator of your loan-to-value ratio, and the ceiling above it is a number nobody publishes: the Matthews Hotel Markets December 2026 rate sheet marks maximum LTV as not yet published for every lender type except the SBA 504 structure.[11] The appraisal rules are the half of the test you can read in advance."
   },
   workedExample: {
     label: "Hypothetical: a 78-key limited-service hotel bought on a 504, appraised 12.3 percent below contract",
@@ -239,7 +239,7 @@ export const page: AnswerPage = {
         "SOP 50 10 8.1, Lender and Development Company Loan Programs (effective October 1, 2026): Section C, Ch. 1, Para. E.2.b (Appraisals), for the $500,000 504 trigger, the six cases below it, the twelve-month dating rule, the SBA client or intended user rule, the bar on an appraisal prepared for the applicant, the going concern allocation, the special purpose industry experience rule, the 90 percent test and the 100 percent test; Para. E.1.c and the Typical 504 Structures table for the 50 / 35 / 15 structure and the list naming hotels, motels and other lodging facilities; Appendix 19, Para. A.1.d, for the 7(a) appraisal requirements",
       url: "https://legacy.sba.gov/document/sop-50-10-lender-development-company-loan-programs",
       publisher: "U.S. Small Business Administration",
-      accessed: "2026-10-13"
+      accessed: "2026-12-01"
     },
     {
       n: 4,
@@ -292,14 +292,14 @@ export const page: AnswerPage = {
       label: "13 CFR 120.160, Loan conditions, paragraph (b) Appraisals",
       url: "https://www.law.cornell.edu/cfr/text/13/120.160",
       publisher: "Code of Federal Regulations, via Legal Information Institute",
-      accessed: "2026-10-13"
+      accessed: "2026-12-01"
     },
     {
       n: 11,
-      label: "Matthews Hotel Markets October 2026 rate sheet",
+      label: "Matthews Hotel Markets December 2026 rate sheet",
       url: "/rates",
       publisher: "Matthews Hotel Markets",
-      accessed: "2026-10-13"
+      accessed: "2026-12-01"
     }
   ],
   related: {

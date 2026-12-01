@@ -22,7 +22,7 @@ export const page: AnswerPage = {
   title: "Buying a Hotel With a 401(k) or IRA",
   description: "What a self-directed IRA and a 401(k) rollover can and cannot do when you buy a hotel: the guaranty problem, the UBIT bill and SBA's ROBS conditions.",
   h1: "Can I use my 401(k) or IRA to buy a hotel?",
-  lastUpdated: "2026-11-25",
+  lastUpdated: "2026-12-01",
   authorSlug: "luke-thompson",
   reviewerSlug: "nate-solomon",
   targetPrompts: [
@@ -155,7 +155,7 @@ export const page: AnswerPage = {
   originalDataPoint: {
     source: "rates",
     ref: "/rates",
-    sentence: "Matthews Hotel Markets' October 2026 rate sheet records the one hotel equity requirement that is actually published: a hotel is a Limited or Special Purpose Property in SOP 50 10 8.1, so under 13 CFR 120.910 the borrower contributes at least 15 percent of project cost, and 20 percent if the operating business is two years old or less.[10][3] That contribution is the figure the retirement money has to cover. The sheet marks maximum leverage as not yet published for every other lender type."
+    sentence: "Matthews Hotel Markets' December 2026 rate sheet records the one hotel equity requirement that is actually published: a hotel is a Limited or Special Purpose Property in SOP 50 10 8.1, so under 13 CFR 120.910 the borrower contributes at least 15 percent of project cost, and 20 percent if the operating business is two years old or less.[10][3] That contribution is the figure the retirement money has to cover. The sheet marks maximum leverage as not yet published for every other lender type."
   },
   workedExample: {
     label: "Worked example (hypothetical): $1,500,000 of rollover money against a 60-key hotel",
@@ -256,7 +256,7 @@ export const page: AnswerPage = {
       label: "13 CFR 120.910, Borrower contributions, paragraphs (a)(1) to (a)(3) and (b)",
       url: "https://www.law.cornell.edu/cfr/text/13/120.910",
       publisher: "Code of Federal Regulations, via Legal Information Institute",
-      accessed: "2026-11-25"
+      accessed: "2026-12-01"
     },
     {
       n: 11,

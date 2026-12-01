@@ -380,11 +380,11 @@ export function methodologyTwin(): Twin {
 // takeaways on the page, the same edit goes here, and the gate checks it.
 const STATS_H1 = "Hotel financing statistics. Every number with a source, a source date, and the date we last checked it.";
 const STATS_CORRECTION =
-  "**Refreshed October 1, 2026.** The Treasury, SOFR, Prime and SBA entries below now carry the September 30, 2026 observations and SBA’s SOP 50 10 8.1, which took effect October 1. The September 18, 2026 correction that this page used to carry is recorded on the archived [September 2026 rate sheet](/rates/2026-09).";
+  "**Refreshed December 1, 2026.** The Treasury, SOFR, Prime and SBA entries below carry the November 30, 2026 observations, the November 5, 2026 SBA 504 debenture sale and SBA’s SOP 50 10 8.1, re-read in the document itself on December 1. The September 18, 2026 correction that this page used to carry is recorded on the archived [September 2026 rate sheet](/rates/2026-09).";
 const statsLead = () =>
-  `${STATS.length} statistics on hotel debt and hotel investment, as of September 30, 2026. The 10-year Treasury is 5.29%, SOFR is 3.90%, and SBA caps a variable-rate 7(a) hotel loan over $350,000 at Prime plus 3.00%, which is 10.00% with Prime at 7.00% since September 17. Each entry below links its publisher and carries two dates: the date on the source, and the date a person here last opened it.`;
+  `${STATS.length} statistics on hotel debt and hotel investment, as of November 30, 2026. The 10-year Treasury is 4.93%, SOFR is 4.03%, and SBA caps a variable-rate 7(a) hotel loan over $350,000 at Prime plus 3.00%, which is 10.00% with Prime at 7.00% since September 17. Each entry below links its publisher and carries two dates: the date on the source, and the date a person here last opened it.`;
 const STATS_TAKEAWAYS = [
-  "The 10-year Treasury was 5.29% and SOFR was 3.90% on September 30, 2026, up 54 and 22 basis points from August 31. Fixed-rate and floating-rate debt both cost more than they did a month earlier.",
+  "The 10-year Treasury was 4.93% and SOFR was 4.03% on November 30, 2026, down 36 basis points and up 13 basis points from September 30. Fixed-rate term debt costs less than it did two months earlier and floating-rate debt costs more.",
   "SBA is the only lender type whose maximum rates and leverage are published in writing. A variable-rate 7(a) hotel loan over $350,000 is capped at Prime plus 3.00%, and SBA rules cap a hotel 504 structure at 85% of cost.",
   "Trepp counts $18.7 billion of hotel CMBS maturing in 2026 and nearly 70% of it floats, so SOFR decides whether those loans extend.",
   "CBRE and CoStar are about 190 basis points apart on 2026 RevPAR growth. Both forecasts are below, because underwriting to one of them without knowing about the other is the mistake.",

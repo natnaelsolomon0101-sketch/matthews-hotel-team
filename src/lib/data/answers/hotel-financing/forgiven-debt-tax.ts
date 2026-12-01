@@ -19,7 +19,7 @@ export const page: AnswerPage = {
   title: "Tax on Forgiven Hotel Debt",
   description: "A lender write-down is income. Which exclusions reach a hotel, why your LLC's insolvency does not count, and what the exclusion costs you later.",
   h1: "My lender forgave part of my hotel loan. Do I owe tax on it?",
-  lastUpdated: "2026-11-27",
+  lastUpdated: "2026-12-01",
   authorSlug: "miles-cortez",
   reviewerSlug: "luke-thompson",
   targetPrompts: [
@@ -124,7 +124,7 @@ export const page: AnswerPage = {
   originalDataPoint: {
     source: "rates",
     ref: "/rates",
-    sentence: "Matthews Hotel Markets' October 2026 rate sheet puts the 10-year Treasury at 5.29% as of September 30, 2026 and SOFR at 3.90%, the indexes a replacement loan is struck against; a lender writes principal down when the hotel cannot carry its debt at those indexes plus a spread the sheet marks not yet published.[12]"
+    sentence: "Matthews Hotel Markets' December 2026 rate sheet puts the 10-year Treasury at 4.93% as of November 30, 2026 and SOFR at 4.03%, the indexes a replacement loan is struck against; a lender writes principal down when the hotel cannot carry its debt at those indexes plus a spread the sheet marks not yet published.[12]"
   },
   workedExample: {
     label: "Hypothetical: 140-key hotel in an LLC, two members, $2,400,000 of principal written off",
@@ -172,7 +172,7 @@ export const page: AnswerPage = {
     { n: 9, label: "Form 982, Reduction of Tax Attributes Due to Discharge of Indebtedness (Rev. March 2018): boxes 1b and 1d, line 2, and Part II, which requires a description of the transactions and any partnership consent statements", url: "https://www.irs.gov/pub/irs-pdf/f982.pdf", publisher: "Internal Revenue Service", accessed: "2026-11-27" },
     { n: 10, label: "26 U.S.C. 752(b), a decrease in a partner's share of partnership liabilities is a distribution of money to the partner", url: "https://www.law.cornell.edu/uscode/text/26/752", publisher: "United States Code, via Legal Information Institute", accessed: "2026-11-27" },
     { n: 11, label: "26 U.S.C. 731(a)(1), gain to a partner where money distributed exceeds the adjusted basis of the interest immediately before the distribution", url: "https://www.law.cornell.edu/uscode/text/26/731", publisher: "United States Code, via Legal Information Institute", accessed: "2026-11-27" },
-    { n: 12, label: "Matthews Hotel Markets hotel loan rate sheet, October 2026 edition", url: "/rates", publisher: "Matthews Hotel Markets", accessed: "2026-11-27" },
+    { n: 12, label: "Matthews Hotel Markets hotel loan rate sheet, December 2026 edition", url: "/rates", publisher: "Matthews Hotel Markets", accessed: "2026-12-01" },
     { n: 13, label: "Rev. Proc. 2025-32, Section 4, Table 1, the 2026 rate schedule for married individuals filing joint returns and surviving spouses, with the top bracket at $206,583.50 plus 37 percent of the excess over $768,700", url: "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf", publisher: "Internal Revenue Service", accessed: "2026-11-27" }
   ],
   related: {

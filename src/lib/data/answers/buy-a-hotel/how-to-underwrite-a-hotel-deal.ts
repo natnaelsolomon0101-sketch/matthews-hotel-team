@@ -21,7 +21,7 @@ export const page: AnswerPage = {
   h1: "How do I underwrite a hotel acquisition?",
   description:
     "How a buyer turns a hotel's trailing twelve months into a defensible pro forma: the documents, the expense lines owners leave out, what debt constrains.",
-  lastUpdated: "2026-11-16",
+  lastUpdated: "2026-12-01",
   authorSlug: "miles-cortez",
   reviewerSlug: "nate-solomon",
   targetPrompts: [
@@ -100,7 +100,7 @@ export const page: AnswerPage = {
     source: "rates",
     ref: "/rates",
     sentence:
-      "Matthews Hotel Markets' October 2026 rate sheet marks maximum loan-to-value and coverage as not yet published for every lender type except SBA, whose 504 structure caps at 85% of project cost. It puts the SBA 7(a) maximum allowable rate at 10.00% on the 7.00% Prime effective September 17, 2026.[8]"
+      "Matthews Hotel Markets' December 2026 rate sheet marks maximum loan-to-value and coverage as not yet published for every lender type except SBA, whose 504 structure caps at 85% of project cost. It puts the SBA 7(a) maximum allowable rate at 10.00% on the 7.00% Prime effective September 17, 2026.[8]"
   },
   workedExample: {
     label:
@@ -179,14 +179,14 @@ export const page: AnswerPage = {
       label: "13 CFR 120.910, Borrower contributions under the 504 program",
       url: "https://www.law.cornell.edu/cfr/text/13/120.910",
       publisher: "Legal Information Institute, Cornell Law School",
-      accessed: "2026-09-22"
+      accessed: "2026-12-01"
     },
     {
       n: 6,
       label: "7(a) loan terms: maximum loan amount, maximum interest rate and maturity",
       url: "https://www.sba.gov/sba-lenders/",
       publisher: "U.S. Small Business Administration",
-      accessed: "2026-09-22"
+      accessed: "2026-12-01"
     },
     {
       n: 7,
@@ -198,10 +198,10 @@ export const page: AnswerPage = {
     },
     {
       n: 8,
-      label: "Hotel financing rate sheet, October 2026 edition",
+      label: "Hotel financing rate sheet, December 2026 edition",
       url: "/rates",
       publisher: "Matthews Hotel Markets (first-party)",
-      accessed: "2026-09-22"
+      accessed: "2026-12-01"
     },
     {
       n: 9,

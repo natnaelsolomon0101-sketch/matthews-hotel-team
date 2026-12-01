@@ -1,5 +1,5 @@
-# Schema validation — 2026-11-30T14:35:29.174Z
+# Schema validation — 2026-12-01T13:34:56.871Z
 
-Base: `https://matthewshotelmarkets.com` · URLs: 350 · Blocks: 350 · Valid: 350 · Pass rate: 100%
+Base: `https://matthewshotelmarkets.com` · URLs: 351 · Blocks: 351 · Valid: 351 · Pass rate: 100%
 
 ## All blocks valid ✓

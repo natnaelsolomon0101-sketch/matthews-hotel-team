@@ -19,7 +19,7 @@ export const page: AnswerPage = {
   title: "Hotel Loan When Your Bank Fails",
   description: "What happens to a hotel loan when the lender fails: who you pay, whether the undrawn construction money survives, and what the FDIC will not honor.",
   h1: "What happens to my hotel loan if my bank fails?",
-  lastUpdated: "2026-11-26",
+  lastUpdated: "2026-12-01",
   authorSlug: "luke-thompson",
   reviewerSlug: "nate-solomon",
   targetPrompts: [
@@ -123,11 +123,11 @@ export const page: AnswerPage = {
   originalDataPoint: {
     source: "rates",
     ref: "/rates",
-    sentence: "Matthews Hotel Markets' October 2026 rate sheet puts SOFR at 3.90% as of September 30, 2026 and the 10-year Treasury at 5.29%, the indexes a replacement loan is struck against; the spread on top is lender-set and the sheet marks it not yet published.[25]"
+    sentence: "Matthews Hotel Markets' December 2026 rate sheet puts SOFR at 4.03% as of November 30, 2026 and the 10-year Treasury at 4.93%, the indexes a replacement loan is struck against; the spread on top is lender-set and the sheet marks it not yet published.[25]"
   },
   workedExample: {
     label: "Hypothetical: 124-key select-service hotel, mid-PIP, lender closed on a Friday",
-    body: "Hypothetical, with labeled assumptions. A 124-key hotel carries a $9,200,000 mortgage at a $23,000 monthly payment and is halfway through a $4,960,000 brand PIP, $40,000 a key. The PIP commitment is $3,500,000, of which $2,100,000 is drawn, 60.0 percent, leaving $1,400,000 undrawn: 28.23 percent of the contract and $11,290.32 a key.\n\nThe bank closes on a Friday, the pattern of all six 2026 closings.[2]\n\nThe mortgage is unaffected: rate, payment and maturity are what the note says, and only the payment address changes.[1]\n\nThe receiver repudiates the $1,400,000 of undrawn PIP money as burdensome.[3] Replacing it takes nine months, and at the published index alone, SOFR at 3.90 percent, nine months on $1,400,000 costs $40,950, or $330.24 a key, before any lender spread, and no lender publishes its spread. Rooms revenue lost while the renovation sat is the lost profit section 1821(e)(3) excludes.[5]\n\nThe emailed agreement to defer three payments and re-amortize is gone. Three payments of $23,000 is $69,000, 0.75 percent of the mortgage, due at once, because an email is in writing but was never executed contemporaneously by both sides, never went to the loan committee minutes, and was never an official record.[6][7]\n\nThe deposits: $640,000 sits at the bank in the operating company's name, while the borrower is a separate property-owning entity. $250,000 is insured and $390,000 is not, 60.9375 percent of the balance.[16] Different entities means no mutuality, so none of it can be set off against the loan, and it becomes a receivership claim paid over years.[17] Filed on the bar date, that claim runs 90 days, then 180, then 60: 330 days, about 11 months.[8][9][10] Every figure is recomputed by scripts/check-bank-failure-math.mjs."
+    body: "Hypothetical, with labeled assumptions. A 124-key hotel carries a $9,200,000 mortgage at a $23,000 monthly payment and is halfway through a $4,960,000 brand PIP, $40,000 a key. The PIP commitment is $3,500,000, of which $2,100,000 is drawn, 60.0 percent, leaving $1,400,000 undrawn: 28.23 percent of the contract and $11,290.32 a key.\n\nThe bank closes on a Friday, the pattern of all six 2026 closings.[2]\n\nThe mortgage is unaffected: rate, payment and maturity are what the note says, and only the payment address changes.[1]\n\nThe receiver repudiates the $1,400,000 of undrawn PIP money as burdensome.[3] Replacing it takes nine months, and at the published index alone, SOFR at 4.03 percent, nine months on $1,400,000 costs $42,315, or $341.25 a key, before any lender spread, and no lender publishes its spread. Rooms revenue lost while the renovation sat is the lost profit section 1821(e)(3) excludes.[5]\n\nThe emailed agreement to defer three payments and re-amortize is gone. Three payments of $23,000 is $69,000, 0.75 percent of the mortgage, due at once, because an email is in writing but was never executed contemporaneously by both sides, never went to the loan committee minutes, and was never an official record.[6][7]\n\nThe deposits: $640,000 sits at the bank in the operating company's name, while the borrower is a separate property-owning entity. $250,000 is insured and $390,000 is not, 60.9375 percent of the balance.[16] Different entities means no mutuality, so none of it can be set off against the loan, and it becomes a receivership claim paid over years.[17] Filed on the bar date, that claim runs 90 days, then 180, then 60: 330 days, about 11 months.[8][9][10] Every figure is recomputed by scripts/check-bank-failure-math.mjs."
   },
   faq: [
     {
@@ -176,7 +176,7 @@ export const page: AnswerPage = {
     { n: 22, label: "12 CFR 324.403(b)(5), critically undercapitalized: tangible equity equal to or less than 2.0 percent of total assets", url: "https://www.law.cornell.edu/cfr/text/12/324.403", publisher: "Code of Federal Regulations, via Legal Information Institute", accessed: "2026-11-26" },
     { n: 23, label: "12 U.S.C. 1831o(h)(3), conservatorship, receivership or other action required within 90 days, with redeterminations every 90 days and a mandatory receiver after 270 days", url: "https://www.law.cornell.edu/uscode/text/12/1831o", publisher: "United States Code, via Legal Information Institute", accessed: "2026-11-26" },
     { n: 24, label: "Obtaining a Lien Release (the FDIC processes releases only where the bank failed within the last two years and no acquirer took the lien; FDIC Resolution Inquiries, 888-206-4662)", url: "https://www.fdic.gov/bank-failures/obtaining-lien-release", publisher: "Federal Deposit Insurance Corporation", accessed: "2026-11-26" },
-    { n: 25, label: "Matthews Hotel Markets hotel loan rate sheet, October 2026 edition", url: "/rates", publisher: "Matthews Hotel Markets", accessed: "2026-11-26" }
+    { n: 25, label: "Matthews Hotel Markets hotel loan rate sheet, December 2026 edition", url: "/rates", publisher: "Matthews Hotel Markets", accessed: "2026-12-01" }
   ],
   related: {
     hub: "/hotel-financing",

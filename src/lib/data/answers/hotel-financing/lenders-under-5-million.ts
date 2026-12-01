@@ -14,7 +14,7 @@ export const page: AnswerPage = {
   title: "Who Lends on Hotels Under $5 Million? (2026)",
   h1: "Who lends on hotels under $5 million?",
   description: "Small-balance hotel loans in 2026: SBA 7(a), SBA 504, community banks, credit unions and the USDA B&I guarantee, with the program limits that matter.",
-  lastUpdated: "2026-10-05",
+  lastUpdated: "2026-12-01",
   authorSlug: "luke-thompson",
   reviewerSlug: "miles-cortez",
   targetPrompts: [
@@ -31,7 +31,7 @@ export const page: AnswerPage = {
   takeaways: [
     "Small hotel loans are relationship and program loans. CMBS conduits and life companies mostly work above this size, so expect recourse.",
     "SBA 7(a): one loan up to $5 million, guaranteed up to 75 percent above $150,000, up to 25 years on real estate, no balloon.[1][4]",
-    "SBA 504: a bank first lien, a fixed-rate debenture up to $5 million on a hotel, and at least 15 percent from the borrower.[5][4] The 25-year debenture priced at 6.54 percent on September 10, 2026.[3]",
+    "SBA 504: a bank first lien, a fixed-rate debenture up to $5 million on a hotel, and at least 15 percent from the borrower.[5][4] The 25-year debenture priced at 6.57 percent on November 5, 2026.[3]",
     "USDA B&I: hotels and motels are named as eligible in the regulation, in areas outside cities of more than 50,000 people, with terms up to 40 years and no balloon.[6][7][8]",
     "A bank's legal lending limit is 15 percent of its capital and surplus per borrower.[9] A small bank can run out of room on one hotel."
   ],
@@ -49,12 +49,12 @@ export const page: AnswerPage = {
     {
       h2: "When is SBA 504 the better small-hotel loan?",
       lead: "When the purchase is mostly real estate and you want part of the debt fixed for up to 25 years.",
-      body: "A 504 project has three pieces: a bank first lien, a debenture-funded second lien from a Certified Development Company, and the borrower's contribution. SBA's SOP lists hotels, motels and other lodging as Limited or Special Purpose Property, so the borrower contributes at least 15 percent, or 20 percent if the business is also two years old or less.[5][4] The debenture on a hotel caps at $5 million.[4] It cannot fund working capital.[12]\n\nThe debenture rate is published monthly. The 25-year debenture priced at 6.54 percent on September 10, 2026, fees included.[3] The bank prices its first lien separately. `/hotel-financing/sba-7a-vs-504` runs the two programs side by side on the same purchase."
+      body: "A 504 project has three pieces: a bank first lien, a debenture-funded second lien from a Certified Development Company, and the borrower's contribution. SBA's SOP lists hotels, motels and other lodging as Limited or Special Purpose Property, so the borrower contributes at least 15 percent, or 20 percent if the business is also two years old or less.[5][4] The debenture on a hotel caps at $5 million.[4] It cannot fund working capital.[12]\n\nThe debenture rate is published monthly. The 25-year debenture priced at 6.57 percent on November 5, 2026, fees included.[3] The bank prices its first lien separately. `/hotel-financing/sba-7a-vs-504` runs the two programs side by side on the same purchase."
     },
     {
       h2: "Can I get a USDA loan for a hotel?",
       lead: "Yes, if the hotel is in an eligible rural area. The Business and Industry program guarantees a bank's loan, and its regulation names hotels and motels as eligible projects.",
-      body: "The OneRD guaranteed loan regulation lists tourist and recreation facilities, including hotels, motels and bed and breakfast establishments, among eligible B&I projects.[6] Rural means an area outside a city or town of more than 50,000 inhabitants and outside the urbanized area next to one, based on the latest decennial census.[7] USDA maintains an eligibility map, and your lender will check the address.\n\nThe program limit is $25 million per borrower, far above this page's range.[13] Under the fiscal 2026 notice, a B&I loan under $5 million receives an 85 percent guarantee, with an initial guarantee fee of 3.0 percent and a periodic retention fee of 0.55 percent; loans from $5 million to $25 million receive 80 percent. Those rates took effect October 1, 2025, and that notice is still the most recent one USDA has published: fiscal 2026 ended September 30, 2026 and no fiscal 2027 notice had published as of October 5, 2026.[2] Terms can run up to 40 years, limited to the useful life of the assets, balloon maturities are not allowed, and any interest-only period ends within three years of the note date.[8]\n\nNot every bank is a B&I lender, and the guarantee adds a federal agency review. It is worth the effort for a rural hotel that is too large or too real-estate-heavy for 7(a), or where a longer amortization makes the coverage test work. The program's equity, appraisal and refinancing rules are on `/hotel-financing/usda-b-and-i-loans`."
+      body: "The OneRD guaranteed loan regulation lists tourist and recreation facilities, including hotels, motels and bed and breakfast establishments, among eligible B&I projects.[6] Rural means an area outside a city or town of more than 50,000 inhabitants and outside the urbanized area next to one, based on the latest decennial census.[7] USDA maintains an eligibility map, and your lender will check the address.\n\nThe program limit is $25 million per borrower, far above this page's range.[13] Under the fiscal 2026 notice, a B&I loan under $5 million receives an 85 percent guarantee, with an initial guarantee fee of 3.0 percent and a periodic retention fee of 0.55 percent; loans from $5 million to $25 million receive 80 percent. Those rates took effect October 1, 2025, and that notice is still the most recent one USDA has published: fiscal 2026 ended November 30, 2026 and no fiscal 2027 notice had published as of October 5, 2026.[2] Terms can run up to 40 years, limited to the useful life of the assets, balloon maturities are not allowed, and any interest-only period ends within three years of the note date.[8]\n\nNot every bank is a B&I lender, and the guarantee adds a federal agency review. It is worth the effort for a rural hotel that is too large or too real-estate-heavy for 7(a), or where a longer amortization makes the coverage test work. The program's equity, appraisal and refinancing rules are on `/hotel-financing/usda-b-and-i-loans`."
     },
     {
       h2: "Do community banks and credit unions make hotel loans?",
@@ -91,7 +91,7 @@ export const page: AnswerPage = {
         "$5 million debenture on a hotel; bank first lien sized by the bank[4]",
         "SBA backs the debenture that funds the second lien",
         "10, 20 or 25 year debenture[12]",
-        "25-year debenture 6.54%, priced September 10, 2026[3]",
+        "25-year debenture 6.57%, priced November 5, 2026[3]",
         "Borrower contributes at least 15% on a hotel; no working capital[5][12]"
       ],
       [
@@ -123,7 +123,7 @@ export const page: AnswerPage = {
   originalDataPoint: {
     source: "rates",
     ref: "/rates",
-    sentence: "Matthews Hotel Markets' October 2026 rate sheet shows the two published small-balance benchmarks: a 10.00% maximum allowable rate on SBA 7(a) loans over $350,000, which is the 7.00% Prime effective September 17, 2026 plus SBA's 3.00% cap, and 6.54% on the 25-year SBA 504 debenture priced September 10, 2026. It marks conventional bank and credit union spreads as not yet published.[3]"
+    sentence: "Matthews Hotel Markets' December 2026 rate sheet shows the two published small-balance benchmarks: a 10.00% maximum allowable rate on SBA 7(a) loans over $350,000, which is the 7.00% Prime effective September 17, 2026 plus SBA's 3.00% cap, and 6.57% on the 25-year SBA 504 debenture priced November 5, 2026. It marks conventional bank and credit union spreads as not yet published.[3]"
   },
   workedExample: {
     label: "Hypothetical: a $4.2M purchase of a 48-key rural hotel, four ways",
@@ -169,7 +169,7 @@ export const page: AnswerPage = {
       label: "7(a) loan program: terms, conditions, and eligibility",
       url: "https://www.sba.gov/sba-lenders/#7a-terms",
       publisher: "U.S. Small Business Administration",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 2,
@@ -180,24 +180,24 @@ export const page: AnswerPage = {
     },
     {
       n: 3,
-      label: "Matthews Hotel Markets October 2026 rate sheet",
+      label: "Matthews Hotel Markets December 2026 rate sheet",
       url: "/rates",
       publisher: "Matthews Hotel Markets",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 4,
       label: "SOP 50 10 8, Lender and Development Company Loan Programs (effective June 1, 2025): 30-day transient revenue test (pp. 19-20), no balloon payments (p. 125), debenture limits (p. 350), hotels as Limited or Special Purpose Property (pp. 354-355)",
       url: "https://legacy.sba.gov/document/sop-50-10-lender-development-company-loan-programs",
       publisher: "U.S. Small Business Administration",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 5,
       label: "13 CFR 120.910, Borrower contributions",
       url: "https://www.law.cornell.edu/cfr/text/13/120.910",
       publisher: "Code of Federal Regulations, via Legal Information Institute",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 6,
@@ -239,14 +239,14 @@ export const page: AnswerPage = {
       label: "13 CFR 120.160, Loan conditions (personal guarantees)",
       url: "https://www.law.cornell.edu/cfr/text/13/120.160",
       publisher: "Code of Federal Regulations, via Legal Information Institute",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 12,
       label: "504 loans",
       url: "https://www.sba.gov/loans/504-loans/",
       publisher: "U.S. Small Business Administration",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 13,

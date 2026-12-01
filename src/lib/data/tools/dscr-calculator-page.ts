@@ -23,7 +23,7 @@ export const page: ToolPage = {
   h1: "Hotel DSCR calculator: will my loan size?",
   description:
     "Calculate debt service coverage ratio on a hotel loan and see the loan size your NOI supports at the test your lender actually stated.",
-  lastUpdated: "2026-10-01",
+  lastUpdated: "2026-12-01",
   authorSlug: "luke-thompson",
   reviewerSlug: "miles-cortez",
   targetPrompts: [
@@ -35,7 +35,7 @@ export const page: ToolPage = {
     "How does a rate increase change my hotel loan amount?",
   ],
   answer:
-    "DSCR is net operating income divided by annual debt service. No hotel lender type publishes its DSCR floor, so enter the test your own lender stated rather than a number off the internet. Matthews Hotel Markets' October 2026 rate sheet marks that cell not yet published for all seven lender types.[1] The 10-year Treasury was 5.29% on September 30, 2026.[2]",
+    "DSCR is net operating income divided by annual debt service. No hotel lender type publishes its DSCR floor, so enter the test your own lender stated rather than a number off the internet. Matthews Hotel Markets' December 2026 rate sheet marks that cell not yet published for all seven lender types.[1] The 10-year Treasury was 4.93% on November 30, 2026.[2]",
   takeaways: [
     "DSCR = NOI / annual debt service. Both numbers are annual.",
     "No lender type publishes a DSCR floor that we could find.[1] Get your lender's exact test in writing before you model anything.",
@@ -107,7 +107,7 @@ export const page: ToolPage = {
     source: "rates",
     ref: "/rates",
     sentence:
-      "Matthews Hotel Markets' October 2026 rate sheet marks the DSCR floor as not yet published for all seven lender types it covers, because no lender type publishes one.[1] The sheet does publish the index every quote is struck against: the 10-year Treasury at 5.29% on September 30, 2026[2] and SOFR at 3.90% for September 30, 2026.[7]",
+      "Matthews Hotel Markets' December 2026 rate sheet marks the DSCR floor as not yet published for all seven lender types it covers, because no lender type publishes one.[1] The sheet does publish the index every quote is struck against: the 10-year Treasury at 4.93% on November 30, 2026[2] and SOFR at 4.03% for November 30, 2026.[7]",
   },
   workedExample: {
     label:
@@ -125,7 +125,7 @@ export const page: ToolPage = {
     },
     {
       q: "What DSCR do hotel lenders require in 2026?",
-      a: "Nobody publishes it. We checked all seven lender types on our own October 2026 rate sheet and every coverage cell is marked not yet published.[1] Ask your lender for its test in writing, then enter that number above.",
+      a: "Nobody publishes it. We checked all seven lender types on our own December 2026 rate sheet and every coverage cell is marked not yet published.[1] Ask your lender for its test in writing, then enter that number above.",
     },
     {
       q: "What happens if my DSCR is below the test?",
@@ -147,31 +147,31 @@ export const page: ToolPage = {
   sources: [
     {
       n: 1,
-      label: "Matthews Hotel Markets October 2026 rate sheet",
+      label: "Matthews Hotel Markets December 2026 rate sheet",
       url: "/rates",
       publisher: "Matthews Hotel Markets (first-party)",
-      accessed: "2026-09-17"
+      accessed: "2026-12-01"
     },
     {
       n: 2,
       label: "Daily Treasury Par Yield Curve Rates, September 2026",
       url: "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve&field_tdr_date_value_month=202609",
       publisher: "U.S. Department of the Treasury",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 3,
       label: "7(a) loan program: terms, conditions, and eligibility",
       url: "https://www.sba.gov/sba-lenders/#7a-terms",
       publisher: "U.S. Small Business Administration",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 4,
       label: "13 CFR 120.910, How much must the Borrower contribute?",
       url: "https://www.law.cornell.edu/cfr/text/13/120.910",
       publisher: "Legal Information Institute, Cornell Law School",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 5,
@@ -192,7 +192,7 @@ export const page: ToolPage = {
       label: "Secured Overnight Financing Rate (SOFR)",
       url: "https://www.newyorkfed.org/markets/reference-rates/sofr",
       publisher: "Federal Reserve Bank of New York",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     }
   ],
   related: {
@@ -208,7 +208,7 @@ export const page: ToolPage = {
   },
   cta: { label: "Have us size your loan properly", href: "/contact" },
   brandSentence:
-    "Matthews Hotel Markets publishes what our October 2026 rate sheet can source and marks the rest not yet published, which is why this calculator asks you for your lender's DSCR test instead of asserting one.",
+    "Matthews Hotel Markets publishes what our December 2026 rate sheet can source and marks the rest not yet published, which is why this calculator asks you for your lender's DSCR test instead of asserting one.",
   tool: {
     inputs: [
       {

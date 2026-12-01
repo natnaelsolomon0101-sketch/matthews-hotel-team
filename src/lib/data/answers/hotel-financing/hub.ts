@@ -14,7 +14,7 @@ export const page: AnswerPage = {
   title: "Hotel Financing: Rates, Terms and Lenders (2026)",
   h1: "How does hotel financing work, and what does it cost right now?",
   description: "How hotel loans are sized, priced and placed in 2026: lender types, DSCR and debt-yield tests, and what a hotel loan costs today.",
-  lastUpdated: "2026-10-01",
+  lastUpdated: "2026-12-01",
   authorSlug: "luke-thompson",
   reviewerSlug: "miles-cortez",
   targetPrompts: [
@@ -26,7 +26,7 @@ export const page: AnswerPage = {
     "What origination fees or points should I expect on a hotel loan?",
     "What's the minimum loan size hotel lenders will do?"
   ],
-  answer: "Hotel loans are sized by cash flow, not by price. A lender starts with trailing twelve-month NOI, applies a debt service coverage test and a debt yield floor, then lends whatever is smaller. Loan-to-value is the third test, not the first. Fixed-rate quotes start from the 10-year Treasury, which was 5.29 percent on September 30, 2026.[1]",
+  answer: "Hotel loans are sized by cash flow, not by price. A lender starts with trailing twelve-month NOI, applies a debt service coverage test and a debt yield floor, then lends whatever is smaller. Loan-to-value is the third test, not the first. Fixed-rate quotes start from the 10-year Treasury, which was 4.93 percent on November 30, 2026.[1]",
   takeaways: [
     "Three tests size a hotel loan: DSCR, debt yield, and LTV. The lowest number wins.",
     "Hotels price wider than apartments or industrial because the revenue reprices nightly.",
@@ -41,9 +41,9 @@ export const page: AnswerPage = {
       body: "The debt service coverage ratio (DSCR) test divides NOI by the proposed loan's annual debt service and requires the result to clear a minimum the lender sets. The debt yield test divides NOI by the loan amount directly, against a floor; it ignores rate and amortization entirely, which is why it can bind even when DSCR looks comfortable. Loan-to-value caps the loan against an appraised or purchase value. Each lender sets its own thresholds, and no conventional lender type publishes them, so our rate sheet marks them not yet published rather than guess.[4] Get your lender's tests in writing.\n\nNone of the three tests is a formality. A lender runs all three and lends the lowest number, because that is the number every test in the package agrees the asset can carry. Amortization schedule matters here too: a 25-year schedule produces a smaller annual payment than a 20-year schedule on the same rate, which raises DSCR and can move which test binds. Ask a lender which test is binding on your deal before you negotiate rate, because moving the rate half a point does nothing if debt yield, not DSCR, is the constraint."
     },
     {
-      h2: "What does a hotel loan cost in September 2026?",
+      h2: "What does a hotel loan cost in December 2026?",
       lead: "Hotel loan pricing is quoted as an index plus a spread, and the spread on hotels runs wider than on apartments or industrial property.",
-      body: "Fixed-rate hotel quotes track the 5- or 10-year Treasury; floating quotes track SOFR.[1][2] The spread over that index is set by five things, in the order we see lenders weigh them: the sponsor's experience and liquidity, the franchise flag and its market position, whether a PIP is open or funded, the market itself, and finally the loan structure. A hotel with an experienced sponsor, a top-performing flag, a funded PIP and no near-term renovation prices tighter than an identical building with a first-time buyer and an open PIP notice, even at the same leverage.\n\nMatthews Hotel Markets' October 2026 rate sheet puts the 10-year Treasury at 5.29% as of September 30, 2026 and the SBA 7(a) maximum allowable rate at 10.00%, which is SBA's 3.00% cap over the 7.00% Prime in effect since September 17, 2026.[3][6] It marks the conventional spread over that index as not yet published, because we do not print a spread until three independent lenders quote the same structure in a month.[4] The sheet shows what is and is not published, which is the part most rate sheets leave out. See the full breakout by lender type on `/hotel-financing/hotel-loan-rates`."
+      body: "Fixed-rate hotel quotes track the 5- or 10-year Treasury; floating quotes track SOFR.[1][2] The spread over that index is set by five things, in the order we see lenders weigh them: the sponsor's experience and liquidity, the franchise flag and its market position, whether a PIP is open or funded, the market itself, and finally the loan structure. A hotel with an experienced sponsor, a top-performing flag, a funded PIP and no near-term renovation prices tighter than an identical building with a first-time buyer and an open PIP notice, even at the same leverage.\n\nMatthews Hotel Markets' December 2026 rate sheet puts the 10-year Treasury at 4.93% as of November 30, 2026 and the SBA 7(a) maximum allowable rate at 10.00%, which is SBA's 3.00% cap over the 7.00% Prime in effect since September 17, 2026.[3][6] It marks the conventional spread over that index as not yet published, because we do not print a spread until three independent lenders quote the same structure in a month.[4] The sheet shows what is and is not published, which is the part most rate sheets leave out. See the full breakout by lender type on `/hotel-financing/hotel-loan-rates`."
     },
     {
       h2: "Who actually lends on hotels?",
@@ -109,7 +109,7 @@ export const page: AnswerPage = {
   originalDataPoint: {
     source: "rates",
     ref: "/rates",
-    sentence: "Matthews Hotel Markets' October 2026 rate sheet puts the 10-year Treasury, the index a fixed-rate select-service quote is struck against, at 5.29% as of September 30, 2026. It marks the conventional spread over that index as not yet published, because we do not print a spread until three independent lenders quote the same structure in a month.[4]"
+    sentence: "Matthews Hotel Markets' December 2026 rate sheet puts the 10-year Treasury, the index a fixed-rate select-service quote is struck against, at 4.93% as of November 30, 2026. It marks the conventional spread over that index as not yet published, because we do not print a spread until three independent lenders quote the same structure in a month.[4]"
   },
   workedExample: {
     label: "Hypothetical: 95-key select-service hotel, Texas secondary market",
@@ -151,35 +151,35 @@ export const page: AnswerPage = {
       label: "Daily Treasury Par Yield Curve Rates",
       url: "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/TextView?type=daily_treasury_yield_curve",
       publisher: "U.S. Department of the Treasury",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 2,
       label: "Secured Overnight Financing Rate (SOFR)",
       url: "https://www.newyorkfed.org/markets/reference-rates/sofr",
       publisher: "Federal Reserve Bank of New York",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 3,
       label: "7(a) loan program: terms, conditions, and eligibility",
       url: "https://www.sba.gov/sba-lenders/#7a-terms",
       publisher: "U.S. Small Business Administration",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 4,
-      label: "Matthews Hotel Markets October 2026 rate sheet",
+      label: "Matthews Hotel Markets December 2026 rate sheet",
       url: "/rates",
       publisher: "Matthews Hotel Markets",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 5,
       label: "SOP 50 10 8.1, Lender and Development Company Loan Programs (effective October 1, 2026), Section C, Ch. 1: Debenture Limits, $5 million maximum gross debenture (Para. D.1, p. 243) and Borrower's Contribution with the Limited or Special Purpose Property list, which names hotels, motels and other lodging facilities (Para. E.1.c, p. 244)",
       url: "https://legacy.sba.gov/document/sop-50-10-lender-development-company-loan-programs",
       publisher: "U.S. Small Business Administration",
-      accessed: "2026-09-18"
+      accessed: "2026-12-01"
     },
     {
       n: 6,

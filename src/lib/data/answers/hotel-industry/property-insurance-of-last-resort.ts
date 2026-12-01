@@ -65,7 +65,7 @@ export const page: AnswerPage = {
   description:
     "What a hotel owner does when no carrier will quote: the three state pools that write hotels, what each caps, and what the premium does to value.",
   h1: "What do I do if no insurer will cover my hotel?",
-  lastUpdated: "2026-11-16",
+  lastUpdated: "2026-12-01",
   authorSlug: "miles-cortez",
   reviewerSlug: "nate-solomon",
   targetPrompts: [
@@ -182,7 +182,7 @@ export const page: AnswerPage = {
     source: "rates",
     ref: "/rates",
     sentence:
-      "Matthews Hotel Markets' October 2026 rate sheet is where a higher premium turns into a smaller loan. As of September 30, 2026 it shows the 10-year Treasury at 5.29 percent and Prime at 7.00 percent, and it marks the debt service coverage and loan-to-value cells not yet published, because lenders do not publish them.[8] Whatever those floors are, a premium increase shrinks the income the loan is sized against."
+      "Matthews Hotel Markets' December 2026 rate sheet is where a higher premium turns into a smaller loan. As of November 30, 2026 it shows the 10-year Treasury at 4.93 percent and Prime at 7.00 percent, and it marks the debt service coverage and loan-to-value cells not yet published, because lenders do not publish them.[8] Whatever those floors are, a premium increase shrinks the income the loan is sized against."
   },
   workedExample: {
     label:
@@ -286,7 +286,7 @@ export const page: AnswerPage = {
     {
       n: 8,
       label:
-        "Matthews Hotel Markets hotel debt rate sheet, October 2026 edition: the 10-year Treasury at 5.29% and Prime at 7.00% as of September 30, 2026, with the debt service coverage and loan-to-value cells marked not yet published",
+        "Matthews Hotel Markets hotel debt rate sheet, December 2026 edition: the 10-year Treasury at 4.93% and Prime at 7.00% as of November 30, 2026, with the debt service coverage and loan-to-value cells marked not yet published",
       url: "https://matthewshotelmarkets.com/rates",
       publisher: "Matthews Hotel Markets",
       accessed: "2026-11-16"

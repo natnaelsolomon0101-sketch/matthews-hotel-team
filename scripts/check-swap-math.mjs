@@ -9,7 +9,7 @@
  * page. Published inputs, each cited on the page: SOFR of 3.98 percent for
  * November 27, 2026 (Federal Reserve Bank of New York); the Treasury par yield
  * curve for November 27, 2026, used as the discount curve (1-year 4.61
- * percent, 2-year 4.69 percent, 5-year 4.74 percent); and SOFR of 3.90 percent
+ * percent, 2-year 4.69 percent, 5-year 4.74 percent); and SOFR of 4.03 percent
  * as of September 30, 2026 in the October 2026 edition of the Matthews Hotel
  * Markets rate sheet. The replacement swap rate is an assumption of the
  * hypothetical, because no free public source publishes a SOFR swap curve.
@@ -30,12 +30,12 @@ const r2 = (x) => Math.round(x * 100) / 100;
 
 // ---- published inputs ---------------------------------------------------
 const SOFR_NOV27 = 3.98;      // NY Fed, effective date 2026-11-27
-const SOFR_SHEET = 3.90;      // /rates October 2026 edition, as of 2026-09-30
+const SOFR_SHEET = 4.03;      // /rates December 2026 edition, as of 2026-11-30
 const UST_1Y = 4.61;          // Treasury par yield curve, 2026-11-27
 const UST_2Y = 4.69;
 const UST_5Y = 4.74;
 
-eq("SOFR moved 8 basis points between the sheet date and November 27", r2(SOFR_NOV27 - SOFR_SHEET) * 100, 8);
+eq("the sheet SOFR sits 5 basis points above the November 27 reading the hypothetical is struck on", r2(SOFR_SHEET - SOFR_NOV27) * 100, 5);
 
 // ---- the hypothetical --------------------------------------------------
 const KEYS = 120;

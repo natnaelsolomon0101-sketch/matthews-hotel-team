@@ -1,9 +1,9 @@
 {
-  "runAt": "2026-11-30T14:35:29.174Z",
+  "runAt": "2026-12-01T13:34:56.871Z",
   "base": "/home/user/matthews-hotel-team/.next/server/app",
-  "urlsChecked": 350,
-  "blocksFound": 350,
-  "blocksValid": 350,
+  "urlsChecked": 351,
+  "blocksFound": 351,
+  "blocksValid": 351,
   "issues": [],
   "blocks": [
     {
@@ -449,6 +449,13 @@
     },
     {
       "url": "/data/sba-hotel-lending/north-dakota",
+      "index": 0,
+      "type": "RealEstateAgent,Organization,WebSite,LocalBusiness,RealEstateAgent,Person,Person,Person,Service,Service,Service,WebPage,Dataset,BreadcrumbList",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "url": "/rates/2026-12",
       "index": 0,
       "type": "RealEstateAgent,Organization,WebSite,LocalBusiness,RealEstateAgent,Person,Person,Person,Service,Service,Service,WebPage,Dataset,BreadcrumbList",
       "valid": true,

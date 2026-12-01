@@ -14,7 +14,7 @@
  *     obligation begins 30 months from the disbursement date, interest accrues
  *     through the deferment, and an unpaid deferment balance becomes a balloon.
  *   - Matthews Hotel Markets rate sheet, October 2026 edition: SBA 7(a)
- *     variable ceiling 10.00%, 25-year 504 debenture 6.54%.
+ *     variable ceiling 10.00%, 25-year 504 debenture 6.57%.
  *
  * The installment, the deferment accrual and the amortization are arithmetic
  * from those published terms, not figures SBA publishes per loan. Exits
@@ -88,12 +88,12 @@ eq("net after the EIDL payoff", r2(afterSba), 2_203_086.15);
 eq("EIDL share of equity, percent", Math.round((payoff / beforeSba) * 1000) / 10, 48.7);
 
 /* ------------------------------------- carry cost against the rate sheet */
-const RATE_504 = 0.0654;   // 25-year SBA 504 debenture, October 2026 edition
+const RATE_504 = 0.0657;   // 25-year SBA 504 debenture, December 2026 edition
 const RATE_7A_CEILING = 0.10; // SBA 7(a) variable ceiling over $350,000
 eq("annual interest at 3.75 percent", r2(payoff * RATE), 78_484.27);
-eq("annual interest at the 504 debenture", r2(payoff * RATE_504), 136_876.57);
+eq("annual interest at the 504 debenture", r2(payoff * RATE_504), 137_504.44);
 eq("annual interest at the 7(a) ceiling", r2(payoff * RATE_7A_CEILING), 209_291.38);
-eq("504 premium over the EIDL rate", r2(payoff * (RATE_504 - RATE)), 58_392.30);
+eq("504 premium over the EIDL rate", r2(payoff * (RATE_504 - RATE)), 59_020.17);
 eq("7(a) ceiling premium over the EIDL rate", r2(payoff * (RATE_7A_CEILING - RATE)), 130_807.12);
 eq("7(a) ceiling spread in points", r2((RATE_7A_CEILING - RATE) * 100), 6.25);
 

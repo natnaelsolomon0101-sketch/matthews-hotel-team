@@ -58,7 +58,7 @@ export const page: AnswerPage = {
   description:
     "Who pays to clean up contamination at a hotel, the eight bona fide prospective purchaser criteria, and when an SBA lender orders a Phase I.",
   h1: "Am I liable for contamination on a hotel I buy?",
-  lastUpdated: "2026-10-12",
+  lastUpdated: "2026-12-01",
   authorSlug: "luke-thompson",
   reviewerSlug: "nate-solomon",
   targetPrompts: [
@@ -161,7 +161,7 @@ export const page: AnswerPage = {
     source: "rates",
     ref: "/rates",
     sentence:
-      "Matthews Hotel Markets' October 2026 rate sheet records the rulebook this page runs on: SBA's SOP 50 10 8.1 took effect October 1, 2026. As of September 30, 2026 the sheet shows the 10-year Treasury at 5.29 percent and Prime at 7.00 percent, capping a variable-rate 7(a) loan above $350,000 at 10.00 percent.[13] None of that moves while an escrow holds the file.",
+      "Matthews Hotel Markets' December 2026 rate sheet records the rulebook this page runs on: SBA's SOP 50 10 8.1 took effect October 1, 2026. As of November 30, 2026 the sheet shows the 10-year Treasury at 4.93 percent and Prime at 7.00 percent, capping a variable-rate 7(a) loan above $350,000 at 10.00 percent.[13] None of that moves while an escrow holds the file.",
   },
   workedExample: {
     label:
@@ -233,7 +233,7 @@ export const page: AnswerPage = {
         "SBA SOP 50 10 8.1, effective October 1, 2026: Environmental Policies and Procedures (Section A, Chapter 5, Paragraph E, page 105), covering the NAICS comparison against Appendix 6, the $250,000 line between an environmental questionnaire and a questionnaire plus records search with risk assessment, the gas station and fuel-dispensing Phase I triggers, the escalation to Phase I and Phase II, and the eight mitigating factors including the escrow of at least 150 percent of the estimated remediation cost; Appendix 4 environmental definitions (page 288) for Records Search with Risk Assessment, Transaction Screen (ASTM E1528-22), Phase I ESA (ASTM E1527-21), Environmental Questionnaire and Environmental Professional, including impartiality and one million dollars per claim in errors and omissions coverage; Appendix 5 Reliance Letter (page 295); Appendix 6 NAICS Codes of Environmentally Sensitive Industries (page 299), which does not list NAICS 721110; Appendix 7 gas station requirements (page 303); Appendix 8 SBA Environmental Indemnification Agreement (page 305)",
       url: "https://legacy.sba.gov/document/sop-50-10-lender-development-company-loan-programs",
       publisher: "U.S. Small Business Administration",
-      accessed: "2026-10-09",
+      accessed: "2026-12-01",
     },
     {
       n: 5,
@@ -302,10 +302,10 @@ export const page: AnswerPage = {
     {
       n: 13,
       label:
-        "Matthews Hotel Markets hotel debt rate sheet, October 2026 edition: the 10-year Treasury at 5.29% and Prime at 7.00% as of September 30, 2026, the 10.00% SBA 7(a) maximum on a variable-rate loan above $350,000, and the changelog note that SOP 50 10 8.1 took effect October 1, 2026",
+        "Matthews Hotel Markets hotel debt rate sheet, December 2026 edition: the 10-year Treasury at 4.93% and Prime at 7.00% as of November 30, 2026, the 10.00% SBA 7(a) maximum on a variable-rate loan above $350,000, and the changelog note that SOP 50 10 8.1 took effect October 1, 2026",
       url: "/rates",
       publisher: "Matthews Hotel Markets",
-      accessed: "2026-10-09",
+      accessed: "2026-12-01",
     },
   ],
   related: {
