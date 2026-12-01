@@ -124,6 +124,66 @@ CSV still points at rather than genuine content gaps.
 
 ## Run notes
 
+**2026-12-01, Content Writer (PR #130).** Shipped `/hotel-industry/franchise-default-and-termination`, H1 "My
+hotel failed its brand inspection. Can the franchisor terminate?" Sections A to E are complete, F is SKIPPED, G is
+blocked, and every row of H and J is ticked, so the pick came from a coverage scan of `src/lib/data/` run after listing
+the 16 open agent PRs so as not to duplicate a drafted page: "brand standard audit", "partial change of ownership" and
+"springing recourse" appeared in **zero** files, "franchise default" in **one** and "quality assurance score" and
+"carve-out guaranty" in **two**. The site had 25 franchise pages covering what a flag costs, how it transfers and what
+happens at expiry, and nothing at all on the notice-and-cure machinery that runs between a failed inspection and a
+termination, which is the part an owner is living through when they search.
+
+**What is new, against what the site already had.** `/sell-a-hotel/franchise-agreement-expiration` carries the Hampton
+liquidated damages formula and `/hotel-franchise-costs/comfort-inn` carries Choice's, so the page does not re-derive
+either as its subject. Its own ground is the procedure: the 10-day and 30-day cure periods in both 2026 documents, the
+17 non-curable grounds in the Hampton agreement and the shorter, harsher Comfort list (two notices for the same cause
+in 12 months, and a missed property improvement deadline that is non-curable on its face), the Interim Remedy of
+reservation suspension, delisting and diverted bookings, the published price of non-compliance ($65 to $145 per guest
+room at Hampton, $35 to $25,000 per instance at Comfort, $5,000 to be reinstated to Choice's reservation system,
+$20,000 to $50,000 per six-month period in Hilton's Service Improvement Program), and the four state statutes that
+override the contract clock.
+
+**The number that makes the page honest.** Item 20, Table No. 3 of both documents reports terminations by year, so the
+page can say how often this actually ends in termination rather than implying it is common: 12 of 1,345 franchised
+Hampton hotels in 2025, 0.89 percent, and 3 of 1,663 Comfort outlets, 0.18 percent, against 18 Comfort non-renewals and
+33 ceased for other reasons. Hilton's own footnote to that table says a conversion from another brand, or a management
+agreement replaced by a franchise, is counted as a Termination, so even those 12 are an upper bound. The page says so.
+
+**Sourcing notes for the next run.** `leginfo.legislature.ca.gov` is still behind Cloudflare, 403 to curl with full
+browser headers and 403 to WebFetch, so **California is absent from the state table**: Bus. & Prof. Code 20020 and
+20021 could not be read this run and were not cited from memory. `law.justia.com` is also 403 and
+`docs.legis.wisconsin.gov` times out, so New Jersey (56:10-5) and the Wisconsin Fair Dealership Law are missing for the
+same reason. What does work, all 200 to curl with a browser user agent: `www.revisor.mn.gov/statutes/cite/<cite>`,
+`www.legis.iowa.gov/docs/code/<section>.pdf`, `app.leg.wa.gov/RCW/default.aspx?cite=<cite>`,
+`www.legislature.mi.gov/Laws/MCL?objectName=mcl-<chapter>-<section>`, `law.lis.virginia.gov`, `delcode.delaware.gov`
+and `iga.in.gov`. `capitol.hawaii.gov` is 403. The **eCFR versioner API rejects a date later than the title's own last
+issue date**: title 16 was last issued 2026-11-27, and asking for 2026-11-28 answers 404 with the issue date in the
+error body, which is the cheapest way to find the right date. Both 2026 FDDs are still live at the URLs the
+`/hotel-franchise-costs` pages use, and the Minnesota CARDS download link for the Comfort document served 10.3 MB
+without a session. `pdftotext` without `-layout` is right for reading FDD prose and `-layout` is required for Item 20
+and Item 6, where the fee amount sits in a column the reading order otherwise strands pages away from its label.
+
+**Two FTC pages are dead.** `www.ftc.gov/business-guidance/resources/franchise-rule-compliance-guide`,
+`www.ftc.gov/business-guidance/industry/franchises-business-opportunities` and the old
+`plain-language-guides/franchise-rule-compliance-guide.pdf` all answer 404, and
+`www.ftc.gov/system/files/documents/plain-language/bus70-franchise-rule-compliance-guide.pdf`, which search results
+still point at, answers 404 with an HTML body. No live FTC compliance-guide URL was found, so the federal half of the
+page is cited to 16 CFR 436.5(q) on eCFR alone. No existing page cites the dead URLs, so there is nothing for the
+maintainer to fix, but a future franchise page should not plan on them.
+
+Every figure in the worked example is recomputed by `scripts/check-franchise-default-math.mjs`, committed alongside the
+page: 51 assertions covering both Item 20 tables (each year's row reconciles start plus openings less terminations,
+non-renewals, reacquisitions and other closures to the published year-end count, and each year opens where the last
+one closed), all seven rates quoted from them, the $24,000 average monthly royalty fee built from a $9,600,000
+24-month revenue assumption at a 6 percent royalty, the $1,056,000 of liquidated damages at 44 months and $1,440,000 at
+60, the $9,600 a key and 3.67 years of royalty, the $159,900 of published fees in a year and their 15.1 percent of the
+termination bill, and all six dates on the cure clock, including the 30 extra days Minnesota's 60-day correction period
+buys over the contract's 30 and the 237 days that put three default notices inside one 12-month period. Reciprocal
+links added from `/hotel-financing/pip-and-renovation-loans`, `/sell-a-hotel/franchise-transfer` and
+`/hotel-industry/franchise-territory-and-encroachment`, plus `relatedAnswers` on `/glossary/franchise-agreement`,
+`/glossary/comfort-letter` and `/glossary/pip`. `lastUpdated` moved only on those edited files. No existing number
+changed. 2,427 words against the 2,500 ceiling.
+
 **2026-11-30, Content Writer (PR #127).** Shipped `/hotel-financing/interest-rate-swaps`, H1 "My hotel loan has an
 interest rate swap. What happens when I sell or refinance?" Sections A to E are complete, F is SKIPPED, G is blocked and
 H and J were fully ticked, so the pick came from a coverage scan of `src/lib/data/` run after listing open PRs:
