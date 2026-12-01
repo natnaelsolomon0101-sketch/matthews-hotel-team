@@ -1,6 +1,6 @@
 {
-  "runAt": "2026-12-01T13:35:05.690Z",
-  "base": "http://localhost:36583",
+  "runAt": "2026-12-01T14:24:02.951Z",
+  "base": "http://localhost:42973",
   "edges": [
     {
       "from": "/",
@@ -4561,6 +4561,10 @@
     {
       "from": "/sitemap",
       "to": "/hotel-industry/property-insurance-of-last-resort"
+    },
+    {
+      "from": "/sitemap",
+      "to": "/hotel-industry/franchise-default-and-termination"
     },
     {
       "from": "/sitemap",
@@ -38696,6 +38700,10 @@
     },
     {
       "from": "/glossary/pip",
+      "to": "/hotel-industry/franchise-default-and-termination"
+    },
+    {
+      "from": "/glossary/pip",
       "to": "/hotel-industry/ada-requirements"
     },
     {
@@ -40965,6 +40973,10 @@
     {
       "from": "/glossary/comfort-letter",
       "to": "/sell-a-hotel/franchise-transfer"
+    },
+    {
+      "from": "/glossary/comfort-letter",
+      "to": "/hotel-industry/franchise-default-and-termination"
     },
     {
       "from": "/glossary/comfort-letter",
@@ -43657,6 +43669,10 @@
     {
       "from": "/glossary/franchise-agreement",
       "to": "/sell-a-hotel/franchise-transfer"
+    },
+    {
+      "from": "/glossary/franchise-agreement",
+      "to": "/hotel-industry/franchise-default-and-termination"
     },
     {
       "from": "/glossary/franchise-agreement",
@@ -51168,6 +51184,10 @@
     },
     {
       "from": "/hotel-financing/pip-and-renovation-loans",
+      "to": "/hotel-industry/franchise-default-and-termination"
+    },
+    {
+      "from": "/hotel-financing/pip-and-renovation-loans",
       "to": "/team/nate-solomon"
     },
     {
@@ -57477,6 +57497,10 @@
     {
       "from": "/sell-a-hotel/franchise-transfer",
       "to": "/hotel-industry/franchise-territory-and-encroachment"
+    },
+    {
+      "from": "/sell-a-hotel/franchise-transfer",
+      "to": "/hotel-industry/franchise-default-and-termination"
     },
     {
       "from": "/sell-a-hotel/franchise-transfer",
@@ -71084,6 +71108,10 @@
     },
     {
       "from": "/hotel-industry",
+      "to": "/hotel-industry/franchise-default-and-termination"
+    },
+    {
+      "from": "/hotel-industry",
       "to": "/hotel-franchise-costs"
     },
     {
@@ -75452,6 +75480,10 @@
     },
     {
       "from": "/hotel-industry/franchise-territory-and-encroachment",
+      "to": "/hotel-industry/franchise-default-and-termination"
+    },
+    {
+      "from": "/hotel-industry/franchise-territory-and-encroachment",
       "to": "/sell-a-hotel/documents-needed"
     },
     {
@@ -75804,6 +75836,210 @@
     },
     {
       "from": "/hotel-industry/property-insurance-of-last-resort",
+      "to": "/sitemap"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/images/matthews-logo.jpg"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/_next/static/chunks/971af7bd7354d30d.css"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/_next/static/chunks/e424f29603c31593.js"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/hotel-industry/franchise-default-and-termination.md"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/favicon.ico"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/listings"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/hotel-financing"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/sell-a-hotel"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/hotel-valuation"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/rates"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/about"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/team"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/contact"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/hotel-industry"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/team/miles-cortez"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/sell-a-hotel/franchise-transfer"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/sell-a-hotel/franchise-agreement-expiration"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/team/nate-solomon"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/hotel-industry/franchise-territory-and-encroachment"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/hotel-industry/owner-franchisor-management-company"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/hotel-industry/hotel-management-agreements"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/hotel-industry/hotel-operating-costs"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/glossary"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/glossary/franchise-agreement"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/glossary/franchise-fdd"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/glossary/pip"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/glossary/comfort-letter"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/buy-a-hotel"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/hotel-franchise-costs"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/tools"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/rates/methodology"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/data/hotel-financing-statistics"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/data/sba-hotel-lending"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/research/mhi"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/research"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/hotels-for-sale"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/markets"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/closed"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/process"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/services"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/services/investment-sales"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/services/capital-markets"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/services/acquisition-advisory"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/offices/austin"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/offices/denver"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/insights"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/press"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/developers"
+    },
+    {
+      "from": "/hotel-industry/franchise-default-and-termination",
       "to": "/sitemap"
     },
     {
@@ -78567,6 +78803,7 @@
         "/hotel-industry/karis-law-911-requirements",
         "/hotel-industry/franchise-territory-and-encroachment",
         "/hotel-industry/property-insurance-of-last-resort",
+        "/hotel-industry/franchise-default-and-termination",
         "/tools",
         "/tools/hotel-value-estimator",
         "/tools/hotel-loan-sizing-calculator",
@@ -88000,6 +88237,7 @@
         "/hotel-financing/deduct-or-capitalize-a-renovation",
         "/sell-a-hotel/documents-needed",
         "/sell-a-hotel/franchise-transfer",
+        "/hotel-industry/franchise-default-and-termination",
         "/hotel-industry/ada-requirements",
         "/hotel-industry/energy-benchmarking-and-emissions-limits",
         "/hotel-industry/fire-safety-and-federal-travel",
@@ -88634,6 +88872,7 @@
         "/hotel-financing/sba-franchise-directory",
         "/hotel-financing/loan-requirements",
         "/sell-a-hotel/franchise-transfer",
+        "/hotel-industry/franchise-default-and-termination",
         "/hotel-financing/faq",
         "/hotel-financing/how-debt-placement-works",
         "/buy-a-hotel",
@@ -89391,6 +89630,7 @@
         "/hotel-financing/sba-franchise-directory",
         "/sell-a-hotel/how-to-sell-a-hotel",
         "/sell-a-hotel/franchise-transfer",
+        "/hotel-industry/franchise-default-and-termination",
         "/hotel-financing/pip-and-renovation-loans",
         "/sell-a-hotel/documents-needed",
         "/buy-a-hotel/how-to-make-an-offer",
@@ -91484,6 +91724,7 @@
         "/hotel-financing/deduct-or-capitalize-a-renovation",
         "/hotel-financing/refinance",
         "/hotel-financing/mechanics-liens",
+        "/hotel-industry/franchise-default-and-termination",
         "/team/nate-solomon",
         "/hotel-financing/sba-franchise-directory",
         "/hotel-financing/refinance-or-sell",
@@ -93236,6 +93477,7 @@
         "/contact",
         "/team/nate-solomon",
         "/hotel-industry/franchise-territory-and-encroachment",
+        "/hotel-industry/franchise-default-and-termination",
         "/team/luke-thompson",
         "/process",
         "/sell-a-hotel/franchise-agreement-expiration",
@@ -97009,6 +97251,7 @@
         "/hotel-industry/karis-law-911-requirements",
         "/hotel-industry/franchise-territory-and-encroachment",
         "/hotel-industry/property-insurance-of-last-resort",
+        "/hotel-industry/franchise-default-and-termination",
         "/hotel-franchise-costs",
         "/glossary",
         "/glossary/revpar",
@@ -98227,6 +98470,7 @@
         "/glossary/franchise-agreement",
         "/sell-a-hotel/franchise-transfer",
         "/glossary/revpar",
+        "/hotel-industry/franchise-default-and-termination",
         "/sell-a-hotel/documents-needed",
         "/buy-a-hotel/due-diligence-checklist",
         "/glossary/franchise-fdd",
@@ -98300,6 +98544,63 @@
         "/glossary/noi",
         "/glossary/cap-rate",
         "/glossary/per-key",
+        "/buy-a-hotel",
+        "/hotel-franchise-costs",
+        "/tools",
+        "/rates/methodology",
+        "/data/hotel-financing-statistics",
+        "/data/sba-hotel-lending",
+        "/research/mhi",
+        "/research",
+        "/hotels-for-sale",
+        "/markets",
+        "/closed",
+        "/process",
+        "/services",
+        "/services/investment-sales",
+        "/services/capital-markets",
+        "/services/acquisition-advisory",
+        "/offices/austin",
+        "/offices/denver",
+        "/insights",
+        "/press",
+        "/developers",
+        "/sitemap"
+      ],
+      "missing": []
+    },
+    {
+      "url": "/hotel-industry/franchise-default-and-termination",
+      "outboundInternal": [
+        "/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+        "/images/matthews-logo.jpg",
+        "/_next/static/chunks/971af7bd7354d30d.css",
+        "/_next/static/chunks/e424f29603c31593.js",
+        "/",
+        "/hotel-industry/franchise-default-and-termination.md",
+        "/favicon.ico",
+        "/listings",
+        "/hotel-financing",
+        "/sell-a-hotel",
+        "/hotel-valuation",
+        "/rates",
+        "/about",
+        "/team",
+        "/contact",
+        "/hotel-industry",
+        "/team/miles-cortez",
+        "/sell-a-hotel/franchise-transfer",
+        "/sell-a-hotel/franchise-agreement-expiration",
+        "/team/nate-solomon",
+        "/hotel-industry/franchise-territory-and-encroachment",
+        "/hotel-industry/owner-franchisor-management-company",
+        "/hotel-industry/hotel-management-agreements",
+        "/hotel-industry/hotel-operating-costs",
+        "/glossary",
+        "/glossary/franchise-agreement",
+        "/glossary/franchise-fdd",
+        "/glossary/pip",
+        "/glossary/comfort-letter",
         "/buy-a-hotel",
         "/hotel-franchise-costs",
         "/tools",

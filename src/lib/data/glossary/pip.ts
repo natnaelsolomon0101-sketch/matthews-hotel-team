@@ -76,6 +76,7 @@ export const entry: GlossaryEntry = {
     "/hotel-financing/deduct-or-capitalize-a-renovation",
     "/sell-a-hotel/documents-needed",
     "/sell-a-hotel/franchise-transfer",
+    "/hotel-industry/franchise-default-and-termination",
     "/hotel-industry/ada-requirements",
     "/hotel-industry/energy-benchmarking-and-emissions-limits",
     "/hotel-industry/fire-safety-and-federal-travel",
@@ -90,6 +91,6 @@ export const entry: GlossaryEntry = {
     "select-service-vs-full-service-capital-markets-2026",
     "hotel-owners-refinancing-wave-2026",
   ],
-  lastUpdated: "2026-11-30",
+  lastUpdated: "2026-12-01",
   authorSlug: "luke-thompson",
 };

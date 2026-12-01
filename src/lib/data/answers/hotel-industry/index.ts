@@ -22,6 +22,7 @@ import { page as a_asbestos_renovation_rules } from "./asbestos-renovation-rules
 import { page as a_karis_law_911_requirements } from "./karis-law-911-requirements";
 import { page as a_franchise_territory_and_encroachment } from "./franchise-territory-and-encroachment";
 import { page as a_property_insurance_of_last_resort } from "./property-insurance-of-last-resort";
+import { page as a_franchise_default_and_termination } from "./franchise-default-and-termination";
 import type { AnswerPage } from "../types";
 
 export const hub: AnswerPage = a_hub;
@@ -49,6 +50,7 @@ export const spokes: AnswerPage[] = [
   a_karis_law_911_requirements,
   a_franchise_territory_and_encroachment,
   a_property_insurance_of_last_resort,
+  a_franchise_default_and_termination,
 ];
 
 export const pages: AnswerPage[] = [hub, ...spokes];
