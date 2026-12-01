@@ -62,6 +62,7 @@ export const entry: GlossaryEntry = {
     "/hotel-financing/sba-franchise-directory",
     "/sell-a-hotel/how-to-sell-a-hotel",
     "/sell-a-hotel/franchise-transfer",
+    "/hotel-industry/franchise-default-and-termination",
     "/hotel-financing/pip-and-renovation-loans",
     "/sell-a-hotel/documents-needed",
     "/buy-a-hotel/how-to-make-an-offer",
@@ -71,7 +72,7 @@ export const entry: GlossaryEntry = {
     "/hotel-financing/chapter-11-bankruptcy",
     "/hotel-industry/franchise-territory-and-encroachment"
   ],
-  lastUpdated: "2026-09-18",
+  lastUpdated: "2026-12-01",
   authorSlug: "nate-solomon"
 };
 

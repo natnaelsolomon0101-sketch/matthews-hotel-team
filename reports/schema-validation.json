@@ -1,9 +1,9 @@
 {
-  "runAt": "2026-12-01T13:34:56.871Z",
+  "runAt": "2026-12-01T14:23:55.606Z",
   "base": "/home/user/matthews-hotel-team/.next/server/app",
-  "urlsChecked": 351,
-  "blocksFound": 351,
-  "blocksValid": 351,
+  "urlsChecked": 352,
+  "blocksFound": 352,
+  "blocksValid": 352,
   "issues": [],
   "blocks": [
     {
@@ -1485,6 +1485,13 @@
     },
     {
       "url": "/hotel-industry/property-insurance-of-last-resort",
+      "index": 0,
+      "type": "RealEstateAgent,Organization,WebSite,LocalBusiness,RealEstateAgent,Person,Person,Person,Service,Service,Service,WebPage,CollectionPage,Article,FAQPage,BreadcrumbList",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "url": "/hotel-industry/franchise-default-and-termination",
       "index": 0,
       "type": "RealEstateAgent,Organization,WebSite,LocalBusiness,RealEstateAgent,Person,Person,Person,Service,Service,Service,WebPage,CollectionPage,Article,FAQPage,BreadcrumbList",
       "valid": true,

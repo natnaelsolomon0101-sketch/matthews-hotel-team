@@ -57,10 +57,11 @@ export const entry: GlossaryEntry = {
     "/hotel-financing/sba-franchise-directory",
     "/hotel-financing/loan-requirements",
     "/sell-a-hotel/franchise-transfer",
+    "/hotel-industry/franchise-default-and-termination",
     "/hotel-financing/faq",
     "/hotel-financing/how-debt-placement-works"
   ],
-  lastUpdated: "2026-09-18",
+  lastUpdated: "2026-12-01",
   authorSlug: "luke-thompson"
 };
 
