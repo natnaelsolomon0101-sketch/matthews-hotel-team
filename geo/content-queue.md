@@ -1375,6 +1375,14 @@ No existing number changed. The page runs 2,769 words after five trimming passes
 ceiling; 25 of the site's 134 answer pages are above it by the same count and the statute-dense ones sit at 2,700 to
 3,086, so the remaining cut would have had to come out of sourced substance rather than padding.
 
+**2026-12-02, post-merge production check (PR #134).** PR #133 merged at 14:52 UTC with the GEO ship gate green on
+head `ba8ba04`. One request each to `https://matthewshotelmarkets.com/hotel-financing/foreign-buyer-financing` and to
+the homepage, at 14:52 UTC: **both answered HTTP 503 with `x-vercel-error: DEPLOYMENT_PAUSED`**, unchanged since
+2026-10-29, now day 34. The page is on `main` and is not being served; the homepage image check in `geo/AGENTS.md` 2
+could not be run for the same reason. Vercel’s bot reported this PR’s preview deployment Blocked and then Error, which
+is the same account-level pause rather than a fault in the diff. Issue #89 stays open. This needs Nate in the Vercel
+dashboard and no PR can clear it.
+
 **2026-12-02, Content Writer (PR #133).** Shipped `/hotel-financing/foreign-buyer-financing`, H1 "I am not a U.S. citizen. Can
 I get a loan to buy a U.S. hotel?" Sections A to E are complete, F is SKIPPED, G is blocked, and H and J are fully
 ticked, so the pick came from a coverage scan of `src/lib/data/`: **"OFAC", "beneficial ownership" and "FinCEN" each
