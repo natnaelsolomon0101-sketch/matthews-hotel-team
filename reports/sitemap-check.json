@@ -1,10 +1,10 @@
 {
-  "urls": 352,
+  "urls": 353,
   "maxDepth": 2,
   "byDepth": {
     "0": 1,
     "1": 32,
-    "2": 319
+    "2": 320
   },
   "depth": {
     "/": 0,
@@ -109,6 +109,7 @@
     "/hotel-financing/bank-failure": 2,
     "/hotel-financing/forgiven-debt-tax": 2,
     "/hotel-financing/interest-rate-swaps": 2,
+    "/hotel-financing/foreign-buyer-financing": 2,
     "/team/miles-cortez": 2,
     "/glossary/dscr": 2,
     "/glossary/debt-yield": 2,

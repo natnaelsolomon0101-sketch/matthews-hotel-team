@@ -14,7 +14,7 @@ export const page: AnswerPage = {
   title: "SBA 7(a) vs 504 for Hotels: Which One?",
   h1: "What is the difference between an SBA 7(a) loan and an SBA 504 loan for a hotel?",
   description: "SBA 7(a) versus 504 for a hotel purchase: eligibility, down payment, rate structure, loan caps and which one fits which deal.",
-  lastUpdated: "2026-12-01",
+  lastUpdated: "2026-12-02",
   authorSlug: "luke-thompson",
   reviewerSlug: "miles-cortez",
   targetPrompts: [
@@ -38,7 +38,7 @@ export const page: AnswerPage = {
     {
       h2: "Is a hotel eligible for an SBA loan at all?",
       lead: "Yes. Hotels qualify as owner-occupied small business real estate because the owner operates the hotel as an active business, not as a passive landlord.",
-      body: "SBA rules exclude passive businesses owned by developers and landlords that do not actively use or occupy the assets they finance.[5] A hotel owner runs an active business in the building, which is what separates a hotel from a pure real estate investment like an apartment building or a net-leased retail box. The 504 program also excludes speculation or investment in rental real estate.[2] Both programs have size and eligibility tests of their own; confirm them with the lender before you apply."
+      body: "SBA rules exclude passive businesses owned by developers and landlords that do not actively use or occupy the assets they finance.[5] A hotel owner runs an active business in the building, which is what separates a hotel from a pure real estate investment like an apartment building or a net-leased retail box. The 504 program also excludes speculation or investment in rental real estate.[2] Both programs have size and eligibility tests of their own; confirm them with the lender before you apply. Two of those tests stop more hotel applications than the passive-business rule does: [whether your group is too big](/hotel-financing/sba-size-standards), and [whether every owner is a U.S. citizen](/hotel-financing/foreign-buyer-financing), which the current edition of SBA's lending manual reads more narrowly than the one before it."
     },
     {
       h2: "What is the actual structural difference between 7(a) and 504?",

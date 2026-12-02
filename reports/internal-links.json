@@ -1,6 +1,6 @@
 {
-  "runAt": "2026-12-01T14:24:02.951Z",
-  "base": "http://localhost:42973",
+  "runAt": "2026-12-02T14:44:16.150Z",
+  "base": "http://localhost:41745",
   "edges": [
     {
       "from": "/",
@@ -4185,6 +4185,10 @@
     {
       "from": "/sitemap",
       "to": "/hotel-financing/interest-rate-swaps"
+    },
+    {
+      "from": "/sitemap",
+      "to": "/hotel-financing/foreign-buyer-financing"
     },
     {
       "from": "/sitemap",
@@ -41948,6 +41952,10 @@
     },
     {
       "from": "/glossary/sba-7a",
+      "to": "/hotel-financing/foreign-buyer-financing"
+    },
+    {
+      "from": "/glossary/sba-7a",
       "to": "/buy-a-hotel"
     },
     {
@@ -42153,6 +42161,10 @@
     {
       "from": "/glossary/sba-504",
       "to": "/buy-a-hotel/environmental-liability"
+    },
+    {
+      "from": "/glossary/sba-504",
+      "to": "/hotel-financing/foreign-buyer-financing"
     },
     {
       "from": "/glossary/sba-504",
@@ -42717,6 +42729,10 @@
     {
       "from": "/glossary/non-recourse-carve-outs",
       "to": "/hotel-financing/forgiven-debt-tax"
+    },
+    {
+      "from": "/glossary/non-recourse-carve-outs",
+      "to": "/hotel-financing/foreign-buyer-financing"
     },
     {
       "from": "/glossary/non-recourse-carve-outs",
@@ -44789,6 +44805,10 @@
     {
       "from": "/hotel-financing",
       "to": "/hotel-financing/interest-rate-swaps"
+    },
+    {
+      "from": "/hotel-financing",
+      "to": "/hotel-financing/foreign-buyer-financing"
     },
     {
       "from": "/hotel-financing",
@@ -47033,6 +47053,10 @@
     {
       "from": "/hotel-financing/eb-5-financing",
       "to": "/hotel-financing/usda-b-and-i-loans"
+    },
+    {
+      "from": "/hotel-financing/eb-5-financing",
+      "to": "/hotel-financing/foreign-buyer-financing"
     },
     {
       "from": "/hotel-financing/eb-5-financing",
@@ -52028,6 +52052,14 @@
     },
     {
       "from": "/hotel-financing/sba-7a-vs-504",
+      "to": "/hotel-financing/sba-size-standards"
+    },
+    {
+      "from": "/hotel-financing/sba-7a-vs-504",
+      "to": "/hotel-financing/foreign-buyer-financing"
+    },
+    {
+      "from": "/hotel-financing/sba-7a-vs-504",
       "to": "/buy-a-hotel/using-a-401k-or-ira"
     },
     {
@@ -52037,10 +52069,6 @@
     {
       "from": "/hotel-financing/sba-7a-vs-504",
       "to": "/team/miles-cortez"
-    },
-    {
-      "from": "/hotel-financing/sba-7a-vs-504",
-      "to": "/hotel-financing/sba-size-standards"
     },
     {
       "from": "/hotel-financing/sba-7a-vs-504",
@@ -52461,6 +52489,10 @@
     {
       "from": "/hotel-financing/sba-size-standards",
       "to": "/hotel-financing/hotel-lenders-by-type"
+    },
+    {
+      "from": "/hotel-financing/sba-size-standards",
+      "to": "/hotel-financing/foreign-buyer-financing"
     },
     {
       "from": "/hotel-financing/sba-size-standards",
@@ -55016,6 +55048,218 @@
     },
     {
       "from": "/hotel-financing/interest-rate-swaps",
+      "to": "/sitemap"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/images/matthews-logo.jpg"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/_next/static/chunks/971af7bd7354d30d.css"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/_next/static/chunks/e424f29603c31593.js"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/hotel-financing/foreign-buyer-financing.md"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/favicon.ico"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/listings"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/hotel-financing"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/sell-a-hotel"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/hotel-valuation"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/rates"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/about"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/team"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/contact"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/team/luke-thompson"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/hotel-financing/loan-assumption"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/hotel-financing/non-recourse-loans"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/glossary/non-recourse-carve-outs"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/sell-a-hotel/tax-clearance-and-withholding"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/sell-a-hotel/selling-to-a-foreign-buyer"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/team/nate-solomon"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/data/sba-hotel-lending"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/hotel-financing/sba-7a-vs-504"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/hotel-financing/sba-size-standards"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/hotel-financing/hotel-lenders-by-type"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/hotel-financing/eb-5-financing"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/hotel-financing/loan-requirements"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/glossary"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/glossary/sba-7a"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/glossary/sba-504"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/buy-a-hotel"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/hotel-franchise-costs"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/hotel-industry"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/tools"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/rates/methodology"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/data/hotel-financing-statistics"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/research/mhi"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/research"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/hotels-for-sale"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/markets"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/closed"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/process"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/services"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/services/investment-sales"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/services/capital-markets"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/services/acquisition-advisory"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/offices/austin"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/offices/denver"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/insights"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/press"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
+      "to": "/developers"
+    },
+    {
+      "from": "/hotel-financing/foreign-buyer-financing",
       "to": "/sitemap"
     },
     {
@@ -59345,6 +59589,10 @@
     {
       "from": "/sell-a-hotel/selling-to-a-foreign-buyer",
       "to": "/sell-a-hotel/tax-clearance-and-withholding"
+    },
+    {
+      "from": "/sell-a-hotel/selling-to-a-foreign-buyer",
+      "to": "/hotel-financing/foreign-buyer-financing"
     },
     {
       "from": "/sell-a-hotel/selling-to-a-foreign-buyer",
@@ -78709,6 +78957,7 @@
         "/hotel-financing/bank-failure",
         "/hotel-financing/forgiven-debt-tax",
         "/hotel-financing/interest-rate-swaps",
+        "/hotel-financing/foreign-buyer-financing",
         "/sell-a-hotel/1031-without-buying-another-hotel",
         "/sell-a-hotel/asset-sale-vs-entity-sale",
         "/sell-a-hotel/broker-fees",
@@ -89145,6 +89394,7 @@
         "/buy-a-hotel/using-a-401k-or-ira",
         "/hotel-financing/loan-requirements",
         "/buy-a-hotel/environmental-liability",
+        "/hotel-financing/foreign-buyer-financing",
         "/buy-a-hotel",
         "/hotel-franchise-costs",
         "/hotel-industry",
@@ -89203,6 +89453,7 @@
         "/buy-a-hotel/using-a-401k-or-ira",
         "/hotel-financing/hotel-lenders-by-type",
         "/buy-a-hotel/environmental-liability",
+        "/hotel-financing/foreign-buyer-financing",
         "/buy-a-hotel",
         "/hotel-franchise-costs",
         "/hotel-industry",
@@ -89362,6 +89613,7 @@
         "/hotel-financing/chapter-11-bankruptcy",
         "/hotel-financing/bank-failure",
         "/hotel-financing/forgiven-debt-tax",
+        "/hotel-financing/foreign-buyer-financing",
         "/buy-a-hotel",
         "/hotel-franchise-costs",
         "/hotel-industry",
@@ -89940,6 +90192,7 @@
         "/hotel-financing/bank-failure",
         "/hotel-financing/forgiven-debt-tax",
         "/hotel-financing/interest-rate-swaps",
+        "/hotel-financing/foreign-buyer-financing",
         "/team/miles-cortez",
         "/buy-a-hotel",
         "/glossary",
@@ -90567,6 +90820,7 @@
         "/glossary/mezzanine-debt",
         "/hotel-financing/construction-loans",
         "/hotel-financing/usda-b-and-i-loans",
+        "/hotel-financing/foreign-buyer-financing",
         "/team/luke-thompson",
         "/hotel-financing/opportunity-zones",
         "/hotel-financing/historic-tax-credits",
@@ -91959,10 +92213,11 @@
         "/team",
         "/contact",
         "/team/luke-thompson",
+        "/hotel-financing/sba-size-standards",
+        "/hotel-financing/foreign-buyer-financing",
         "/buy-a-hotel/using-a-401k-or-ira",
         "/buy-a-hotel/environmental-liability",
         "/team/miles-cortez",
-        "/hotel-financing/sba-size-standards",
         "/hotel-financing/sba-franchise-directory",
         "/hotel-financing/appraisal-requirements",
         "/hotel-financing/prepayment-penalties",
@@ -92080,6 +92335,7 @@
         "/contact",
         "/team/luke-thompson",
         "/hotel-financing/hotel-lenders-by-type",
+        "/hotel-financing/foreign-buyer-financing",
         "/team/miles-cortez",
         "/data/sba-hotel-lending",
         "/hotel-financing/sba-7a-vs-504",
@@ -92769,6 +93025,65 @@
         "/rates/methodology",
         "/data/hotel-financing-statistics",
         "/data/sba-hotel-lending",
+        "/research/mhi",
+        "/research",
+        "/hotels-for-sale",
+        "/markets",
+        "/closed",
+        "/process",
+        "/services",
+        "/services/investment-sales",
+        "/services/capital-markets",
+        "/services/acquisition-advisory",
+        "/offices/austin",
+        "/offices/denver",
+        "/insights",
+        "/press",
+        "/developers",
+        "/sitemap"
+      ],
+      "missing": []
+    },
+    {
+      "url": "/hotel-financing/foreign-buyer-financing",
+      "outboundInternal": [
+        "/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+        "/images/matthews-logo.jpg",
+        "/_next/static/chunks/971af7bd7354d30d.css",
+        "/_next/static/chunks/e424f29603c31593.js",
+        "/",
+        "/hotel-financing/foreign-buyer-financing.md",
+        "/favicon.ico",
+        "/listings",
+        "/hotel-financing",
+        "/sell-a-hotel",
+        "/hotel-valuation",
+        "/rates",
+        "/about",
+        "/team",
+        "/contact",
+        "/team/luke-thompson",
+        "/hotel-financing/loan-assumption",
+        "/hotel-financing/non-recourse-loans",
+        "/glossary/non-recourse-carve-outs",
+        "/sell-a-hotel/tax-clearance-and-withholding",
+        "/sell-a-hotel/selling-to-a-foreign-buyer",
+        "/team/nate-solomon",
+        "/data/sba-hotel-lending",
+        "/hotel-financing/sba-7a-vs-504",
+        "/hotel-financing/sba-size-standards",
+        "/hotel-financing/hotel-lenders-by-type",
+        "/hotel-financing/eb-5-financing",
+        "/hotel-financing/loan-requirements",
+        "/glossary",
+        "/glossary/sba-7a",
+        "/glossary/sba-504",
+        "/buy-a-hotel",
+        "/hotel-franchise-costs",
+        "/hotel-industry",
+        "/tools",
+        "/rates/methodology",
+        "/data/hotel-financing-statistics",
         "/research/mhi",
         "/research",
         "/hotels-for-sale",
@@ -93993,6 +94308,7 @@
         "/sell-a-hotel/franchise-transfer",
         "/sell-a-hotel/liquor-license-transfer",
         "/sell-a-hotel/tax-clearance-and-withholding",
+        "/hotel-financing/foreign-buyer-financing",
         "/team/luke-thompson",
         "/sell-a-hotel/what-buyers-look-for",
         "/glossary",

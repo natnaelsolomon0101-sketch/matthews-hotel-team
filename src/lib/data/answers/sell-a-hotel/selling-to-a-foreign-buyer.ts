@@ -29,7 +29,7 @@ export const page: AnswerPage = {
   h1: "Can I sell my hotel to a foreign buyer?",
   description:
     "No federal law bars it. CFIUS can review a hotel sale if the hotel sits in a covered port or within one mile of a listed military installation.",
-  lastUpdated: "2026-12-01",
+  lastUpdated: "2026-12-02",
   authorSlug: "nate-solomon",
   reviewerSlug: "luke-thompson",
   targetPrompts: [
@@ -95,7 +95,7 @@ export const page: AnswerPage = {
     {
       h2: "What else does a foreign buyer have to clear?",
       lead: "Three gates that have nothing to do with CFIUS and stop more hotel deals than it does: the brand, the liquor license and the withholding rules.",
-      body: "The franchisor's consent is the usual binding constraint, and a first-time franchisee based abroad is a harder application than a buyer that already runs the flag: [what happens to my franchise agreement when I sell my hotel?](/sell-a-hotel/franchise-transfer) The liquor license is next, because it does not convey with the deed and several states treat an equity change of 50 percent as a transfer in its own right: [how does a liquor license transfer when a hotel sells?](/sell-a-hotel/liquor-license-transfer) The third runs the other way: withholding under section 1445 is about a foreign seller, not a foreign buyer, and it makes the buyer the withholding agent on 15 percent of the amount realized, at [what gets held back from my sale price for taxes?](/sell-a-hotel/tax-clearance-and-withholding)"
+      body: "The franchisor's consent is the usual binding constraint, and a first-time franchisee based abroad is a harder application than a buyer that already runs the flag: [what happens to my franchise agreement when I sell my hotel?](/sell-a-hotel/franchise-transfer) The liquor license is next, because it does not convey with the deed and several states treat an equity change of 50 percent as a transfer in its own right: [how does a liquor license transfer when a hotel sells?](/sell-a-hotel/liquor-license-transfer) The third runs the other way: withholding under section 1445 is about a foreign seller, not a foreign buyer, and it makes the buyer the withholding agent on 15 percent of the amount realized, at [what gets held back from my sale price for taxes?](/sell-a-hotel/tax-clearance-and-withholding) A fourth gate decides whether the buyer can pay at all, and it is a financing question rather than a sale one: [can a buyer who is not a U.S. citizen get a loan to buy a U.S. hotel?](/hotel-financing/foreign-buyer-financing)"
     }
   ],
   table: {
