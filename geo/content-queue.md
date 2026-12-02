@@ -1375,7 +1375,7 @@ No existing number changed. The page runs 2,769 words after five trimming passes
 ceiling; 25 of the site's 134 answer pages are above it by the same count and the statute-dense ones sit at 2,700 to
 3,086, so the remaining cut would have had to come out of sourced substance rather than padding.
 
-**2026-12-02, post-merge production check (PR #133).** PR #133 merged at 14:52 UTC with the GEO ship gate green on
+**2026-12-02, post-merge production check (PR #134).** PR #133 merged at 14:52 UTC with the GEO ship gate green on
 head `ba8ba04`. One request each to `https://matthewshotelmarkets.com/hotel-financing/foreign-buyer-financing` and to
 the homepage, at 14:52 UTC: **both answered HTTP 503 with `x-vercel-error: DEPLOYMENT_PAUSED`**, unchanged since
 2026-10-29, now day 34. The page is on `main` and is not being served; the homepage image check in `geo/AGENTS.md` 2
