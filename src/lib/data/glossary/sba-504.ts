@@ -82,9 +82,10 @@ export const entry: GlossaryEntry = {
     "/hotel-financing/hotel-loan-rates",
     "/buy-a-hotel/using-a-401k-or-ira",
     "/hotel-financing/hotel-lenders-by-type",
-    "/buy-a-hotel/environmental-liability"
+    "/buy-a-hotel/environmental-liability",
+    "/hotel-financing/foreign-buyer-financing"
   ],
-  lastUpdated: "2026-12-01",
+  lastUpdated: "2026-12-02",
   authorSlug: "luke-thompson"
 };
 

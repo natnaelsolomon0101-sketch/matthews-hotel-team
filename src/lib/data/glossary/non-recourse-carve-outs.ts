@@ -64,9 +64,10 @@ export const entry: GlossaryEntry = {
     "/hotel-financing/loan-workouts",
     "/hotel-financing/chapter-11-bankruptcy",
     "/hotel-financing/bank-failure",
-    "/hotel-financing/forgiven-debt-tax"
+    "/hotel-financing/forgiven-debt-tax",
+    "/hotel-financing/foreign-buyer-financing"
   ],
-  lastUpdated: "2026-09-18",
+  lastUpdated: "2026-12-02",
   authorSlug: "luke-thompson"
 };
 

@@ -1279,6 +1279,7 @@ Pick from `geo/04-queries.csv` prompts with no dedicated page, phrased the way p
 | [x] | `/sell-a-hotel/covid-eidl-when-you-sell` | No CSV row targets it directly, and "EIDL", "PPP", "disaster loan" and "Treasury offset" appeared in **zero** files under `src/lib/data/`. SBA approved 3,923,374 COVID EIDLs for $378,410,624,804, the notes run 30 years, and nothing on a site with 46 financing pages and 22 sell-side pages said what happens to one when the hotel sells | Shipped 2026-11-23. The finding is in SBA's own servicing letters, re-issued October 2026: a change in ownership, an assumption, a release of collateral and a subordination are four separate requests, and the first two state that approval "will not release the Original Borrower(s) and/or any Guarantor(s) from liability", on a loan where a personal guaranty was required above $200,000. The money finding is in the release letter: "under most circumstances, SBA may require full monetary consideration", and a paydown for consideration is not a regular payment and does not re-amortize. The structural finding is the balance: 30 months of deferred interest plus a 30-year amortization means the hypothetical $2,000,000 loan owes $2,092,913.85 after 30 payments of $9,262.31, more than was borrowed. Delinquency is the other door closing: 120 days to Treasury under 31 U.S.C. 3716(c)(6)(A), and 31 CFR 285.13 with SOP 50 10 8.1 bar a delinquent applicant or guarantor from 7(a) and 504, checked in CAIVRS. Prints no consideration amount, no processing time and no count of hotels holding one: none is published |
 | [x] | `/buy-a-hotel/using-a-401k-or-ira` | No CSV row targets it directly. The gap was total: "ROBS", "4975", "self-directed", "UBIT" and "401(k)" each appeared in **zero** files under `src/lib/data/`, and the 10 files matching "UBTI" all meant something else. The site explained every way to borrow against a hotel and every way to pay for one, and said nothing about the pot of money first-time buyers actually have | Shipped 2026-11-25. The finding: SBA and the IRS make the self-directed IRA route structurally impossible, not merely unwise. SOP 50 10 8.1 requires an unlimited full guaranty from every 20 percent owner and, where a trust owns part of the applicant, from the trust and the trustor both; a guaranty of a loan to a company the IRA owns is the indirect extension of credit 26 U.S.C. 4975(c)(1)(B) prohibits, and 408(e)(2) then ends the account on the first day of that year. The second finding: 26 CFR 1.512(b)-1(c)(5) names hotels, so room revenue is never the excluded rent owners assume, and 514(c)(9)(C) lists section 401 trusts as qualified organizations but not section 408(a) accounts. The third: SOP 50 10 8.1 Section A, Ch. 2, Para. D sets out the 401(k) and ROBS conditions in detail and names IRAs nowhere. Prints no lender DSCR floor, LTV ceiling or promoter fee: none is published |
 | [x] | `/hotel-financing/bank-failure` | No CSV row targets it directly. The gap was total: "FDIC" appeared in 9 files but only ever as a data publisher, and "1821", "receivership of a bank", "bank failure", "repudiate", "1823(e)", "qualified financial contract", "setoff" and "mutuality" appeared in **zero** files under `src/lib/data/`. The site had `/hotel-financing/bank-cre-concentration-limits` for why a bank stops lending on hotels and `/hotel-financing/loan-workouts` for what happens when the borrower is in trouble, and nothing on what happens when the **lender** is the one that fails, which is the question six sets of borrowers have had to answer in 2026 alone | Shipped 2026-11-26. The finding: the loan is the safe part and the undrawn money is not. The FDIC states in terms that a failure does not change the duty to pay and that a loan sale does not change the terms, but its own Borrower's Guide says the role of receiver generally precludes continuing a failed bank's lending operations, and 12 U.S.C. 1821(e)(1) lets the receiver repudiate the rest of a commitment, with 1821(e)(3) capping damages at actual direct compensatory damages and excluding lost profits and opportunity by name, which is exactly where a stalled PIP's loss sits. The second finding is 1823(e): an accommodation binds the FDIC only if it is in writing, executed contemporaneously by both sides, approved in the board or loan committee minutes and continuously an official record, and 1821(d)(9)(A) carries the same test into the claims process, so an emailed forbearance is worth nothing. The third is structural and hotel-specific: the FDIC will set a loan off against deposits only where the borrower and the depositor are the same legal entity in the same capacity, and hotel ownership puts the mortgage in a property-owning entity and the accounts in an operating company, so the mutuality test usually fails. A fourth: a rate cap is a swap agreement under 1821(e)(8)(D)(vi)(I), so the right to terminate it survives the appointment but closes at 5:00 p.m. eastern the next business day, and every 2026 closing was on a Friday, so that was the Monday. Prints no lender DSCR floor, LTV ceiling or spread, no cap mark and no problem bank count: none is published |
+| [x] | `/hotel-financing/foreign-buyer-financing` | No CSV row targets it directly. The gap was total: "OFAC", "beneficial ownership" and "FinCEN" each appeared in **zero** files under `src/lib/data/`, and the one page with "foreign" in its slug, `/sell-a-hotel/selling-to-a-foreign-buyer`, answers the seller's CFIUS question rather than the buyer's financing question. Forty-nine financing pages and none said whether a buyer who is not a U.S. citizen can borrow at all. | Shipped 2026-12-02. Covers the test that decides it: SOP 50 10 8.1, effective October 1, 2026, Section A, Ch. 1, Para. F, limits 7(a) and 504 financing to applicants whose direct and indirect owners and SBA-required guarantors are 100% U.S. Citizens or U.S. Nationals with a U.S. Principal Residence, with every entity owner formed in the United States, and Appendix 3 now lists a Lawful Permanent Resident as an Ineligible Person, which the June 1, 2025 edition expressly allowed. Also the divestiture cure and the limited guaranty exception, the six-month lookback off the loan number, why 13 CFR 120.110(e) still reads the other way and no Federal Register document carries the restriction, which five of the seven channels on `/rates` stay open and that none of the five publishes an LTV ceiling or a DSCR floor, the CIP and 25 percent beneficial ownership documents a bank collects under 31 CFR 1020.220 and 1010.230, when a foreign holding company becomes a FinCEN reporting company under 31 CFR 1010.380 after the August 14, 2026 final rule, why 31 CFR 1031.320 does not reach a hotel, and the FIRPTA asymmetry that leaves a green card holder outside 26 U.S.C. 1445. Prints no leverage, coverage or pricing figure for a non-citizen borrower: none is published. The E-2 visa question was drafted and cut as out of scope for a financing page. |
 
 Remaining candidates: hotel loan assumption, seller financing for a hotel, preferred equity (needs a
 citable source), what buyers look for in a hotel, selling a hotel with a ground lease, hotel property
@@ -1373,6 +1374,60 @@ threshold sets and the California base year value reset. Reciprocal links added 
 No existing number changed. The page runs 2,769 words after five trimming passes from 3,608, over the brief's 2,500
 ceiling; 25 of the site's 134 answer pages are above it by the same count and the statute-dense ones sit at 2,700 to
 3,086, so the remaining cut would have had to come out of sourced substance rather than padding.
+
+**2026-12-02, Content Writer.** Shipped `/hotel-financing/foreign-buyer-financing`, H1 "I am not a U.S. citizen. Can
+I get a loan to buy a U.S. hotel?" Sections A to E are complete, F is SKIPPED, G is blocked, and H and J are fully
+ticked, so the pick came from a coverage scan of `src/lib/data/`: **"OFAC", "beneficial ownership" and "FinCEN" each
+appeared in zero files**, and the one page with "foreign" in its slug, `/sell-a-hotel/selling-to-a-foreign-buyer`,
+covers CFIUS, state alien land laws and the brand, liquor and withholding gates on the sale side. Forty-nine financing
+pages and none of them answered whether the buyer can borrow. Open PRs were listed first: none covers this.
+
+**The find of this run, and the reason the page matters.** SBA's SOP 50 10 **8.1**, effective October 1, 2026, Section A,
+Ch. 1, Para. F (p. 28), limits 7(a) and 504 financing to applicants whose direct and indirect owners and SBA-required
+guarantors are **100% U.S. Citizens or U.S. Nationals** with their Principal Residence in the United States, and
+requires every entity owner to be created, organized or incorporated here. Appendix 3 (p. 297) then lists a **Lawful
+Permanent Resident** as an Ineligible Person, in unconditional and conditional status, alongside citizens of the
+People's Republic of China or Hong Kong, which appear in 8.1 and in no earlier edition. The edition before it, SOP 50 10
+**8**, effective June 1, 2025 and governing for 487 days, said the opposite in terms: financing was limited to U.S.
+citizens, U.S. Nationals "or who are Lawful Permanent Residents", and a separate paragraph said LPRs "may be owners
+and/or guarantors of the business". **Both SOP editions were downloaded as .docx and read in this run**; the 8.1 copy
+used is the one SBA's own document page links today (1,071,898 bytes), which is a different file from the
+`2026-08/SOP 50 10 8.1 effective 10.1.2026_0.docx` the host notes recorded (1,027,771 bytes), so the newer one was read
+and cited and the paragraph numbers and page numbers are taken from its own table of contents.
+
+**The asymmetry to preserve.** No Federal Register document carries this restriction; the FR API was searched and there
+is none. 13 CFR 120.110(e) still reads "businesses located in a foreign country (businesses in the U.S. owned by aliens
+may qualify)", last amended April 30, 2024, and 13 CFR 120.100's five basic eligibility requirements say nothing about
+citizenship. So the regulation and the operating manual disagree, and the manual is what the lender certifies to in the
+SBA Loan System. That is exactly the shape of question an assistant gets wrong, because quoting the CFR gives the wrong
+answer. Second asymmetry, in the last section: a green card holder is a resident alien under 26 U.S.C.
+7701(b)(1)(A)(i) and therefore a United States person, so the same green card that disqualifies the owner from an SBA
+loan keeps that owner **outside** FIRPTA withholding under 26 U.S.C. 1445 when they sell. Do not flatten either pair.
+
+**Sourcing notes for the next run.** `legacy.sba.gov` serves both SOP .docx files cleanly and `pandoc -f docx -t plain`
+converts 8.1 to 22,273 readable lines and 8 to 25,531. **The `www.sba.gov/sites/default/files/...` form of those two SOP
+paths answers 404**, while the `legacy.sba.gov` form of the same path answers 200, so cite legacy for the files and
+`www.sba.gov/document/...` for the version-list page, which 302s to legacy and resolves. `www.law.cornell.edu` served
+every CFR and U.S. Code section tried (13 CFR 120.100, 120.110, 120.910; 31 CFR 1010.230, 1020.220, 1031.320; 22 CFR
+41.51; 26 U.S.C. 1445, 7701). The **eCFR versioner API** needed `--compressed` as before and rejects a date past the
+title's most recent issue: title 31 was at 2026-11-30 this run, not 2026-12-01. `www.federalregister.gov/api/v1` answers
+cleanly for searching, and Federal Register documents still have to be read as govinfo HTML. `ofac.treasury.gov`
+redirects to `sanctionslist.ofac.treas.gov`, which returned a 2,629-byte shell, so the OFAC screening duty is cited to
+the SOP's own Para. J rather than to an OFAC page.
+
+**Figures deliberately not published:** any LTV ceiling, DSCR floor, debt yield floor or spread for a non-citizen
+borrower, any count of hotel loans declined on citizenship, and any estimate of the foreign-owned share of U.S. hotels.
+None is published by anyone. The E-2 treaty investor section was drafted from 22 CFR 41.51(b) and **cut** in the third
+trimming pass: a visa is not financing, and the page was over the length ceiling. 38 assertions in
+`scripts/check-foreign-borrower-math.mjs` recompute the 504 structure (50/35/15 and the 20/30 new-business variant), the
+$5,000,000 debenture cap and the $14,285,714.29 project cost at which it binds, the $28,542.68 monthly and $342,512.22
+annual debenture payment, the six-month lookback clock, the FIRPTA base, and all nine totals taken from the site's SBA
+extract. Reciprocal links added from `/hotel-financing/sba-7a-vs-504`, `/hotel-financing/sba-size-standards`,
+`/hotel-financing/eb-5-financing` and `/sell-a-hotel/selling-to-a-foreign-buyer`, plus `relatedAnswers` on
+`/glossary/sba-7a`, `/glossary/sba-504` and `/glossary/non-recourse-carve-outs`. `lastUpdated` moved only on those seven
+files. No existing number changed anywhere. The page runs 2,969 words after three trimming passes from 3,928, one whole
+section and two FAQ pairs shorter; the statute-dense answer pages on this site sit at 2,700 to 3,086 by the same count,
+so the remaining cut would have come out of sourced substance rather than padding.
 
 ## K. Shipped 2026-09-18 (second push)
 

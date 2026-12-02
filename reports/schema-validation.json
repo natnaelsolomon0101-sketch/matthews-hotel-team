@@ -1,9 +1,9 @@
 {
-  "runAt": "2026-12-01T14:23:55.606Z",
+  "runAt": "2026-12-02T14:44:07.511Z",
   "base": "/home/user/matthews-hotel-team/.next/server/app",
-  "urlsChecked": 352,
-  "blocksFound": 352,
-  "blocksValid": 352,
+  "urlsChecked": 353,
+  "blocksFound": 353,
+  "blocksValid": 353,
   "issues": [],
   "blocks": [
     {
@@ -813,6 +813,13 @@
     },
     {
       "url": "/hotel-financing/interest-rate-swaps",
+      "index": 0,
+      "type": "RealEstateAgent,Organization,WebSite,LocalBusiness,RealEstateAgent,Person,Person,Person,Service,Service,Service,WebPage,CollectionPage,Article,FAQPage,BreadcrumbList",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "url": "/hotel-financing/foreign-buyer-financing",
       "index": 0,
       "type": "RealEstateAgent,Organization,WebSite,LocalBusiness,RealEstateAgent,Person,Person,Person,Service,Service,Service,WebPage,CollectionPage,Article,FAQPage,BreadcrumbList",
       "valid": true,

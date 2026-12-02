@@ -16,7 +16,7 @@ export const page: AnswerPage = {
   title: "EB-5 Financing for Hotels: Rules After 2022",
   h1: "How does EB-5 financing work for a hotel?",
   description: "EB-5 capital in a hotel deal: $800,000 and $1,050,000 minimums, targeted employment areas, the 10-job rule, regional centers, key dates and the risks.",
-  lastUpdated: "2026-12-01",
+  lastUpdated: "2026-12-02",
   authorSlug: "nate-solomon",
   reviewerSlug: "luke-thompson",
   targetPrompts: [
@@ -65,7 +65,7 @@ export const page: AnswerPage = {
     {
       h2: "What are the risks, stated plainly?",
       lead: "The investors can lose their money and their immigration path, and the developer can be left with a funding gap, because nothing in the program guarantees either the capital or the visas.",
-      body: "The SEC and USCIS issued a joint investor alert on October 9, 2013 that still describes the risks well. Designation as a regional center does not mean USCIS, the SEC or any other agency has approved the investments it offers. Most offerings are unregistered securities. Money invested through EB-5 must be at risk, so a promised return or a promised refund is a warning sign, and so is any guarantee of a visa or of its timing.[3] One case in the alert involved a hotel and conference center: the SEC alleged a $156 million fraud in which the promoters falsely claimed to have building permits and the backing of major hotel chains.[3]\n\nFor the developer the risks are different. The capital arrives investor by investor and depends on visa demand in the investors' home countries. The project has to hit the job count or the investors' petitions fail. USCIS audits and securities law both apply to the raise, so it needs securities counsel, immigration counsel and an economist, not only a lender. And the senior lender has to accept the structure.\n\nThis page explains the rules. It is not immigration, securities or legal advice."
+      body: "The SEC and USCIS issued a joint investor alert on October 9, 2013 that still describes the risks well. Designation as a regional center does not mean USCIS, the SEC or any other agency has approved the investments it offers. Most offerings are unregistered securities. Money invested through EB-5 must be at risk, so a promised return or a promised refund is a warning sign, and so is any guarantee of a visa or of its timing.[3] One case in the alert involved a hotel and conference center: the SEC alleged a $156 million fraud in which the promoters falsely claimed to have building permits and the backing of major hotel chains.[3]\n\nFor the developer the risks are different. The capital arrives investor by investor and depends on visa demand in the investors' home countries. The project has to hit the job count or the investors' petitions fail. USCIS audits and securities law both apply to the raise, so it needs securities counsel, immigration counsel and an economist, not only a lender. And the senior lender has to accept the structure.\n\nEB-5 is also not the question most foreign buyers of an existing hotel are asking, which is whether an ordinary loan is available to them: [can a buyer who is not a U.S. citizen get a loan to buy a U.S. hotel?](/hotel-financing/foreign-buyer-financing)\n\nThis page explains the rules. It is not immigration, securities or legal advice."
     }
   ],
   table: {
