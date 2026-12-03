@@ -1,9 +1,9 @@
 {
-  "runAt": "2026-12-02T14:44:07.511Z",
+  "runAt": "2026-12-03T14:33:51.991Z",
   "base": "/home/user/matthews-hotel-team/.next/server/app",
-  "urlsChecked": 353,
-  "blocksFound": 353,
-  "blocksValid": 353,
+  "urlsChecked": 354,
+  "blocksFound": 354,
+  "blocksValid": 354,
   "issues": [],
   "blocks": [
     {
@@ -1499,6 +1499,13 @@
     },
     {
       "url": "/hotel-industry/franchise-default-and-termination",
+      "index": 0,
+      "type": "RealEstateAgent,Organization,WebSite,LocalBusiness,RealEstateAgent,Person,Person,Person,Service,Service,Service,WebPage,CollectionPage,Article,FAQPage,BreadcrumbList",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "url": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
       "index": 0,
       "type": "RealEstateAgent,Organization,WebSite,LocalBusiness,RealEstateAgent,Person,Person,Person,Service,Service,Service,WebPage,CollectionPage,Article,FAQPage,BreadcrumbList",
       "valid": true,

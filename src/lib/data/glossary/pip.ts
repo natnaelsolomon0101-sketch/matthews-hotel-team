@@ -82,7 +82,8 @@ export const entry: GlossaryEntry = {
     "/hotel-industry/fire-safety-and-federal-travel",
     "/hotel-industry/asbestos-renovation-rules",
     "/hotel-industry/karis-law-911-requirements",
-    "/hotel-financing/mechanics-liens"
+    "/hotel-financing/mechanics-liens",
+    "/hotel-industry/refrigerant-rules-and-hvac-replacement",
   ],
   relatedTerms: ["bov", "cap-rate", "iom"],
   relatedMarkets: ["dallas-tx", "atlanta-ga", "phoenix-az"],
@@ -91,6 +92,6 @@ export const entry: GlossaryEntry = {
     "select-service-vs-full-service-capital-markets-2026",
     "hotel-owners-refinancing-wave-2026",
   ],
-  lastUpdated: "2026-12-01",
+  lastUpdated: "2026-12-03",
   authorSlug: "luke-thompson",
 };

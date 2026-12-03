@@ -124,6 +124,59 @@ CSV still points at rather than genuine content gaps.
 
 ## Run notes
 
+**2026-12-03, Content Writer (PR #TBD).** Shipped `/hotel-industry/refrigerant-rules-and-hvac-replacement`, H1 "My
+hotel needs new PTACs. Can I still buy R-410A?" Sections A to E are complete, F is SKIPPED, G is blocked and every row of
+H and J is ticked, so the pick came from a coverage scan of `src/lib/data/` run after listing the 15 open agent PRs so as
+not to duplicate a drafted page. "refrigerant", "HFC", "AIM Act", "R-410A" and "A2L" appeared in **zero** files and
+"PTAC" in one. The site had four compliance-capex pages and nothing on the federal rule that is currently repricing the
+largest single line in a guestroom renovation.
+
+**The find of this run, and the reason the page exists.** Three questions an owner asks all have counter-intuitive
+answers, and getting any of them wrong costs real money. First, R-410A equipment is not illegal to own, install or
+service: 40 CFR 84.54 restricts manufacture, import, sale, distribution and installation, 84.56(b) exempts components
+outright so parts keep being made, and 84.56(a)(1) lifts the whole subpart off equipment that was in the United States
+before December 27, 2020. Second, the installation deadline everybody budgeted around is gone: the May 26, 2026
+reconsideration rule at 91 FR 31284, effective July 27, 2026, removed it for equipment manufactured or imported before
+January 1, 2025, and the current 84.54(c)(1) carries no end date at all. Third, the one deadline still running is the one
+nobody mentions: variable refrigerant flow, January 1, 2027, which was 29 days out on the day this page shipped.
+
+**The trap the page is really about.** 40 CFR 84.54(e)(2) counts *any* increase in an existing system's cooling capacity,
+in BTU per hour, as installing a new system, with a 15 percent tolerance that applies to supermarket systems and to
+nothing else. So a like-for-like 10-ton replacement out of pre-2025 inventory is lawful with no deadline, and the same
+job specified at 12 tons because the ballroom runs warm is a new installation that has to clear the GWP 700 limit. That
+choice is made by a design engineer in a schematic set months before anyone reads the rule.
+
+**The hotel-by-hotel boundary, which is the part no general-purpose source states.** 40 CFR 84.106(a)(3)(ii) excludes the
+entire residential and light commercial air conditioning and heat pump subsector from the leak-repair program that began
+January 1, 2026, and EPA's own subsector description at 88 FR 73098 puts PTACs, PTHPs, window and wall units, some
+rooftop units, mini-splits, multi-splits and water-source heat pumps inside it, naming "motel or dormitory air
+conditioners" as the typical application. A select-service hotel therefore owes nothing on its guestroom units. A
+full-service hotel with a chiller owes everything: EPA's chiller description names hotels, 84.102 makes a chiller comfort
+cooling, and the trigger is a 10 percent leak rate against 20 percent for the restaurant's walk-ins. That split is the
+page's own contribution and it should not be smoothed over by a later run.
+
+**Sourcing notes for the next run.** `www.federalregister.gov/documents/full_text/text/...` now answers **302 to a bare
+curl and a reCAPTCHA interstitial when redirects are followed**: the site says programmatic access is limited to its API.
+Use `www.govinfo.gov/content/pkg/FR-YYYY-MM-DD/html/<doc-number>.htm`, which served all four Federal Register documents
+this run at 200 with clean text, and get the document number from the Federal Register **API** at
+`api/v1/documents.json`, which is not blocked and takes `conditions[term]`, `conditions[agencies][]` and
+`conditions[publication_date][gte]`. govinfo HTML needs a NUL strip before grep. `www.law.cornell.edu` is working and
+current: its copy of 40 CFR 84.54 carries the `[91 FR 31329, May 26, 2026]` source note and the amended text, and nine
+part 84 sections plus 40 CFR 19.4 and 42 U.S.C. 7675 were each checked against the eCFR versioner API for the 2026-12-01
+issue of title 40 with no disagreement. The eCFR structure endpoint
+(`api/versioner/v1/structure/<date>/title-40.json?part=84`) is the cheapest way to get a part's section list before
+pulling text. `www.epa.gov/climate-hfcs-reduction/technology-transitions` serves at 200 but is a thin landing page with no
+figures, so it was not cited; the CFR and the Federal Register carry everything.
+
+**Four figures deliberately not published:** what a PTAC, a chiller or a pound of reclaimed R-410A costs, what refrigerant
+any brand standard requires, any lender's HVAC replacement reserve, and how EPA counts days for an installation that has
+already happened. None is published and the page says so in each place.
+
+**For the Rate Sheet agent.** The live `/rates` edition is December 2026, published 2026-12-01, whose `nextRefresh` is
+2027-01-04. This page's `originalDataPoint` and worked example cite its SOFR of 4.03 percent and 10-year Treasury of 4.93
+percent as of November 30, 2026. A January edition will move the $4,030 carry figure and the 30.9 multiple in
+`scripts/check-refrigerant-math.mjs`.
+
 **Production is paused, day 33, and AGENTS.md 3.6 could not be completed.** PR #130 merged at 14:31 UTC on
 2026-12-01 with the GEO ship gate green. One request each to
 `https://matthewshotelmarkets.com/hotel-industry/franchise-default-and-termination` and to the homepage, at 14:31 UTC:
@@ -1280,6 +1333,7 @@ Pick from `geo/04-queries.csv` prompts with no dedicated page, phrased the way p
 | [x] | `/buy-a-hotel/using-a-401k-or-ira` | No CSV row targets it directly. The gap was total: "ROBS", "4975", "self-directed", "UBIT" and "401(k)" each appeared in **zero** files under `src/lib/data/`, and the 10 files matching "UBTI" all meant something else. The site explained every way to borrow against a hotel and every way to pay for one, and said nothing about the pot of money first-time buyers actually have | Shipped 2026-11-25. The finding: SBA and the IRS make the self-directed IRA route structurally impossible, not merely unwise. SOP 50 10 8.1 requires an unlimited full guaranty from every 20 percent owner and, where a trust owns part of the applicant, from the trust and the trustor both; a guaranty of a loan to a company the IRA owns is the indirect extension of credit 26 U.S.C. 4975(c)(1)(B) prohibits, and 408(e)(2) then ends the account on the first day of that year. The second finding: 26 CFR 1.512(b)-1(c)(5) names hotels, so room revenue is never the excluded rent owners assume, and 514(c)(9)(C) lists section 401 trusts as qualified organizations but not section 408(a) accounts. The third: SOP 50 10 8.1 Section A, Ch. 2, Para. D sets out the 401(k) and ROBS conditions in detail and names IRAs nowhere. Prints no lender DSCR floor, LTV ceiling or promoter fee: none is published |
 | [x] | `/hotel-financing/bank-failure` | No CSV row targets it directly. The gap was total: "FDIC" appeared in 9 files but only ever as a data publisher, and "1821", "receivership of a bank", "bank failure", "repudiate", "1823(e)", "qualified financial contract", "setoff" and "mutuality" appeared in **zero** files under `src/lib/data/`. The site had `/hotel-financing/bank-cre-concentration-limits` for why a bank stops lending on hotels and `/hotel-financing/loan-workouts` for what happens when the borrower is in trouble, and nothing on what happens when the **lender** is the one that fails, which is the question six sets of borrowers have had to answer in 2026 alone | Shipped 2026-11-26. The finding: the loan is the safe part and the undrawn money is not. The FDIC states in terms that a failure does not change the duty to pay and that a loan sale does not change the terms, but its own Borrower's Guide says the role of receiver generally precludes continuing a failed bank's lending operations, and 12 U.S.C. 1821(e)(1) lets the receiver repudiate the rest of a commitment, with 1821(e)(3) capping damages at actual direct compensatory damages and excluding lost profits and opportunity by name, which is exactly where a stalled PIP's loss sits. The second finding is 1823(e): an accommodation binds the FDIC only if it is in writing, executed contemporaneously by both sides, approved in the board or loan committee minutes and continuously an official record, and 1821(d)(9)(A) carries the same test into the claims process, so an emailed forbearance is worth nothing. The third is structural and hotel-specific: the FDIC will set a loan off against deposits only where the borrower and the depositor are the same legal entity in the same capacity, and hotel ownership puts the mortgage in a property-owning entity and the accounts in an operating company, so the mutuality test usually fails. A fourth: a rate cap is a swap agreement under 1821(e)(8)(D)(vi)(I), so the right to terminate it survives the appointment but closes at 5:00 p.m. eastern the next business day, and every 2026 closing was on a Friday, so that was the Monday. Prints no lender DSCR floor, LTV ceiling or spread, no cap mark and no problem bank count: none is published |
 | [x] | `/hotel-financing/foreign-buyer-financing` | No CSV row targets it directly. The gap was total: "OFAC", "beneficial ownership" and "FinCEN" each appeared in **zero** files under `src/lib/data/`, and the one page with "foreign" in its slug, `/sell-a-hotel/selling-to-a-foreign-buyer`, answers the seller's CFIUS question rather than the buyer's financing question. Forty-nine financing pages and none said whether a buyer who is not a U.S. citizen can borrow at all. | Shipped 2026-12-02 in PR #133. Covers the test that decides it: SOP 50 10 8.1, effective October 1, 2026, Section A, Ch. 1, Para. F, limits 7(a) and 504 financing to applicants whose direct and indirect owners and SBA-required guarantors are 100% U.S. Citizens or U.S. Nationals with a U.S. Principal Residence, with every entity owner formed in the United States, and Appendix 3 now lists a Lawful Permanent Resident as an Ineligible Person, which the June 1, 2025 edition expressly allowed. Also the divestiture cure and the limited guaranty exception, the six-month lookback off the loan number, why 13 CFR 120.110(e) still reads the other way and no Federal Register document carries the restriction, which five of the seven channels on `/rates` stay open and that none of the five publishes an LTV ceiling or a DSCR floor, the CIP and 25 percent beneficial ownership documents a bank collects under 31 CFR 1020.220 and 1010.230, when a foreign holding company becomes a FinCEN reporting company under 31 CFR 1010.380 after the August 14, 2026 final rule, why 31 CFR 1031.320 does not reach a hotel, and the FIRPTA asymmetry that leaves a green card holder outside 26 U.S.C. 1445. Prints no leverage, coverage or pricing figure for a non-citizen borrower: none is published. The E-2 visa question was drafted and cut as out of scope for a financing page. |
+| [x] | `/hotel-industry/refrigerant-rules-and-hvac-replacement` | No CSV row targets it directly. The gap was total: "refrigerant", "HFC", "AIM Act", "R-410A" and "A2L" appeared in **zero** files under `src/lib/data/`, and "PTAC" in one, as a single clause inside a page about something else. The site carried four compliance-capex pages (asbestos, energy benchmarking, fire safety, Kari's Law) and nothing on the rule now reshaping the largest single line in a guestroom renovation. | Shipped 2026-12-03 in PR #TBD. H1 "My hotel needs new PTACs. Can I still buy R-410A?" Covers what stopped on January 1, 2025 under 40 CFR 84.54(a)(1) at a GWP limit of 700 (R-410A is 2,088), the three-year sell-through to January 1, 2028 in (b), the component and pre-December 27, 2020 exemptions in 84.56, the May 26, 2026 reconsideration rule at 91 FR 31284 that removed the installation deadline altogether effective July 27, 2026, the VRF windows of January 1, 2027 and January 1, 2028, the three new-installation tests in 84.54(e) where a capacity increase of any size makes a replacement a new installation, the leak-repair program from January 1, 2026 in 84.106 with its 15-pound scope, 10 and 20 percent triggers and exclusion of the whole residential and light commercial subsector, the ice machine dates and the January 1, 2029 reclaimed-refrigerant duty in 84.112(e), the fire suppression dates in 84.110, and the $124,426 per-day Clean Air Act maximum at 40 CFR 19.4. Prints no equipment price, no refrigerant price, no brand standard and no lender reserve requirement: none is published. |
 
 Remaining candidates: hotel loan assumption, seller financing for a hotel, preferred equity (needs a
 citable source), what buyers look for in a hotel, selling a hotel with a ground lease, hotel property

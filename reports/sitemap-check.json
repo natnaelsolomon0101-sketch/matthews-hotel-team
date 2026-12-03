@@ -1,10 +1,10 @@
 {
-  "urls": 353,
+  "urls": 354,
   "maxDepth": 2,
   "byDepth": {
     "0": 1,
     "1": 32,
-    "2": 320
+    "2": 321
   },
   "depth": {
     "/": 0,
@@ -264,6 +264,7 @@
     "/hotel-industry/karis-law-911-requirements": 2,
     "/hotel-industry/property-insurance-of-last-resort": 2,
     "/hotel-industry/franchise-default-and-termination": 2,
+    "/hotel-industry/refrigerant-rules-and-hvac-replacement": 2,
     "/glossary/gop": 2,
     "/glossary/comp-set": 2,
     "/glossary/defeasance": 2,
