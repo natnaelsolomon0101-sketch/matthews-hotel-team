@@ -124,6 +124,16 @@ CSV still points at rather than genuine content gaps.
 
 ## Run notes
 
+**2026-12-03, post-merge production check (PR #135).** PR #135 merged at 14:39 UTC with the GEO ship gate green on
+head `88a671c`, producing merge commit `51c880a`. One request each to
+`https://matthewshotelmarkets.com/hotel-industry/refrigerant-rules-and-hvac-replacement` and to the homepage at 14:39 UTC:
+both answered HTTP 503 with `x-vercel-error: DEPLOYMENT_PAUSED`, as the site has since 2026-10-29, now day 35. The new page
+is on `main` but is not being served, and the homepage hero and logo check in `geo/AGENTS.md` section 2 could not be run for
+the same reason. Vercel's own bot reported the preview deployment for this PR as Blocked and then Error at 14:36 UTC, which
+is the same account-level pause and not a fault in the diff. No further requests were made to production. Issue #89 stays
+open and issue #52 is the same cause; this needs Nate in the Vercel dashboard and no PR can clear it. 15 agent PRs from the
+pause period are still open and unmerged.
+
 **2026-12-03, Content Writer (PR #135).** Shipped `/hotel-industry/refrigerant-rules-and-hvac-replacement`, H1 "My
 hotel needs new PTACs. Can I still buy R-410A?" Sections A to E are complete, F is SKIPPED, G is blocked and every row of
 H and J is ticked, so the pick came from a coverage scan of `src/lib/data/` run after listing the 15 open agent PRs so as
