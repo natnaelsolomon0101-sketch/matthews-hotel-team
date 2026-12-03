@@ -1,6 +1,6 @@
 {
-  "runAt": "2026-12-02T14:44:16.150Z",
-  "base": "http://localhost:41745",
+  "runAt": "2026-12-03T14:33:57.568Z",
+  "base": "http://localhost:38975",
   "edges": [
     {
       "from": "/",
@@ -4569,6 +4569,10 @@
     {
       "from": "/sitemap",
       "to": "/hotel-industry/franchise-default-and-termination"
+    },
+    {
+      "from": "/sitemap",
+      "to": "/hotel-industry/refrigerant-rules-and-hvac-replacement"
     },
     {
       "from": "/sitemap",
@@ -38732,6 +38736,10 @@
     },
     {
       "from": "/glossary/pip",
+      "to": "/hotel-industry/refrigerant-rules-and-hvac-replacement"
+    },
+    {
+      "from": "/glossary/pip",
       "to": "/markets/dallas-tx"
     },
     {
@@ -40197,6 +40205,10 @@
     {
       "from": "/glossary/ffe-reserve",
       "to": "/hotel-industry/karis-law-911-requirements"
+    },
+    {
+      "from": "/glossary/ffe-reserve",
+      "to": "/hotel-industry/refrigerant-rules-and-hvac-replacement"
     },
     {
       "from": "/glossary/ffe-reserve",
@@ -51189,6 +51201,10 @@
     {
       "from": "/hotel-financing/pip-and-renovation-loans",
       "to": "/hotel-industry/karis-law-911-requirements"
+    },
+    {
+      "from": "/hotel-financing/pip-and-renovation-loans",
+      "to": "/hotel-industry/refrigerant-rules-and-hvac-replacement"
     },
     {
       "from": "/hotel-financing/pip-and-renovation-loans",
@@ -71360,6 +71376,10 @@
     },
     {
       "from": "/hotel-industry",
+      "to": "/hotel-industry/refrigerant-rules-and-hvac-replacement"
+    },
+    {
+      "from": "/hotel-industry",
       "to": "/hotel-franchise-costs"
     },
     {
@@ -73412,6 +73432,10 @@
     },
     {
       "from": "/hotel-industry/hotel-operating-costs",
+      "to": "/hotel-industry/refrigerant-rules-and-hvac-replacement"
+    },
+    {
+      "from": "/hotel-industry/hotel-operating-costs",
       "to": "/hotel-industry/hotel-worker-minimum-wage"
     },
     {
@@ -74888,6 +74912,10 @@
     },
     {
       "from": "/hotel-industry/energy-benchmarking-and-emissions-limits",
+      "to": "/hotel-industry/refrigerant-rules-and-hvac-replacement"
+    },
+    {
+      "from": "/hotel-industry/energy-benchmarking-and-emissions-limits",
       "to": "/team/nate-solomon"
     },
     {
@@ -76288,6 +76316,206 @@
     },
     {
       "from": "/hotel-industry/franchise-default-and-termination",
+      "to": "/sitemap"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/images/matthews-logo.jpg"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/_next/static/chunks/971af7bd7354d30d.css"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/_next/static/chunks/e424f29603c31593.js"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/hotel-industry/refrigerant-rules-and-hvac-replacement.md"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/favicon.ico"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/listings"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/hotel-financing"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/sell-a-hotel"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/hotel-valuation"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/rates"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/about"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/team"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/contact"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/hotel-industry"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/team/luke-thompson"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/hotel-financing/pip-and-renovation-loans"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/team/nate-solomon"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/hotel-industry/asbestos-renovation-rules"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/hotel-industry/energy-benchmarking-and-emissions-limits"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/hotel-industry/fire-safety-and-federal-travel"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/hotel-industry/hotel-operating-costs"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/hotel-industry/karis-law-911-requirements"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/glossary"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/glossary/pip"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/glossary/ffe-reserve"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/glossary/noi"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/buy-a-hotel"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/hotel-franchise-costs"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/tools"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/rates/methodology"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/data/hotel-financing-statistics"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/data/sba-hotel-lending"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/research/mhi"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/research"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/hotels-for-sale"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/markets"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/closed"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/process"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/services"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/services/investment-sales"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/services/capital-markets"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/services/acquisition-advisory"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/offices/austin"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/offices/denver"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/insights"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/press"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/developers"
+    },
+    {
+      "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
       "to": "/sitemap"
     },
     {
@@ -79053,6 +79281,7 @@
         "/hotel-industry/franchise-territory-and-encroachment",
         "/hotel-industry/property-insurance-of-last-resort",
         "/hotel-industry/franchise-default-and-termination",
+        "/hotel-industry/refrigerant-rules-and-hvac-replacement",
         "/tools",
         "/tools/hotel-value-estimator",
         "/tools/hotel-loan-sizing-calculator",
@@ -88493,6 +88722,7 @@
         "/hotel-industry/asbestos-renovation-rules",
         "/hotel-industry/karis-law-911-requirements",
         "/hotel-financing/mechanics-liens",
+        "/hotel-industry/refrigerant-rules-and-hvac-replacement",
         "/markets/dallas-tx",
         "/markets/atlanta-ga",
         "/markets/phoenix-az",
@@ -88902,6 +89132,7 @@
         "/sell-a-hotel/tax-clearance-and-withholding",
         "/hotel-industry/fire-safety-and-federal-travel",
         "/hotel-industry/karis-law-911-requirements",
+        "/hotel-industry/refrigerant-rules-and-hvac-replacement",
         "/buy-a-hotel",
         "/hotel-franchise-costs",
         "/hotel-industry",
@@ -91974,6 +92205,7 @@
         "/hotel-industry/ada-requirements",
         "/hotel-industry/asbestos-renovation-rules",
         "/hotel-industry/karis-law-911-requirements",
+        "/hotel-industry/refrigerant-rules-and-hvac-replacement",
         "/hotel-financing/bridge-loans",
         "/hotel-financing/deduct-or-capitalize-a-renovation",
         "/hotel-financing/refinance",
@@ -97568,6 +97800,7 @@
         "/hotel-industry/franchise-territory-and-encroachment",
         "/hotel-industry/property-insurance-of-last-resort",
         "/hotel-industry/franchise-default-and-termination",
+        "/hotel-industry/refrigerant-rules-and-hvac-replacement",
         "/hotel-franchise-costs",
         "/glossary",
         "/glossary/revpar",
@@ -98141,6 +98374,7 @@
         "/hotel-industry/how-hotels-make-money",
         "/tools/dscr-calculator",
         "/hotel-industry/energy-benchmarking-and-emissions-limits",
+        "/hotel-industry/refrigerant-rules-and-hvac-replacement",
         "/hotel-industry/hotel-worker-minimum-wage",
         "/hotel-franchise-costs",
         "/hotel-industry/hotel-management-agreements",
@@ -98552,6 +98786,7 @@
         "/hotel-financing/pip-and-renovation-loans",
         "/hotel-valuation/pip-and-hotel-value",
         "/sell-a-hotel/documents-needed",
+        "/hotel-industry/refrigerant-rules-and-hvac-replacement",
         "/team/nate-solomon",
         "/hotel-industry/hotel-operating-costs",
         "/hotel-industry/ada-requirements",
@@ -98917,6 +99152,62 @@
         "/glossary/franchise-fdd",
         "/glossary/pip",
         "/glossary/comfort-letter",
+        "/buy-a-hotel",
+        "/hotel-franchise-costs",
+        "/tools",
+        "/rates/methodology",
+        "/data/hotel-financing-statistics",
+        "/data/sba-hotel-lending",
+        "/research/mhi",
+        "/research",
+        "/hotels-for-sale",
+        "/markets",
+        "/closed",
+        "/process",
+        "/services",
+        "/services/investment-sales",
+        "/services/capital-markets",
+        "/services/acquisition-advisory",
+        "/offices/austin",
+        "/offices/denver",
+        "/insights",
+        "/press",
+        "/developers",
+        "/sitemap"
+      ],
+      "missing": []
+    },
+    {
+      "url": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "outboundInternal": [
+        "/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+        "/images/matthews-logo.jpg",
+        "/_next/static/chunks/971af7bd7354d30d.css",
+        "/_next/static/chunks/e424f29603c31593.js",
+        "/",
+        "/hotel-industry/refrigerant-rules-and-hvac-replacement.md",
+        "/favicon.ico",
+        "/listings",
+        "/hotel-financing",
+        "/sell-a-hotel",
+        "/hotel-valuation",
+        "/rates",
+        "/about",
+        "/team",
+        "/contact",
+        "/hotel-industry",
+        "/team/luke-thompson",
+        "/hotel-financing/pip-and-renovation-loans",
+        "/team/nate-solomon",
+        "/hotel-industry/asbestos-renovation-rules",
+        "/hotel-industry/energy-benchmarking-and-emissions-limits",
+        "/hotel-industry/fire-safety-and-federal-travel",
+        "/hotel-industry/hotel-operating-costs",
+        "/hotel-industry/karis-law-911-requirements",
+        "/glossary",
+        "/glossary/pip",
+        "/glossary/ffe-reserve",
+        "/glossary/noi",
         "/buy-a-hotel",
         "/hotel-franchise-costs",
         "/tools",

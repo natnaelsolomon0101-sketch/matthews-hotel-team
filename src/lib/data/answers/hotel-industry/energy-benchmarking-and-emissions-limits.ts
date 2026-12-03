@@ -46,7 +46,7 @@ export const page: AnswerPage = {
   description:
     "Which hotels must report energy use or meet a carbon limit, what New York City requires of a hotel through 2049, and what each penalty costs.",
   h1: "Does my hotel have to report energy use or cut its carbon emissions?",
-  lastUpdated: "2026-12-01",
+  lastUpdated: "2026-12-03",
   authorSlug: "miles-cortez",
   reviewerSlug: "nate-solomon",
   targetPrompts: [
@@ -107,7 +107,7 @@ export const page: AnswerPage = {
       lead:
         "The covered buildings list, the filing history, the letter grade, the Portfolio Manager account and, in Washington, which of the three compliance dates the square footage lands on.",
       body:
-        "Coverage first, because it is public and binary. New York City publishes a covered buildings list by borough, block and lot, and the compliance notification also appears on the hotel's own property tax bill.[3] Boston publishes a list too.[7] If the hotel is on it, the duty exists whatever the seller believes.\n\nThen the file: the last three benchmarking submissions, the last emissions report with its certification, the current letter grade, and any notice of violation or mediated resolution. A mediated resolution transfers to a subsequent owner that consents, and so does the consequence of breaching it, so read the plan before taking it.[2] Unfiled years are the real risk, because that penalty accrues monthly and the seller's exposure becomes the building's.\n\nThe Portfolio Manager account is a document, not an afterthought, and twelve months of data with the utility feeds connected is worth asking for alongside the T-12. It belongs on the list at [What documents do I need to sell a hotel?](/sell-a-hotel/documents-needed). In Washington, check the square footage against the three tier 1 dates: a hotel of 90,001 square feet owed compliance on June 1, 2027, and one of 90,000 does not owe it until June 1, 2028.[5]"
+        "Coverage first, because it is public and binary. New York City publishes a covered buildings list by borough, block and lot, and the compliance notification also appears on the hotel's own property tax bill.[3] Boston publishes a list too.[7] If the hotel is on it, the duty exists whatever the seller believes.\n\nThen the file: the last three benchmarking submissions, the last emissions report with its certification, the current letter grade, and any notice of violation or mediated resolution. A mediated resolution transfers to a subsequent owner that consents, and so does the consequence of breaching it, so read the plan before taking it.[2] Unfiled years are the real risk, because that penalty accrues monthly and the seller's exposure becomes the building's.\n\nThe Portfolio Manager account is a document, not an afterthought, and twelve months of data with the utility feeds connected is worth asking for alongside the T-12. It belongs on the list at [What documents do I need to sell a hotel?](/sell-a-hotel/documents-needed). In Washington, check the square footage against the three tier 1 dates: a hotel of 90,001 square feet owed compliance on June 1, 2027, and one of 90,000 does not owe it until June 1, 2028.[5] Electrification and equipment choices made to hit a limit run into a second federal rule with dates of its own: [refrigerant rules and hotel HVAC replacement](/hotel-industry/refrigerant-rules-and-hvac-replacement)."
     }
   ],
   table: {

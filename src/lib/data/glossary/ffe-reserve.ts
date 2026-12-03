@@ -72,9 +72,10 @@ export const entry: GlossaryEntry = {
     "/hotel-financing/flood-insurance-requirements",
     "/sell-a-hotel/tax-clearance-and-withholding",
     "/hotel-industry/fire-safety-and-federal-travel",
-    "/hotel-industry/karis-law-911-requirements"
+    "/hotel-industry/karis-law-911-requirements",
+    "/hotel-industry/refrigerant-rules-and-hvac-replacement",
   ],
-  lastUpdated: "2026-10-05",
+  lastUpdated: "2026-12-03",
   authorSlug: "nate-solomon"
 };
 
