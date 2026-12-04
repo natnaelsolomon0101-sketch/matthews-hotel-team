@@ -124,6 +124,67 @@ CSV still points at rather than genuine content gaps.
 
 ## Run notes
 
+**2026-12-04, Content Writer (PR #TBD).** Shipped `/hotel-industry/overtime-and-tipped-pay`, H1 "Which of my hotel's
+employees have to be paid overtime?" Sections A to E are complete, F is SKIPPED, G is blocked and every row of H and J
+is ticked, so the pick came from a coverage scan of `src/lib/data/` run after listing the 15 open agent PRs. "FLSA",
+"tip credit", "salary threshold", "dual jobs", "regular rate" and 29 CFR parts 531, 778 and 785 appeared in **zero**
+files. `/hotel-industry/hotel-worker-minimum-wage` covers four California cities that set a hotel-only hourly floor;
+nothing covered the federal law that sits under every hotel in the country and governs the largest line in a hotel P&L.
+
+**The three findings the page turns on.** First, there is no hotel exemption and there has not been one since January 1,
+1979: the amendment notes to 29 U.S.C. 213 record that Pub. L. 95-151 section 14(b) struck out paragraph (b)(8), "which
+related to the exemption of hotel, motel, and restaurant employees". The one adjacent exemption, 13(a)(3), turns on the
+*establishment* test rather than the seasonality test everyone quotes, and 29 CFR 779.385 defines those establishments
+as places the public frequents for amusement or recreation, with concessionaires at amusement parks and beaches as the
+examples. Second, the salary level is $684 a week, not the $1,128 most 2026 budgets assume: 91 FR 27833, May 15, 2026,
+is DOL's technical amendment implementing the Eastern District of Texas vacatur of November 15, 2024 and the Northern
+District of Texas vacatur of December 30, 2024, both final once the Fifth Circuit dismissed the appeals on May 5 and
+May 7, 2026. Third, and this is the page's own contribution, a distributed service charge raises the overtime bill.
+29 CFR 531.55(a) makes a compulsory service charge not a tip and says so using a hotel banquet negotiation as its
+example; 531.55(b) makes it the employer's gross receipts; and WHD Fact Sheet #15 then says sums distributed from it
+are part of total compensation and must be included in the regular rate for computing overtime. Payroll systems default
+to the base rate, so the premium is systematically short in every banquet week.
+
+**The dataset this page found, which nothing else on the site used.** The Wage and Hour Division publishes a
+**"Hotels and Motels"** row in Low Wage, High Violation Industries, fiscal 2013 to 2025, downloadable as CSV. Fiscal
+2025: 427 compliance actions, $1,188,123 in back wages, 1,687 employees, $436,917 in civil money penalties. The trend is
+counter-intuitive and the page says so: compliance actions fell 65.7 percent from fiscal 2013, and penalties per
+compliance action rose from $272.76 to $1,023.22, 3.75 times. Fewer hotels are examined and each one examined costs
+more. The table is nine years of that row with the per-employee and per-action columns computed, not quoted.
+
+**One more fact worth keeping.** 91 FR 31358, May 27, 2026, cancelled DOL's entire 2026 civil penalty inflation
+adjustment, because BLS did not publish October 2025 CPI-U during a lapse in funding and the Inflation Adjustment Act
+allows no substitute calculation. The 29 CFR 578.3 amounts of $1,409 and $2,515 are therefore the January 2025 figures
+and are current for 2026. The next adjustment to watch for is the 2027 rule.
+
+**Left for a later run, with the sources already read.** The live-in manager. 29 CFR 785.23 (residing on the premises),
+785.22 (sleeping time on a shift of 24 hours or more), 531.30 and 531.31 (the lodging credit, including the line that
+facilities furnished in violation of any law are not "customarily" furnished) and 516.27 (the cost records it requires)
+were all fetched and read this run and all apply squarely to a hotel with a manager's apartment. A section on them was
+written and then cut, together with one FAQ, to hold the page inside the 2,500-word ceiling in `geo/05-templates.md`.
+That is a length decision, not a sourcing one, and the material is good enough to carry a page of its own.
+
+**Four things deliberately not published:** what any hotel pays an assistant general manager, what share of hotel
+managers are misclassified, what employment practices liability coverage costs, and what any lender holds back for a
+wage claim. None is published and the page says so in each place.
+
+**Sourcing notes for the next run.** `www.law.cornell.edu` served all fifteen CFR and U.S. Code sections at 200 with
+current text, and its copies carry the source notes, which is how the May 15, 2026 amendment to part 541 was confirmed.
+The eCFR full-text endpoint (`api/versioner/v1/full/<date>/title-29.xml?part=X&section=Y`) **requires an
+`Accept-Encoding` header that permits compression**: without `curl --compressed` it answers a 171-byte error with
+support code 11, which looks like an empty section. `www.bls.gov` answered **403** to every unauthenticated reader, so
+no BLS figure is on this page; the Cornell and DOL sources carry everything it needs. `www.dol.gov` fact sheets are at
+`/agencies/whd/fact-sheets/<n>-<slug>`; the tipped one is `15-tipped-employees-flsa` and `15-tipped` is a 404 served
+with a 200-shaped body, so check the status code.
+
+**Gate note.** The twin-parity check in `scripts/agent-access-check.mjs` fails on a source `label` that contains square
+brackets. A label ending `The source note reads [91 FR 27835, May 15, 2026]` makes the Markdown twin line
+`[label [91 FR ...]](url)`, and the check's link-stripping regex cannot match a nested `]`, so the raw Markdown survives
+into the comparison and the HTML has nothing like it. Write a Federal Register citation into a label as plain text.
+
+**Production is still paused, day 36.** No request was made to production before the merge. The post-merge check in
+`geo/AGENTS.md` 3.6 is recorded separately.
+
 **2026-12-03, post-merge production check (PR #135).** PR #135 merged at 14:39 UTC with the GEO ship gate green on
 head `88a671c`, producing merge commit `51c880a`. One request each to
 `https://matthewshotelmarkets.com/hotel-industry/refrigerant-rules-and-hvac-replacement` and to the homepage at 14:39 UTC:

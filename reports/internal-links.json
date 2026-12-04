@@ -1,6 +1,6 @@
 {
-  "runAt": "2026-12-03T14:33:57.568Z",
-  "base": "http://localhost:38975",
+  "runAt": "2026-12-04T14:36:39.223Z",
+  "base": "http://localhost:32809",
   "edges": [
     {
       "from": "/",
@@ -4573,6 +4573,10 @@
     {
       "from": "/sitemap",
       "to": "/hotel-industry/refrigerant-rules-and-hvac-replacement"
+    },
+    {
+      "from": "/sitemap",
+      "to": "/hotel-industry/overtime-and-tipped-pay"
     },
     {
       "from": "/sitemap",
@@ -39800,6 +39804,10 @@
     },
     {
       "from": "/glossary/noi",
+      "to": "/hotel-industry/overtime-and-tipped-pay"
+    },
+    {
+      "from": "/glossary/noi",
       "to": "/hotel-industry/energy-benchmarking-and-emissions-limits"
     },
     {
@@ -43317,6 +43325,10 @@
     {
       "from": "/glossary/gop",
       "to": "/hotel-industry/hotel-worker-minimum-wage"
+    },
+    {
+      "from": "/glossary/gop",
+      "to": "/hotel-industry/overtime-and-tipped-pay"
     },
     {
       "from": "/glossary/gop",
@@ -71380,6 +71392,10 @@
     },
     {
       "from": "/hotel-industry",
+      "to": "/hotel-industry/overtime-and-tipped-pay"
+    },
+    {
+      "from": "/hotel-industry",
       "to": "/hotel-franchise-costs"
     },
     {
@@ -73436,6 +73452,10 @@
     },
     {
       "from": "/hotel-industry/hotel-operating-costs",
+      "to": "/hotel-industry/overtime-and-tipped-pay"
+    },
+    {
+      "from": "/hotel-industry/hotel-operating-costs",
       "to": "/hotel-industry/hotel-worker-minimum-wage"
     },
     {
@@ -74496,6 +74516,10 @@
     },
     {
       "from": "/hotel-industry/resort-fees",
+      "to": "/hotel-industry/overtime-and-tipped-pay"
+    },
+    {
+      "from": "/hotel-industry/resort-fees",
       "to": "/team/nate-solomon"
     },
     {
@@ -74693,6 +74717,10 @@
     {
       "from": "/hotel-industry/hotel-worker-minimum-wage",
       "to": "/tools/cap-rate-calculator"
+    },
+    {
+      "from": "/hotel-industry/hotel-worker-minimum-wage",
+      "to": "/hotel-industry/overtime-and-tipped-pay"
     },
     {
       "from": "/hotel-industry/hotel-worker-minimum-wage",
@@ -76516,6 +76544,206 @@
     },
     {
       "from": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "to": "/sitemap"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/images/matthews-logo.jpg"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/_next/static/chunks/971af7bd7354d30d.css"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/_next/static/chunks/e424f29603c31593.js"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/hotel-industry/overtime-and-tipped-pay.md"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/favicon.ico"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/listings"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/hotel-financing"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/sell-a-hotel"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/hotel-valuation"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/rates"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/about"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/team"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/contact"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/hotel-industry"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/team/luke-thompson"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/hotel-industry/resort-fees"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/sell-a-hotel/employees-when-you-sell"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/hotel-industry/hotel-operating-costs"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/tools/dscr-calculator"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/team/nate-solomon"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/hotel-industry/hotel-worker-minimum-wage"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/hotel-industry/how-hotels-make-money"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/glossary"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/glossary/noi"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/glossary/gop"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/glossary/dscr"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/buy-a-hotel"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/hotel-franchise-costs"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/tools"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/rates/methodology"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/data/hotel-financing-statistics"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/data/sba-hotel-lending"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/research/mhi"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/research"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/hotels-for-sale"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/markets"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/closed"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/process"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/services"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/services/investment-sales"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/services/capital-markets"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/services/acquisition-advisory"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/offices/austin"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/offices/denver"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/insights"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/press"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/developers"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
       "to": "/sitemap"
     },
     {
@@ -79282,6 +79510,7 @@
         "/hotel-industry/property-insurance-of-last-resort",
         "/hotel-industry/franchise-default-and-termination",
         "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+        "/hotel-industry/overtime-and-tipped-pay",
         "/tools",
         "/tools/hotel-value-estimator",
         "/tools/hotel-loan-sizing-calculator",
@@ -89018,6 +89247,7 @@
         "/hotel-financing/flood-insurance-requirements",
         "/sell-a-hotel/liquor-license-transfer",
         "/hotel-industry/hotel-worker-minimum-wage",
+        "/hotel-industry/overtime-and-tipped-pay",
         "/hotel-industry/energy-benchmarking-and-emissions-limits",
         "/buy-a-hotel",
         "/hotel-franchise-costs",
@@ -90006,6 +90236,7 @@
         "/sell-a-hotel/documents-needed",
         "/sell-a-hotel/employees-when-you-sell",
         "/hotel-industry/hotel-worker-minimum-wage",
+        "/hotel-industry/overtime-and-tipped-pay",
         "/buy-a-hotel",
         "/hotel-franchise-costs",
         "/hotel-industry",
@@ -97801,6 +98032,7 @@
         "/hotel-industry/property-insurance-of-last-resort",
         "/hotel-industry/franchise-default-and-termination",
         "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+        "/hotel-industry/overtime-and-tipped-pay",
         "/hotel-franchise-costs",
         "/glossary",
         "/glossary/revpar",
@@ -98375,6 +98607,7 @@
         "/tools/dscr-calculator",
         "/hotel-industry/energy-benchmarking-and-emissions-limits",
         "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+        "/hotel-industry/overtime-and-tipped-pay",
         "/hotel-industry/hotel-worker-minimum-wage",
         "/hotel-franchise-costs",
         "/hotel-industry/hotel-management-agreements",
@@ -98670,6 +98903,7 @@
         "/contact",
         "/hotel-industry",
         "/team/miles-cortez",
+        "/hotel-industry/overtime-and-tipped-pay",
         "/team/nate-solomon",
         "/hotel-industry/how-hotels-make-money",
         "/hotel-industry/revpar-adr-occupancy",
@@ -98726,6 +98960,7 @@
         "/team/luke-thompson",
         "/tools/dscr-calculator",
         "/tools/cap-rate-calculator",
+        "/hotel-industry/overtime-and-tipped-pay",
         "/sell-a-hotel/what-buyers-look-for",
         "/sell-a-hotel/employees-when-you-sell",
         "/team/nate-solomon",
@@ -99208,6 +99443,62 @@
         "/glossary/pip",
         "/glossary/ffe-reserve",
         "/glossary/noi",
+        "/buy-a-hotel",
+        "/hotel-franchise-costs",
+        "/tools",
+        "/rates/methodology",
+        "/data/hotel-financing-statistics",
+        "/data/sba-hotel-lending",
+        "/research/mhi",
+        "/research",
+        "/hotels-for-sale",
+        "/markets",
+        "/closed",
+        "/process",
+        "/services",
+        "/services/investment-sales",
+        "/services/capital-markets",
+        "/services/acquisition-advisory",
+        "/offices/austin",
+        "/offices/denver",
+        "/insights",
+        "/press",
+        "/developers",
+        "/sitemap"
+      ],
+      "missing": []
+    },
+    {
+      "url": "/hotel-industry/overtime-and-tipped-pay",
+      "outboundInternal": [
+        "/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+        "/images/matthews-logo.jpg",
+        "/_next/static/chunks/971af7bd7354d30d.css",
+        "/_next/static/chunks/e424f29603c31593.js",
+        "/",
+        "/hotel-industry/overtime-and-tipped-pay.md",
+        "/favicon.ico",
+        "/listings",
+        "/hotel-financing",
+        "/sell-a-hotel",
+        "/hotel-valuation",
+        "/rates",
+        "/about",
+        "/team",
+        "/contact",
+        "/hotel-industry",
+        "/team/luke-thompson",
+        "/hotel-industry/resort-fees",
+        "/sell-a-hotel/employees-when-you-sell",
+        "/hotel-industry/hotel-operating-costs",
+        "/tools/dscr-calculator",
+        "/team/nate-solomon",
+        "/hotel-industry/hotel-worker-minimum-wage",
+        "/hotel-industry/how-hotels-make-money",
+        "/glossary",
+        "/glossary/noi",
+        "/glossary/gop",
+        "/glossary/dscr",
         "/buy-a-hotel",
         "/hotel-franchise-costs",
         "/tools",
