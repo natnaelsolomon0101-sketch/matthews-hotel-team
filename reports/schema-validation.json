@@ -1,9 +1,9 @@
 {
-  "runAt": "2026-12-03T14:33:51.991Z",
+  "runAt": "2026-12-04T14:36:33.005Z",
   "base": "/home/user/matthews-hotel-team/.next/server/app",
-  "urlsChecked": 354,
-  "blocksFound": 354,
-  "blocksValid": 354,
+  "urlsChecked": 355,
+  "blocksFound": 355,
+  "blocksValid": 355,
   "issues": [],
   "blocks": [
     {
@@ -1506,6 +1506,13 @@
     },
     {
       "url": "/hotel-industry/refrigerant-rules-and-hvac-replacement",
+      "index": 0,
+      "type": "RealEstateAgent,Organization,WebSite,LocalBusiness,RealEstateAgent,Person,Person,Person,Service,Service,Service,WebPage,CollectionPage,Article,FAQPage,BreadcrumbList",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "url": "/hotel-industry/overtime-and-tipped-pay",
       "index": 0,
       "type": "RealEstateAgent,Organization,WebSite,LocalBusiness,RealEstateAgent,Person,Person,Person,Service,Service,Service,WebPage,CollectionPage,Article,FAQPage,BreadcrumbList",
       "valid": true,

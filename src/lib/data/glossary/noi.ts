@@ -75,6 +75,7 @@ export const entry: GlossaryEntry = {
     "/hotel-financing/flood-insurance-requirements",
     "/sell-a-hotel/liquor-license-transfer",
     "/hotel-industry/hotel-worker-minimum-wage",
+    "/hotel-industry/overtime-and-tipped-pay",
     "/hotel-industry/energy-benchmarking-and-emissions-limits"
   ],
   lastUpdated: "2026-10-07",

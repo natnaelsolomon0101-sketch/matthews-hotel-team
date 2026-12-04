@@ -33,7 +33,7 @@ export const page: AnswerPage = {
   description:
     "Why the FTC fee rule lets hotels charge resort fees but not hide them, what belongs in the advertised total price, and the per-violation ceiling.",
   h1: "Can my hotel still charge a resort fee?",
-  lastUpdated: "2026-12-01",
+  lastUpdated: "2026-12-04",
   authorSlug: "miles-cortez",
   reviewerSlug: "nate-solomon",
   targetPrompts: [
@@ -81,7 +81,7 @@ export const page: AnswerPage = {
       lead:
         "If the guest cannot stay without paying it, it is mandatory and belongs in the total price.",
       body:
-        "The rule gives no list, so the test runs off its definitions. An ancillary good or service is any additional good or service offered in the same transaction, and only a mandatory one is pulled into total price.[1] A resort, amenity or destination fee, a mandatory housekeeping charge or a compulsory service charge is a condition of the stay, so it goes in. Parking the guest may decline, a pet fee, a spa treatment and paid early check-in may stay out of the headline.\n\nLabeling does not decide it. If every arriving guest is charged the fee, calling it optional in the terms will not make it optional under 464.1, and misdescribing its nature or purpose is a separate violation under 464.3. Refundability is named there too, so a fee presented as refundable that is not is actionable however the total is displayed.[1]"
+        "The rule gives no list, so the test runs off its definitions. An ancillary good or service is any additional good or service offered in the same transaction, and only a mandatory one is pulled into total price.[1] A resort, amenity or destination fee, a mandatory housekeeping charge or a compulsory service charge is a condition of the stay, so it goes in. Parking the guest may decline, a pet fee, a spa treatment and paid early check-in may stay out of the headline.\n\nLabeling does not decide it. If every arriving guest is charged the fee, calling it optional in the terms will not make it optional under 464.1, and misdescribing its nature or purpose is a separate violation under 464.3. Refundability is named there too, so a fee presented as refundable that is not is actionable however the total is displayed.[1]\n\nA mandatory housekeeping or service charge carries a second, separate cost that has nothing to do with how it is displayed. Under federal wage law it is not a tip, and distributing any part of it to staff pulls that money into their regular rate of pay, which raises the overtime premium owed for that week: [which of my hotel's employees have to be paid overtime?](/hotel-industry/overtime-and-tipped-pay)."
     },
     {
       h2: "Do state laws add anything?",
