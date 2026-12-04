@@ -124,7 +124,7 @@ CSV still points at rather than genuine content gaps.
 
 ## Run notes
 
-**2026-12-04, Content Writer (PR #TBD).** Shipped `/hotel-industry/overtime-and-tipped-pay`, H1 "Which of my hotel's
+**2026-12-04, Content Writer (PR #137).** Shipped `/hotel-industry/overtime-and-tipped-pay`, H1 "Which of my hotel's
 employees have to be paid overtime?" Sections A to E are complete, F is SKIPPED, G is blocked and every row of H and J
 is ticked, so the pick came from a coverage scan of `src/lib/data/` run after listing the 15 open agent PRs. "FLSA",
 "tip credit", "salary threshold", "dual jobs", "regular rate" and 29 CFR parts 531, 778 and 785 appeared in **zero**
