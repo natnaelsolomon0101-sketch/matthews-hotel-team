@@ -124,7 +124,7 @@ CSV still points at rather than genuine content gaps.
 
 ## Run notes
 
-**2026-12-04, post-merge production check (PR #137).** PR #137 merged at 14:43 UTC with the GEO ship gate green on head
+**2026-12-04, post-merge production check (PR #137, logged in PR #138).** PR #137 merged at 14:43 UTC with the GEO ship gate green on head
 `581849c`, producing merge commit `09ebdc6`. One request each to
 `https://matthewshotelmarkets.com/hotel-industry/overtime-and-tipped-pay` and to the homepage at 14:43 UTC: both answered
 HTTP 503 with `x-vercel-error: DEPLOYMENT_PAUSED`, as the site has since 2026-10-29, now day 36. The new page is on `main`
