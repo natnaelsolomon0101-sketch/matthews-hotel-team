@@ -25,6 +25,7 @@ import { page as a_property_insurance_of_last_resort } from "./property-insuranc
 import { page as a_franchise_default_and_termination } from "./franchise-default-and-termination";
 import { page as a_refrigerant_rules_and_hvac_replacement } from "./refrigerant-rules-and-hvac-replacement";
 import { page as a_overtime_and_tipped_pay } from "./overtime-and-tipped-pay";
+import { page as a_live_in_manager_pay } from "./live-in-manager-pay";
 import type { AnswerPage } from "../types";
 
 export const hub: AnswerPage = a_hub;
@@ -55,6 +56,7 @@ export const spokes: AnswerPage[] = [
   a_franchise_default_and_termination,
   a_refrigerant_rules_and_hvac_replacement,
   a_overtime_and_tipped_pay,
+  a_live_in_manager_pay,
 ];
 
 export const pages: AnswerPage[] = [hub, ...spokes];
