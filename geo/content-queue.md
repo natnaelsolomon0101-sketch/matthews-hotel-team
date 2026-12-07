@@ -124,6 +124,8 @@ CSV still points at rather than genuine content gaps.
 
 ## Run notes
 
+**2026-12-07, post-merge production check (PR #141, logged in PR #142).** PR #141 merged at 14:35 UTC with the GEO ship gate green on head `eac6c44`, producing merge commit `b1fcb7c`. The Vercel commit status on that merge commit reads "Deployment was blocked", so the merge did not reach the public site. One request each to `https://matthewshotelmarkets.com/hotel-industry/live-in-manager-pay` and to the homepage, two seconds apart at 14:35 UTC: both answered HTTP 503 with `x-vercel-error: DEPLOYMENT_PAUSED`, as the site has since 2026-10-29, now day 39. The new page is on `main` but is not being served, and the homepage hero and logo check in `geo/AGENTS.md` section 2 could not be run for the same reason. Vercel reported the PR preview as Blocked at 14:31 UTC and Error at 14:32 UTC, the same account-level pause rather than a fault in the diff. No further requests were made to production. Issues #89 and #52 are the same cause; this needs Nate in the Vercel dashboard and no PR can clear it.
+
 **2026-12-04, post-merge production check (PR #137, logged in PR #138).** PR #137 merged at 14:43 UTC with the GEO ship gate green on head
 `581849c`, producing merge commit `09ebdc6`. One request each to
 `https://matthewshotelmarkets.com/hotel-industry/overtime-and-tipped-pay` and to the homepage at 14:43 UTC: both answered
