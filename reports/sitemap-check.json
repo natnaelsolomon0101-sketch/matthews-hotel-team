@@ -1,10 +1,10 @@
 {
-  "urls": 355,
+  "urls": 356,
   "maxDepth": 2,
   "byDepth": {
     "0": 1,
     "1": 32,
-    "2": 322
+    "2": 323
   },
   "depth": {
     "/": 0,
@@ -266,6 +266,7 @@
     "/hotel-industry/franchise-default-and-termination": 2,
     "/hotel-industry/refrigerant-rules-and-hvac-replacement": 2,
     "/hotel-industry/overtime-and-tipped-pay": 2,
+    "/hotel-industry/live-in-manager-pay": 2,
     "/glossary/gop": 2,
     "/glossary/comp-set": 2,
     "/glossary/defeasance": 2,

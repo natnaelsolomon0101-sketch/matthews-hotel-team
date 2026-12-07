@@ -1,6 +1,6 @@
 {
-  "runAt": "2026-12-07T13:30:11.315Z",
-  "base": "http://localhost:41931",
+  "runAt": "2026-12-07T14:29:01.024Z",
+  "base": "http://localhost:44983",
   "edges": [
     {
       "from": "/",
@@ -4577,6 +4577,10 @@
     {
       "from": "/sitemap",
       "to": "/hotel-industry/overtime-and-tipped-pay"
+    },
+    {
+      "from": "/sitemap",
+      "to": "/hotel-industry/live-in-manager-pay"
     },
     {
       "from": "/sitemap",
@@ -43332,6 +43336,10 @@
     },
     {
       "from": "/glossary/gop",
+      "to": "/hotel-industry/live-in-manager-pay"
+    },
+    {
+      "from": "/glossary/gop",
       "to": "/buy-a-hotel"
     },
     {
@@ -71396,6 +71404,10 @@
     },
     {
       "from": "/hotel-industry",
+      "to": "/hotel-industry/live-in-manager-pay"
+    },
+    {
+      "from": "/hotel-industry",
       "to": "/hotel-franchise-costs"
     },
     {
@@ -76616,6 +76628,10 @@
     },
     {
       "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/hotel-industry/live-in-manager-pay"
+    },
+    {
+      "from": "/hotel-industry/overtime-and-tipped-pay",
       "to": "/hotel-industry/resort-fees"
     },
     {
@@ -76744,6 +76760,202 @@
     },
     {
       "from": "/hotel-industry/overtime-and-tipped-pay",
+      "to": "/sitemap"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/images/matthews-logo.jpg"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/_next/static/chunks/971af7bd7354d30d.css"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/_next/static/chunks/e424f29603c31593.js"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/hotel-industry/live-in-manager-pay.md"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/favicon.ico"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/listings"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/hotel-financing"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/sell-a-hotel"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/hotel-valuation"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/rates"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/about"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/team"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/contact"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/hotel-industry"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/team/miles-cortez"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/hotel-industry/overtime-and-tipped-pay"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/hotel-industry/hotel-worker-minimum-wage"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/hotel-industry/hotel-operating-costs"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/hotel-industry/owner-franchisor-management-company"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/tools/dscr-calculator"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/team/luke-thompson"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/glossary"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/glossary/gop"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/glossary/noi"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/glossary/dscr"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/buy-a-hotel"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/hotel-franchise-costs"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/tools"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/rates/methodology"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/data/hotel-financing-statistics"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/data/sba-hotel-lending"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/research/mhi"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/research"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/hotels-for-sale"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/markets"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/closed"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/process"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/services"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/services/investment-sales"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/services/capital-markets"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/services/acquisition-advisory"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/offices/austin"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/offices/denver"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/insights"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/press"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
+      "to": "/developers"
+    },
+    {
+      "from": "/hotel-industry/live-in-manager-pay",
       "to": "/sitemap"
     },
     {
@@ -79511,6 +79723,7 @@
         "/hotel-industry/franchise-default-and-termination",
         "/hotel-industry/refrigerant-rules-and-hvac-replacement",
         "/hotel-industry/overtime-and-tipped-pay",
+        "/hotel-industry/live-in-manager-pay",
         "/tools",
         "/tools/hotel-value-estimator",
         "/tools/hotel-loan-sizing-calculator",
@@ -90237,6 +90450,7 @@
         "/sell-a-hotel/employees-when-you-sell",
         "/hotel-industry/hotel-worker-minimum-wage",
         "/hotel-industry/overtime-and-tipped-pay",
+        "/hotel-industry/live-in-manager-pay",
         "/buy-a-hotel",
         "/hotel-franchise-costs",
         "/hotel-industry",
@@ -98033,6 +98247,7 @@
         "/hotel-industry/franchise-default-and-termination",
         "/hotel-industry/refrigerant-rules-and-hvac-replacement",
         "/hotel-industry/overtime-and-tipped-pay",
+        "/hotel-industry/live-in-manager-pay",
         "/hotel-franchise-costs",
         "/glossary",
         "/glossary/revpar",
@@ -99488,6 +99703,7 @@
         "/contact",
         "/hotel-industry",
         "/team/luke-thompson",
+        "/hotel-industry/live-in-manager-pay",
         "/hotel-industry/resort-fees",
         "/sell-a-hotel/employees-when-you-sell",
         "/hotel-industry/hotel-operating-costs",
@@ -99498,6 +99714,61 @@
         "/glossary",
         "/glossary/noi",
         "/glossary/gop",
+        "/glossary/dscr",
+        "/buy-a-hotel",
+        "/hotel-franchise-costs",
+        "/tools",
+        "/rates/methodology",
+        "/data/hotel-financing-statistics",
+        "/data/sba-hotel-lending",
+        "/research/mhi",
+        "/research",
+        "/hotels-for-sale",
+        "/markets",
+        "/closed",
+        "/process",
+        "/services",
+        "/services/investment-sales",
+        "/services/capital-markets",
+        "/services/acquisition-advisory",
+        "/offices/austin",
+        "/offices/denver",
+        "/insights",
+        "/press",
+        "/developers",
+        "/sitemap"
+      ],
+      "missing": []
+    },
+    {
+      "url": "/hotel-industry/live-in-manager-pay",
+      "outboundInternal": [
+        "/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+        "/images/matthews-logo.jpg",
+        "/_next/static/chunks/971af7bd7354d30d.css",
+        "/_next/static/chunks/e424f29603c31593.js",
+        "/",
+        "/hotel-industry/live-in-manager-pay.md",
+        "/favicon.ico",
+        "/listings",
+        "/hotel-financing",
+        "/sell-a-hotel",
+        "/hotel-valuation",
+        "/rates",
+        "/about",
+        "/team",
+        "/contact",
+        "/hotel-industry",
+        "/team/miles-cortez",
+        "/hotel-industry/overtime-and-tipped-pay",
+        "/hotel-industry/hotel-worker-minimum-wage",
+        "/hotel-industry/hotel-operating-costs",
+        "/hotel-industry/owner-franchisor-management-company",
+        "/tools/dscr-calculator",
+        "/team/luke-thompson",
+        "/glossary",
+        "/glossary/gop",
+        "/glossary/noi",
         "/glossary/dscr",
         "/buy-a-hotel",
         "/hotel-franchise-costs",

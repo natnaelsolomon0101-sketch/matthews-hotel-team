@@ -65,7 +65,8 @@ export const entry: GlossaryEntry = {
     "/sell-a-hotel/documents-needed",
     "/sell-a-hotel/employees-when-you-sell",
     "/hotel-industry/hotel-worker-minimum-wage",
-    "/hotel-industry/overtime-and-tipped-pay"
+    "/hotel-industry/overtime-and-tipped-pay",
+    "/hotel-industry/live-in-manager-pay"
   ],
   lastUpdated: "2026-10-07",
   authorSlug: "nate-solomon"

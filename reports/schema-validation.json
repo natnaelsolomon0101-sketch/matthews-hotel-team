@@ -1,9 +1,9 @@
 {
-  "runAt": "2026-12-07T13:30:05.725Z",
+  "runAt": "2026-12-07T14:28:55.024Z",
   "base": "/home/user/matthews-hotel-team/.next/server/app",
-  "urlsChecked": 355,
-  "blocksFound": 355,
-  "blocksValid": 355,
+  "urlsChecked": 356,
+  "blocksFound": 356,
+  "blocksValid": 356,
   "issues": [],
   "blocks": [
     {
@@ -1513,6 +1513,13 @@
     },
     {
       "url": "/hotel-industry/overtime-and-tipped-pay",
+      "index": 0,
+      "type": "RealEstateAgent,Organization,WebSite,LocalBusiness,RealEstateAgent,Person,Person,Person,Service,Service,Service,WebPage,CollectionPage,Article,FAQPage,BreadcrumbList",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "url": "/hotel-industry/live-in-manager-pay",
       "index": 0,
       "type": "RealEstateAgent,Organization,WebSite,LocalBusiness,RealEstateAgent,Person,Person,Person,Service,Service,Service,WebPage,CollectionPage,Article,FAQPage,BreadcrumbList",
       "valid": true,
