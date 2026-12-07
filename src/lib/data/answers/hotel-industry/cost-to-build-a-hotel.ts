@@ -20,7 +20,7 @@ export const page: AnswerPage = {
   title: "How Much Does It Cost to Build a Hotel in 2026?",
   h1: "How much does it cost to build a hotel in 2026?",
   description: "Published 2026 estimates of hotel development cost per room from HVS and from the Item 7 tables of Hilton franchise disclosure documents, with dates.",
-  lastUpdated: "2026-12-01",
+  lastUpdated: "2026-12-07",
   authorSlug: "nate-solomon",
   targetPrompts: [
     "How much does it cost to build a hotel in 2026?",
@@ -53,7 +53,7 @@ export const page: AnswerPage = {
     {
       h2: "What is left out of a brand's Item 7 estimate?",
       lead: "Hilton's Item 7 totals leave out the land, and they also exclude market studies, insurance and interest.",
-      body: "Every Hilton table carries the same note in capitals: the figures do not include real estate costs, market studies, insurance or interest.[2] The Hampton document explains that the estimates do not include the cost of real property because of wide variations among geographic areas and sites, that they do not take into account local requirements such as earthquake requirements or impact fees, and that building construction costs vary greatly from region to region depending on material and labor costs.[2]\n\nInterest is a large omission at current rates. A construction loan accrues interest for the whole build, and as of September 17, 2026 the prime rate is 7.00 percent and SOFR is 4.03 percent, with no lender publishing its construction spread.[11] A budget built from Item 7 needs land, carry and a lender's required reserves added before it is a real budget. How construction debt is sized is covered at [How do I finance hotel construction in 2026?](/hotel-financing/construction-loans).\n\nItem 7 does include a contingency. Hampton's is $1,247,837 to $1,802,432, which equals 10 percent of the construction line in both columns by our arithmetic. The document defines contingencies as unanticipated construction cost overruns and other unanticipated expenses.[2]"
+      body: "Every Hilton table carries the same note in capitals: the figures do not include real estate costs, market studies, insurance or interest.[2] The Hampton document explains that the estimates do not include the cost of real property because of wide variations among geographic areas and sites, that they do not take into account local requirements such as earthquake requirements or impact fees, and that building construction costs vary greatly from region to region depending on material and labor costs.[2]\n\nInterest is a large omission at current rates. A construction loan accrues interest for the whole build, and as of November 30, 2026 SOFR is 4.03 percent and the prime rate is 7.00 percent, unchanged since September 17, 2026, with no lender publishing its construction spread.[11] A budget built from Item 7 needs land, carry and a lender's required reserves added before it is a real budget. How construction debt is sized is covered at [How do I finance hotel construction in 2026?](/hotel-financing/construction-loans).\n\nItem 7 does include a contingency. Hampton's is $1,247,837 to $1,802,432, which equals 10 percent of the construction line in both columns by our arithmetic. The document defines contingencies as unanticipated construction cost overruns and other unanticipated expenses.[2]"
     },
     {
       h2: "Where does the money go in a hotel construction budget?",

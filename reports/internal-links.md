@@ -1,5 +1,5 @@
-# Internal links audit — 2026-12-04T14:36:39.236Z
+# Internal links audit — 2026-12-07T13:17:06.500Z
 
-Base: `http://localhost:32809` · Pages: 356 · Edges: 19560 · Missing expected: 0
+Base: `http://localhost:45579` · Pages: 356 · Edges: 19560 · Missing expected: 0
 
 ## All expected internal cross-links present ✓

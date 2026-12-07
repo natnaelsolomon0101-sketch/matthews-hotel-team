@@ -20,7 +20,7 @@ export const page: AnswerPage = {
   title: "What Is an Extended-Stay Hotel? Brands and Numbers",
   h1: "What is an extended-stay hotel, and why do investors like them?",
   description: "What makes a hotel extended-stay, the brands in each price tier, and the occupancy, rate and build-cost figures the brands and HVS have published.",
-  lastUpdated: "2026-12-01",
+  lastUpdated: "2026-12-07",
   authorSlug: "nate-solomon",
   targetPrompts: [
     "What is an extended-stay hotel?",
@@ -136,7 +136,7 @@ export const page: AnswerPage = {
     },
     {
       q: "Can I get an SBA loan for an extended-stay hotel?",
-      a: "It can qualify, subject to SBA's test of how much revenue comes from short stays. The rule, its source and how lenders apply it are on our extended-stay financing page. The current SBA 7(a) maximum rate is 10.00 percent as of September 17, 2026.[12]"
+      a: "It can qualify, subject to SBA's test of how much revenue comes from short stays. The rule, its source and how lenders apply it are on our extended-stay financing page. The SBA 7(a) maximum rate is 10.00 percent, which is the 7.00 percent Prime in effect since September 17, 2026 plus the 3.00 percent cap SBA sets above $350,000.[12]"
     }
   ],
   sources: cite("home226", "homewood26", "hampton26", "choice", "hilton", "marriott", "wyndham", "hyattK", "hvsCost", "livsmart26", "jllQ1", "rates"),

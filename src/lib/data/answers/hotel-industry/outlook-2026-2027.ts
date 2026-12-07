@@ -17,7 +17,7 @@ export const page: AnswerPage = {
   title: "Hotel Industry Outlook 2026 and 2027: Forecasts Compared",
   h1: "What is the outlook for hotels in 2026 and 2027?",
   description: "The public US hotel forecasts for 2026 and 2027 from CoStar and Tourism Economics, CBRE and PwC, side by side with dates. No blended number.",
-  lastUpdated: "2026-12-01",
+  lastUpdated: "2026-12-07",
   authorSlug: "nate-solomon",
   targetPrompts: [
     "What is the outlook for hotels in 2026?",
@@ -79,8 +79,8 @@ export const page: AnswerPage = {
     },
     {
       h2: "What does the outlook mean if I am refinancing or selling?",
-      lead: "A stronger revenue outlook helps income, but in September 2026 it arrives together with higher borrowing costs, and both go into a price or a loan.",
-      body: "The Federal Reserve raised its target range by 25 basis points on September 16, 2026, and as of September 30 the 10-year Treasury is 4.93 percent and SOFR is 4.03 percent.[12][13] Lenders do not publish their spreads or coverage tests, so the only way to know what the outlook is worth to your hotel is a written quote on your own trailing income. Start with [How much hotel debt is maturing in 2026 and 2027?](/hotel-financing/loan-maturities-2026-2027) and [Should I refinance my hotel or sell it instead?](/hotel-financing/refinance-or-sell), or run the [refinance vs sell calculator](/tools/refinance-vs-sell). For pricing, see [What is a good cap rate for a hotel in 2026?](/hotel-valuation/hotel-cap-rates) and [What is involved in selling a hotel?](/sell-a-hotel)."
+      lead: "A stronger revenue outlook helps income, and it has to be set against borrowing costs that moved in both directions between September and November 2026, because both go into a price or a loan.",
+      body: "The Federal Reserve raised its target range by 25 basis points on September 16, 2026 and held it there on October 28, 2026. As of November 30, 2026 the 10-year Treasury is 4.93 percent and SOFR is 4.03 percent: the Treasury is down 36 basis points since September 30, 2026 and SOFR is up 13.[12][13] Lenders do not publish their spreads or coverage tests, so the only way to know what the outlook is worth to your hotel is a written quote on your own trailing income. Start with [How much hotel debt is maturing in 2026 and 2027?](/hotel-financing/loan-maturities-2026-2027) and [Should I refinance my hotel or sell it instead?](/hotel-financing/refinance-or-sell), or run the [refinance vs sell calculator](/tools/refinance-vs-sell). For pricing, see [What is a good cap rate for a hotel in 2026?](/hotel-valuation/hotel-cap-rates) and [What is involved in selling a hotel?](/sell-a-hotel)."
     }
   ],
   table: {
