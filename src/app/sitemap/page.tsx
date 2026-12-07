@@ -6,6 +6,7 @@ import SiteFooter from "@/components/layout/SiteFooter";
 import JsonLd from "@/components/seo/JsonLd";
 import { BRAND, SITE_URL, breadcrumb, webPage } from "@/lib/entity";
 import { SITE_MAP_PAGE_PATH, siteMapSections } from "@/lib/site-map";
+import { DEFAULT_OG_IMAGES, seoTitle } from "@/lib/seo-meta";
 
 /**
  * /sitemap: the HTML site map. Every indexable page, grouped by section,
@@ -21,10 +22,19 @@ const URL = `${SITE_URL}${SITE_MAP_PAGE_PATH}`;
 const DESCRIPTION = `Every page on the ${BRAND} site, grouped by section: answer guides, calculators, the rate sheet, data, research, the glossary, listings, markets and closed deals.`;
 
 export const metadata: Metadata = {
-  title: `Site Map | ${BRAND}`,
+  // Same two fixes as the SBA state pages: an absolute title so the root
+  // layout's template cannot append the brand a second time, and the shared
+  // og:image, which a route's own openGraph object otherwise drops.
+  title: seoTitle(`Site Map | ${BRAND}`),
   description: DESCRIPTION,
   alternates: { canonical: URL },
-  openGraph: { type: "website", title: `Site Map | ${BRAND}`, description: DESCRIPTION, url: URL },
+  openGraph: {
+    type: "website",
+    title: `Site Map | ${BRAND}`,
+    description: DESCRIPTION,
+    url: URL,
+    images: DEFAULT_OG_IMAGES,
+  },
   twitter: { card: "summary", title: `Site Map | ${BRAND}`, description: DESCRIPTION },
 };
 

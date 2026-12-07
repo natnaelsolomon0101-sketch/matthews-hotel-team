@@ -9,6 +9,7 @@ import { Pill } from "@/components/ui/Pill";
 import JsonLd from "@/components/seo/JsonLd";
 import { ID, BRAND, breadcrumb, webPage } from "@/lib/entity";
 import { SBA_JSON_URL, SBA_CSV_URL, SBA_LICENSE, SBA_PATH, SBA_UPDATED, SBA_URL, SOURCES, T3, T5, fyRange, longDate, meta } from "@/lib/sba";
+import { DEFAULT_OG_IMAGES, seoTitleFrom } from "@/lib/seo-meta";
 import type { SbaTable } from "@/lib/sba/tables";
 import {
   COMPARE_INTRO,
@@ -53,10 +54,25 @@ export async function generateMetadata(props: { params: Promise<Params> }): Prom
   const p = statePageBySlug(state);
   if (!p) return { title: "SBA loans to hotels" };
   return {
-    title: `${stateTitle(p)} | Matthews Hotel`,
+    // seoTitleFrom() returns an absolute title, which bypasses the root layout's
+    // "%s | Matthews Hotel Markets" template. Typing a brand segment here as
+    // a plain string put the brand in twice: these 44 pages served
+    // "... | Matthews Hotel | Matthews Hotel Markets" at 85 to 95 characters.
+    // The full title runs 69 to 78 characters with the brand, so the shorter
+    // phrasing is offered as a fallback and fits in 60 for every state.
+    title: seoTitleFrom([stateTitle(p), `SBA Hotel Loans in ${p.name}`]),
     description: stateDescription(p),
     alternates: { canonical: p.url, types: { "text/markdown": `${p.url}.md` } },
-    openGraph: { type: "article", title: stateTitle(p), description: stateDescription(p), url: p.url },
+    // A route that sets its own openGraph object replaces the parent's, which
+    // dropped the site og:image on all 44 state pages. The hub spreads the
+    // same constant.
+    openGraph: {
+      type: "article",
+      title: stateTitle(p),
+      description: stateDescription(p),
+      url: p.url,
+      images: DEFAULT_OG_IMAGES,
+    },
     twitter: { card: "summary_large_image", title: stateTitle(p) },
   };
 }

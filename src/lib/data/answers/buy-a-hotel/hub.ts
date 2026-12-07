@@ -14,7 +14,7 @@ export const page: AnswerPage = {
   title: "How to Buy a Hotel: The 2026 Buyer's Guide",
   h1: "How do I buy a hotel?",
   description: "How buying a hotel works in 2026: the cash it takes, the loan, the brand's approval, due diligence, and whether a 1031 exchange fits.",
-  lastUpdated: "2026-12-01",
+  lastUpdated: "2026-12-07",
   authorSlug: "nate-solomon",
   reviewerSlug: "luke-thompson",
   targetPrompts: [
@@ -49,7 +49,7 @@ export const page: AnswerPage = {
     {
       h2: "How do I finance it?",
       lead: "With an SBA loan on a smaller hotel, or a bank, CMBS, life company or debt fund loan on a larger or more stable one. Each type reads the same hotel differently.",
-      body: "As of November 30, 2026, the 10-year Treasury is 4.93 percent, SOFR is 4.03 percent and Prime is 7.00 percent. The SBA 7(a) maximum allowable rate is 10.00 percent, and the 25-year SBA 504 debenture priced at 6.57 percent on September 10.[7] Spreads over those indexes are not published by any lender type, so the only real quote is a written one. Start at [How does hotel financing work?](/hotel-financing), compare the SBA programs at [SBA 7(a) versus 504](/hotel-financing/sba-7a-vs-504), and test a purchase price against a loan with the [DSCR calculator](/tools/dscr-calculator)."
+      body: "As of November 30, 2026, the 10-year Treasury is 4.93 percent, SOFR is 4.03 percent and Prime is 7.00 percent. The SBA 7(a) maximum allowable rate is 10.00 percent, and the 25-year SBA 504 debenture priced at 6.57 percent on November 5, 2026.[7] Spreads over those indexes are not published by any lender type, so the only real quote is a written one. Start at [How does hotel financing work?](/hotel-financing), compare the SBA programs at [SBA 7(a) versus 504](/hotel-financing/sba-7a-vs-504), and test a purchase price against a loan with the [DSCR calculator](/tools/dscr-calculator)."
     },
     {
       h2: "What due diligence do I need?",
