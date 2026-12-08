@@ -124,7 +124,7 @@ CSV still points at rather than genuine content gaps.
 
 ## Run notes
 
-**2026-12-08, Content Writer (PR #PRNUM).** Shipped `/sell-a-hotel/union-pension-withdrawal-liability`, H1 "What happens to the
+**2026-12-08, Content Writer (PR #143).** Shipped `/sell-a-hotel/union-pension-withdrawal-liability`, H1 "What happens to the
 union pension when I sell my hotel?" Sections A to E of this queue are complete, F is SKIPPED, G is blocked and every row of
 H and J was ticked, so the pick came from a coverage scan of `src/lib/data/` run after listing the 16 open agent PRs (none of
 which touches this topic). "Withdrawal liability", "multiemployer", "unfunded vested benefits", "PBGC", "controlled group" and
