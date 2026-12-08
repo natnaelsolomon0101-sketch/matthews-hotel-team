@@ -124,6 +124,8 @@ CSV still points at rather than genuine content gaps.
 
 ## Run notes
 
+**2026-12-08, post-merge production check (PR #143, logged in PR #144).** PR #143 merged at 14:42 UTC with the GEO ship gate green on head `1a19799`, producing merge commit `4aece16`. The Vercel commit status on that merge commit reads "Deployment was blocked", so the merge did not reach the public site. One request each to `https://matthewshotelmarkets.com/sell-a-hotel/union-pension-withdrawal-liability` and to the homepage at 14:43 UTC: both answered HTTP 503 with `x-vercel-error: DEPLOYMENT_PAUSED`, as the site has since 2026-10-29, now day 41. The new page is on `main` but is not being served, and the homepage hero and logo check in `geo/AGENTS.md` section 2 could not be run for the same reason. Vercel reported the PR preview as Blocked and then Error at 14:36 UTC, the same account-level pause rather than a fault in the diff. No further requests were made to production. Issues #89 and #52 are the same cause; this needs Nate in the Vercel dashboard and no PR can clear it.
+
 **2026-12-08, Content Writer (PR #143).** Shipped `/sell-a-hotel/union-pension-withdrawal-liability`, H1 "What happens to the
 union pension when I sell my hotel?" Sections A to E of this queue are complete, F is SKIPPED, G is blocked and every row of
 H and J was ticked, so the pick came from a coverage scan of `src/lib/data/` run after listing the 16 open agent PRs (none of
