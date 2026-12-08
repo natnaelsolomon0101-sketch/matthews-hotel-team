@@ -22,6 +22,7 @@ import { page as a_selling_a_hotel_on_a_ground_lease } from "./selling-a-hotel-o
 import { page as a_selling_to_a_foreign_buyer } from "./selling-to-a-foreign-buyer";
 import { page as a_tax_clearance_and_withholding } from "./tax-clearance-and-withholding";
 import { page as a_taxes_when_selling_a_hotel } from "./taxes-when-selling-a-hotel";
+import { page as a_union_pension_withdrawal_liability } from "./union-pension-withdrawal-liability";
 import { page as a_what_buyers_look_for } from "./what-buyers-look-for";
 import type { AnswerPage } from "../types";
 
@@ -50,6 +51,7 @@ export const spokes: AnswerPage[] = [
   a_selling_to_a_foreign_buyer,
   a_tax_clearance_and_withholding,
   a_taxes_when_selling_a_hotel,
+  a_union_pension_withdrawal_liability,
   a_what_buyers_look_for,
 ];
 
