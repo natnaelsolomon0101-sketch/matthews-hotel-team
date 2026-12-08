@@ -1,9 +1,9 @@
 {
-  "runAt": "2026-12-07T14:37:16.848Z",
+  "runAt": "2026-12-08T14:31:50.790Z",
   "base": "/home/user/matthews-hotel-team/.next/server/app",
-  "urlsChecked": 356,
-  "blocksFound": 356,
-  "blocksValid": 356,
+  "urlsChecked": 357,
+  "blocksFound": 357,
+  "blocksValid": 357,
   "issues": [],
   "blocks": [
     {
@@ -981,6 +981,13 @@
     },
     {
       "url": "/sell-a-hotel/taxes-when-selling-a-hotel",
+      "index": 0,
+      "type": "RealEstateAgent,Organization,WebSite,LocalBusiness,RealEstateAgent,Person,Person,Person,Service,Service,Service,WebPage,CollectionPage,Article,FAQPage,BreadcrumbList",
+      "valid": true,
+      "issues": []
+    },
+    {
+      "url": "/sell-a-hotel/union-pension-withdrawal-liability",
       "index": 0,
       "type": "RealEstateAgent,Organization,WebSite,LocalBusiness,RealEstateAgent,Person,Person,Person,Service,Service,Service,WebPage,CollectionPage,Article,FAQPage,BreadcrumbList",
       "valid": true,

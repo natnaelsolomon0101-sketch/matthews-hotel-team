@@ -1,6 +1,6 @@
 {
-  "runAt": "2026-12-07T14:37:23.240Z",
-  "base": "http://localhost:36471",
+  "runAt": "2026-12-08T14:31:59.334Z",
+  "base": "http://localhost:36245",
   "edges": [
     {
       "from": "/",
@@ -4277,6 +4277,10 @@
     {
       "from": "/sitemap",
       "to": "/sell-a-hotel/taxes-when-selling-a-hotel"
+    },
+    {
+      "from": "/sitemap",
+      "to": "/sell-a-hotel/union-pension-withdrawal-liability"
     },
     {
       "from": "/sitemap",
@@ -38964,6 +38968,10 @@
     },
     {
       "from": "/glossary/bov",
+      "to": "/sell-a-hotel/union-pension-withdrawal-liability"
+    },
+    {
+      "from": "/glossary/bov",
       "to": "/markets/austin-tx"
     },
     {
@@ -55452,6 +55460,10 @@
     },
     {
       "from": "/sell-a-hotel",
+      "to": "/sell-a-hotel/union-pension-withdrawal-liability"
+    },
+    {
+      "from": "/sell-a-hotel",
       "to": "/sell-a-hotel/what-buyers-look-for"
     },
     {
@@ -55889,6 +55901,10 @@
     {
       "from": "/sell-a-hotel/asset-sale-vs-entity-sale",
       "to": "/sell-a-hotel/covid-eidl-when-you-sell"
+    },
+    {
+      "from": "/sell-a-hotel/asset-sale-vs-entity-sale",
+      "to": "/sell-a-hotel/union-pension-withdrawal-liability"
     },
     {
       "from": "/sell-a-hotel/asset-sale-vs-entity-sale",
@@ -56921,6 +56937,10 @@
     {
       "from": "/sell-a-hotel/employees-when-you-sell",
       "to": "/hotel-industry/hotel-worker-minimum-wage"
+    },
+    {
+      "from": "/sell-a-hotel/employees-when-you-sell",
+      "to": "/sell-a-hotel/union-pension-withdrawal-liability"
     },
     {
       "from": "/sell-a-hotel/employees-when-you-sell",
@@ -60180,6 +60200,202 @@
     },
     {
       "from": "/sell-a-hotel/taxes-when-selling-a-hotel",
+      "to": "/sitemap"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/images/matthews-logo.jpg"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/_next/static/chunks/971af7bd7354d30d.css"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/_next/static/chunks/e424f29603c31593.js"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/sell-a-hotel/union-pension-withdrawal-liability.md"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/favicon.ico"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/listings"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/hotel-financing"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/sell-a-hotel"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/hotel-valuation"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/rates"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/about"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/team"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/contact"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/team/miles-cortez"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/sell-a-hotel/asset-sale-vs-entity-sale"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/sell-a-hotel/employees-when-you-sell"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/sell-a-hotel/documents-needed"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/glossary/bov"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/team/luke-thompson"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/process"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/sell-a-hotel/taxes-when-selling-a-hotel"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/sell-a-hotel/how-long-it-takes"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/glossary"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/glossary/noi"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/glossary/dscr"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/buy-a-hotel"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/hotel-franchise-costs"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/hotel-industry"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/tools"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/rates/methodology"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/data/hotel-financing-statistics"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/data/sba-hotel-lending"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/research/mhi"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/research"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/hotels-for-sale"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/markets"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/closed"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/services"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/services/investment-sales"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/services/capital-markets"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/services/acquisition-advisory"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/offices/austin"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/offices/denver"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/insights"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/press"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "to": "/developers"
+    },
+    {
+      "from": "/sell-a-hotel/union-pension-withdrawal-liability",
       "to": "/sitemap"
     },
     {
@@ -79648,6 +79864,7 @@
         "/sell-a-hotel/selling-to-a-foreign-buyer",
         "/sell-a-hotel/tax-clearance-and-withholding",
         "/sell-a-hotel/taxes-when-selling-a-hotel",
+        "/sell-a-hotel/union-pension-withdrawal-liability",
         "/sell-a-hotel/what-buyers-look-for",
         "/hotel-valuation/appraisal-lower-than-expected",
         "/hotel-valuation/branded-select-service-hotel-value",
@@ -89225,6 +89442,7 @@
         "/sell-a-hotel/1031-without-buying-another-hotel",
         "/hotel-valuation/broker-opinion-of-value",
         "/sell-a-hotel/estate-tax-and-basis-step-up",
+        "/sell-a-hotel/union-pension-withdrawal-liability",
         "/markets/austin-tx",
         "/markets/dallas-tx",
         "/markets/nashville-tn",
@@ -93821,6 +94039,7 @@
         "/sell-a-hotel/selling-a-hotel-on-a-ground-lease",
         "/sell-a-hotel/selling-to-a-foreign-buyer",
         "/sell-a-hotel/tax-clearance-and-withholding",
+        "/sell-a-hotel/union-pension-withdrawal-liability",
         "/sell-a-hotel/what-buyers-look-for",
         "/team/luke-thompson",
         "/process",
@@ -93943,6 +94162,7 @@
         "/sell-a-hotel/1031-without-buying-another-hotel",
         "/sell-a-hotel/tax-clearance-and-withholding",
         "/sell-a-hotel/covid-eidl-when-you-sell",
+        "/sell-a-hotel/union-pension-withdrawal-liability",
         "/sell-a-hotel/selling-to-a-foreign-buyer",
         "/sell-a-hotel/franchise-transfer",
         "/hotel-financing/loan-assumption",
@@ -94231,6 +94451,7 @@
         "/team/nate-solomon",
         "/research/mhi/q1-2026",
         "/hotel-industry/hotel-worker-minimum-wage",
+        "/sell-a-hotel/union-pension-withdrawal-liability",
         "/sell-a-hotel/irs-liens-and-payroll-taxes",
         "/team/miles-cortez",
         "/sell-a-hotel/documents-needed",
@@ -95126,6 +95347,61 @@
         "/markets",
         "/closed",
         "/process",
+        "/services",
+        "/services/investment-sales",
+        "/services/capital-markets",
+        "/services/acquisition-advisory",
+        "/offices/austin",
+        "/offices/denver",
+        "/insights",
+        "/press",
+        "/developers",
+        "/sitemap"
+      ],
+      "missing": []
+    },
+    {
+      "url": "/sell-a-hotel/union-pension-withdrawal-liability",
+      "outboundInternal": [
+        "/_next/static/media/83afe278b6a6bb3c-s.p.3a6ba036.woff2",
+        "/images/matthews-logo.jpg",
+        "/_next/static/chunks/971af7bd7354d30d.css",
+        "/_next/static/chunks/e424f29603c31593.js",
+        "/",
+        "/sell-a-hotel/union-pension-withdrawal-liability.md",
+        "/favicon.ico",
+        "/listings",
+        "/hotel-financing",
+        "/sell-a-hotel",
+        "/hotel-valuation",
+        "/rates",
+        "/about",
+        "/team",
+        "/contact",
+        "/team/miles-cortez",
+        "/sell-a-hotel/asset-sale-vs-entity-sale",
+        "/sell-a-hotel/employees-when-you-sell",
+        "/sell-a-hotel/documents-needed",
+        "/glossary/bov",
+        "/team/luke-thompson",
+        "/process",
+        "/sell-a-hotel/taxes-when-selling-a-hotel",
+        "/sell-a-hotel/how-long-it-takes",
+        "/glossary",
+        "/glossary/noi",
+        "/glossary/dscr",
+        "/buy-a-hotel",
+        "/hotel-franchise-costs",
+        "/hotel-industry",
+        "/tools",
+        "/rates/methodology",
+        "/data/hotel-financing-statistics",
+        "/data/sba-hotel-lending",
+        "/research/mhi",
+        "/research",
+        "/hotels-for-sale",
+        "/markets",
+        "/closed",
         "/services",
         "/services/investment-sales",
         "/services/capital-markets",

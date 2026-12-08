@@ -76,6 +76,7 @@ export const entry: GlossaryEntry = {
     "/sell-a-hotel/1031-without-buying-another-hotel",
     "/hotel-valuation/broker-opinion-of-value",
     "/sell-a-hotel/estate-tax-and-basis-step-up",
+    "/sell-a-hotel/union-pension-withdrawal-liability",
     "/sell-a-hotel",
   ],
   relatedTerms: ["iom", "cap-rate", "pip"],

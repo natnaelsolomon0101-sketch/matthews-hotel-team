@@ -66,7 +66,7 @@ export const page: AnswerPage = {
     {
       h2: "What does the buyer inherit if the hotel is union?",
       lead: "Not the contract, but usually the duty to bargain, if a majority of the buyer's workforce came from the seller's.",
-      body: "The Supreme Court held in Fall River Dyeing & Finishing Corp. v. NLRB that a successor employer is not bound by the substantive provisions of its predecessor's collective bargaining agreement, but must bargain with the union so long as it is in fact a successor and a majority of its employees worked for the predecessor.[9] Successorship turns on the totality of the circumstances, with the emphasis on substantial continuity between the enterprises, judged largely from the retained employees' view of whether their job situations are essentially unaltered.[9] The counting moment is when the successor has a substantial and representative complement of employees.[9]\n\nA hotel that reopens the next morning with the same rooms, the same guests and most of the same staff is close to the paradigm case. A buyer changing the operator, the brand and most of the staff is not, and that is a question for labor counsel before the offer."
+      body: "The Supreme Court held in Fall River Dyeing & Finishing Corp. v. NLRB that a successor employer is not bound by the substantive provisions of its predecessor's collective bargaining agreement, but must bargain with the union so long as it is in fact a successor and a majority of its employees worked for the predecessor.[9] Successorship turns on the totality of the circumstances, with the emphasis on substantial continuity between the enterprises, judged largely from the retained employees' view of whether their job situations are essentially unaltered.[9] The counting moment is when the successor has a substantial and representative complement of employees.[9]\n\nA hotel that reopens the next morning with the same rooms, the same guests and most of the same staff is close to the paradigm case. A buyer changing the operator, the brand and most of the staff is not, and that is a question for labor counsel before the offer. If the union contract funds a multiemployer pension, the sale also raises a seller-side bill that has nothing to do with successorship: [what happens to the union pension when I sell my hotel?](/sell-a-hotel/union-pension-withdrawal-liability)"
     },
     {
       h2: "What does it cost to get the notice wrong?",
@@ -265,6 +265,7 @@ export const page: AnswerPage = {
   related: {
     hub: "/sell-a-hotel",
     siblings: [
+      "/sell-a-hotel/union-pension-withdrawal-liability",
       "/sell-a-hotel/documents-needed",
       "/sell-a-hotel/franchise-transfer",
       "/sell-a-hotel/how-to-sell-a-hotel",
